@@ -1,0 +1,45 @@
+Stjernelyset har funnet veien gjennom safiren, og Rasla Ravnklos diadem løfter seg fra statuen og legger seg lett i hendene dine. Men safirene langs båndet er mørke. Hver av dem har et tall gravert inn, og diademet vil bare lyse når safirene leses slik Rasla selv ville lest dem; hver i sitt eget tallsystem.
+
+Tallsystemene bestemmes av fire innfatningsringer rundt diademet. Hver ring har 17 hakk, merket fra 2 til 18, og noen har allerede dreid dem:
+Ring 	Stilling 	Innrisset på ringen
+I 	67 	tall i harmoni (R)
+J 	95 	den fjerneste perlen (R)
+K 	36 	ørnens kveldsgåter (R)
+L 	77 	stjernelysets stier (R)
+
+Ser du hva referansene peker til? Diademet gjenkjenner også tidligere løste utfordringer - uten at det er nødvendig for å løse denne oppgaven.
+Oppgaven
+
+Stillingen er hvor mange hakk ringen er dreid. Etter 17 hakk er ringen tilbake der den startet, så det er bare hakket den stopper på som teller. Hakkene er merket fra 2 til 18, så ringens grunntall er resten når stillingen deles på 17, pluss 2. En stilling på 20 stopper altså på hakket merket 5, og gir grunntall 5.
+
+Safirene står én per linje, skrevet i vanlig titallsystem. De leses etter tur med ringene: første safir i grunntallet til ring I, andre i grunntallet til ring J, tredje med K, fjerde med L, femte med I igjen, og så videre.
+
+Å lese et tall i grunntall b betyr å skrive det med sifre fra 0 til b - 1. 31 i grunntall 5 er for eksempel 111, fordi 1·25 + 1·5 + 1 = 31. Et siffer kan være større enn 9 – i grunntall 12 er 23 for eksempel sifrene 1 og 11.
+
+Diademet trenger to ting:
+
+    Palindromer: hvor mange safirer er et palindrom – altså har de samme sifrene forfra og bakfra – når de skrives i sitt grunntall?
+    (R) Ravnklos rune: legg sammen alle sifrene til alle safirene, skrevet i hvert sitt grunntall, og finn resten når summen deles på 9; Rasla Ravnklos styrke. Dette sifferet er Ravnklos rune.
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <palindromer> <rune>.
+Eksempel
+
+Med stillingene I = 20, J = 18, K = 8 og L = 36 blir grunntallene 5, 3, 10 og 4. Med safirene
+
+31
+10
+123
+17
+13
+
+blir det slik:
+Safir 	Ring 	Grunntall 	Sifre 	Palindrom? 	Siffersum
+31 	I 	5 	111 	ja 	3
+10 	J 	3 	101 	ja 	2
+123 	K 	10 	123 	nei 	6
+17 	L 	4 	101 	ja 	2
+13 	I 	5 	23 	nei 	5
+
+Tre safirer er palindromer. Summen av alle sifrene er 3 + 2 + 6 + 2 + 5 = 18, og resten når 18 deles på 9 er 0. Svaret ville da blitt 3 0.
+
+Hvor mange safirer er palindromer, og hva er Ravnklos rune?

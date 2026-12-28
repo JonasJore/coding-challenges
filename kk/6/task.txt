@@ -1,0 +1,38 @@
+Du løfter billedveven til side, og der henger det: Griffings sverd, med rubiner i skjeftet. Men sverdet er matt og kaldt, som om det sover. Langs hele bladet, fra skjeftet til spissen, snor det seg en lang inskripsjon på latin gravert av nissene som smidde sverdet for tusen år siden. Et sted i den står Griffings motto: FIDELITAS.
+
+Sverdet våkner ikke før noen uttaler dets sanne navn. Og navnet står ikke i inskripsjonen slik den er, men slik den blir når den leses gjennom de fire skivene som er felt inn i sliren. Noen har allerede stilt dem inn:
+Skive 	Stilling 	Gravert under skiven
+A 	8 	en krokete hjemvei (G)
+B 	10 	flyktige trappetrinn (G)
+C 	542 	uendelig duell (G)
+D 	6 	kattedyr i en vev (G)
+
+Ser du hva referansene peker til? Sverdet gjenkjenner også tidligere løste utfordringer - uten at det er nødvendig for å løse denne oppgaven.
+Oppgaven
+
+Inskripsjonen skal krypteres med skivene. Skivene brukes etter tur, bokstav for bokstav gjennom hele inskripsjonen: første bokstav forskyves med A, andre med B, tredje med C, fjerde med D, femte med A igjen, og så videre. Mellomrom og linjeskift hopper du over. De bruker ingen skive og skivene fortsetter der de slapp på neste ord og neste linje.
+
+Å forskyve en bokstav med et tall betyr å gå så mange steg fremover i alfabetet. Alfabetet er det engelske, A til Z uten Æ, Ø og Å, og etter Z begynner det på A igjen. Siden alfabetet har 26 bokstaver, er en forskyvning på 27 det samme som en forskyvning på 1.
+
+Sverdet trenger to ting:
+
+    Sverdets sanne navn: det mottoet FIDELITAS blir til der det står i den krypterte inskripsjonen.
+    (G) Griffings rune: gjør hver bokstav i hele den krypterte inskripsjonen om til sin plass i alfabetet (A = 1, B = 2, …, Z = 26), legg sammen alle tallene, og finn resten når summen deles på 5; Godrik Griffings styrke. Dette sifferet er Griffings rune.
+
+Svaret oppgis som navnet og runen separert med ett mellomrom: <sverdets navn> <rune>.
+Eksempel
+
+Med skivene A = 7, B = 2, C = 27 og D = 31, mottoet FIDES og inskripsjonen
+
+VIS FIDES
+LEO REX
+
+brukes skivene slik:
+Bokstav 	V 	I 	S 	F 	I 	D 	E 	S 	L 	E 	O 	R 	E 	X
+Skive 	A 	B 	C 	D 	A 	B 	C 	D 	A 	B 	C 	D 	A 	B
+Kryptert 	C 	K 	T 	K 	P 	F 	F 	X 	S 	G 	P 	W 	L 	Z
+Plass 	3 	11 	20 	11 	16 	6 	6 	24 	19 	7 	16 	23 	12 	26
+
+Mottoet begynner på fjerde bokstav, så det krypteres med skivene D, A, B, C, D og blir til KPFFX. Legg merke til at V forskjøvet 7 steg går forbi Z og havner på C. Summen av alle plassene er 200, og resten når 200 deles på 5 er 0. Svaret ville da blitt KPFFX 0.
+
+Hva er sverdets sanne navn, og hva er Griffings rune?

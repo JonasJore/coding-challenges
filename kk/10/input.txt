@@ -1,0 +1,8964 @@
+bed:12 gjødsel:dragemøkk art:alrune navn:Isop år:1749
+
+bed:2
+år:1141
+navn:Mose
+
+år:1890 art:alrune
+bed:3
+navn:Humle
+
+kommentar:biter
+bed:2 år:1577
+vannet:ja navn:Valeriana art:alrune
+
+navn: art:bubotuber år:1279 bed:2 skjøtter:Spire
+
+vannet:ja navn:Ryllik
+år:1759 art:tentakula bed:12
+
+vannet:ja navn:Ask
+kommentar:biter år:1643 bed:9 art:DIPTAM
+
+skjøtter:Spire navn:Malurt art:tentakula bed:1 notat:vannet
+
+navn:Or art:alrune
+år:1190
+bed:10
+
+skjøtter:Spire år:1137 bed:4 navn:Malurt art:diptam
+notat:trenger-sol
+
+navn:Ek
+kommentar:biter bed:8
+art:tentakula
+
+navn:Rug år:1190 gjødsel:dragemøkk art:alrune
+bed:7
+
+bed:10 navn:Blåklokke art:gjellegress lukt:søtlig kommentar:biter
+
+art:diptam
+vannet:nei
+notat:trenger-sol bed:6 navn:Humle år:1000
+
+år:1300 bed:-2
+navn:Mynte art:alrune
+
+navn:Lavendel
+år:1220
+art:tentakula
+
+art:diptam
+år:1331 navn:Rosmarin
+
+art:tentakula
+navn:Kjørvel bed:-2
+år:1867
+
+år:1880 art:bubotuber notat:vannet vannet:ja bed:10
+navn:Rug
+
+gjødsel:dragemøkk art:alrune
+bed:2 navn:Å år:1014
+
+bed:4 år:1591
+skjøtter:Spire art:diptam vannet:ja
+
+bed:6 navn:Løpstikke kommentar:biter år:1576 lukt:søtlig art:gjellegress
+
+art:tentakula kommentar:biter bed:5 navn:Or år:2026 vannet:nei
+
+lukt:søtlig
+art:bubotuber år:1757
+navn:Mynte hanske:påkrevd bed:4
+
+vannet:nei år:1993
+art:gjellegress navn:Hyll bed:7 kommentar:biter
+
+skjøtter:Spire bed:9 år:2004 art:bubotuber vannet:nei navn:
+
+år:1889
+art:bubotuber
+bed:1
+
+notat:vannet
+år:1001 navn:Lavendel
+bed:13 kommentar:biter art:diptam
+
+art:alrune år:2026 bed:9 navn:Tyttebær
+
+år:tjuetjue
+art:tentakula bed:9
+navn:Siv
+
+kommentar:biter år:1065 bed:8 notat:vannet art:tentakula
+navn:Ask
+
+bed:2
+art:bubotuber navn:S
+år:1335
+
+bed:10 navn:Ask vannet:nei
+år:1144
+art:tentakula
+
+notat:trenger-sol art:tentakula
+bed:8 år:1861
+navn:Ask
+
+bed:3 art:bubotuber navn:S år:1414 gjødsel:dragemøkk notat:trenger-sol
+
+notat:vannet år:1684 navn:Ask art:diptam bed:2
+
+år:2020 hanske:påkrevd navn:Valeriana
+bed:0 art:gjellegress
+
+navn:Løpstikke år:1358
+art:tentakula bed:1
+
+skjøtter:Spire bed:11 art:alrune navn:Løpstikke notat:vannet
+
+år:1646 bed:10
+art:gjellegress navn:Valeriana
+
+notat:vannet art:diptam bed:7
+navn:Løpstikke skjøtter:Spire
+
+vannet:nei art:diptam bed:9 navn:Or år:1270
+
+år:1246
+bed:1 hanske:påkrevd
+vannet:nei navn:Blåklokke art:løvetann
+
+år:1879 skjøtter:Spire navn:Ask bed:8 art:alrune
+
+bed:1 art:løvetann
+navn:Dill
+år:1509
+
+vannet:nei
+år:1573 art:alrune
+navn:Rosmarin skjøtter:Spire bed:12
+
+navn:Kattemynte
+lukt:søtlig art:alrune bed:4
+
+vannet:ja år:1038 bed:4 navn:Blåklokke art:alrune hanske:påkrevd
+
+bed:4b notat:vannet vannet:ja år:1554 navn:Kjørvel art:gjellegress
+
+år:1286 navn:Valeriana art:alrune bed:7
+
+art:gjellegress
+navn:Humle
+år:1864 bed:4
+
+bed:6 art:tentakula navn:Hjertegras
+år:1636
+
+år:1041 hanske:påkrevd vannet:ja art:gjellegress navn:Tyttebær bed:11
+
+navn:Ek
+bed:6 år:1627
+
+vannet:ja bed:1 art:gjellegress navn:Blåklokke
+vannet:nei år:1293
+
+navn:Engkall notat:trenger-sol bed:9 år:600
+kommentar:biter art:bubotuber
+
+art:alrune bed:7 år:1000 navn:Rosmarin
+
+år:1221
+art:diptam
+bed:1 navn:Å
+
+art:tentakula år:1598 vannet:ja kommentar:biter bed:9 navn:Or
+
+art:gjellegress bed:0 navn:Tyttebær år:2016
+
+navn:Or år:1575
+bed:2
+art:Gjellegress notat:trenger-sol
+
+navn:Ask bed:7
+skjøtter:Spire
+notat:vannet år:1798 art:tentakel
+
+navn:Ek år:1441 bed:11 hanske:påkrevd
+
+navn:Or bed:11 art:alrune notat:vannet år:1763
+
+art:diptam år:1816
+bed:11 hanske:påkrevd navn:Ek
+
+art:gjellegress bed:9 år:1000 navn:Lavendel
+
+art:gjellegress år:1686 navn:Engkall bed:12
+
+bed:9
+år:1978
+art:tentakula
+
+år:1024 bed:6 hanske:påkrevd navn:Mynte art:alrune
+
+år:1085
+navn:S vannet:ja art:alrune bed:2
+
+år:1956 navn:Lyng art:tentakula bed:8
+
+navn:Ek lukt:søtlig år:1322 skjøtter:Spire bed:12 art:Alrune
+
+år:1503
+art:tentakula
+bed:6 gjødsel:dragemøkk
+
+art:alrune vannet:nei år:1421 bed:8
+skjøtter:Spire navn:Ask
+
+navn:Malurt år:1357 bed:2 art:gjellegress
+
+år:1067
+bed:9 art:diptam
+skjøtter:Spire navn:Humle kommentar:biter
+
+navn:Ask vannet:nei bed:6
+hanske:påkrevd art:alrune år:1778
+
+art:alrunee
+bed:8
+notat:vannet navn:Hjertegras år:1940
+
+år:1374 navn:Siv notat:vannet art:diptam
+
+art:bubotuber hanske:påkrevd
+navn:Ryllik bed:3 år:1475
+
+art:løvetann år:1827 navn:Ek bed:1 notat:vannet
+
+navn:Ask
+hanske:påkrevd art:Alrune bed:8 år:1303
+
+art:gjellegress bed:4b år:1680 notat:vannet notat:trenger-sol navn:Løpstikke
+
+navn:Hyll bed:6
+år:1343 art:bubotuber
+
+art:tentakula navn:Hyll
+år:1821 notat:trenger-sol bed:12
+
+navn:Dill år:1077 art:bubotuber
+bed:12 notat:vannet
+vannet:ja
+
+art:diptam bed:12 lukt:søtlig notat:trenger-sol år:20x6 navn:Humle
+
+navn:Valeriana bed:1 skjøtter:Spire
+art:diptam år:1059
+
+hanske:påkrevd år:1332 navn:Rug
+art:diptam
+bed:5 vannet:nei
+
+gjødsel:dragemøkk bed:6 art:tentakula
+navn: år:1530
+
+bed:12 art:alrune notat:vannet år:1045 navn:Dill
+
+år:1109
+vannet:nei bed:4
+navn:Mose art:bubotuber
+
+notat:vannet art:bubotuber
+år:1709 navn:S
+bed:4
+
+bed:11
+art:bubotuber år:1074
+
+bed:3 vannet:ja navn:Ek notat:trenger-sol art:alrune år:1595
+
+navn:Mose år:1236 bed:6 art:alrune
+
+hanske:påkrevd bed:1 art:bubotuber år:1950
+navn:Mose
+
+år:1700 bed:6
+navn:Ask
+art:diptam
+
+navn:Salvie hanske:påkrevd art:alrune bed:6 år:1219
+
+art:alrune
+navn:Humle
+år:1154
+
+navn:Løpstikke
+bed:4b art:diptam
+år:1337
+
+navn:Løpstikke
+vannet:ja år:1990 art:gjellegress
+
+bed:3 navn:Kamille år:2027 vannet:nei
+art:bubotuber skjøtter:Spire
+
+navn:Siv art:alrune
+år:1669 bed:10
+
+art:tentakel bed:6 år:1021 navn:Ringblomst
+
+år:1342
+bed:8 navn:T notat:vannet
+art:alrune
+
+navn:Hjertegras
+art:diptam gjødsel:dragemøkk
+bed:5
+
+art:løvetann bed:6 navn:Or
+år:1996
+
+navn:Dill
+art:bubotuber
+år:1623 bed:10 notat:trenger-sol
+
+år:1630 art:alrune bed:1 navn:Or skjøtter:Spire
+
+navn:Humle bed:4 vannet:nei år:1086 notat:trenger-sol art:diptam
+
+bed:4 navn:Salvie år:1639 art:tentakula vannet:nei
+
+vannet:ja art:tentakula
+navn:Or år:1200 bed:1
+
+skjøtter:Spire art:tentakula år:1914 navn:Lyng notat:trenger-sol bed:1
+
+bed:10 art:tentakula år:1451
+vannet:ja
+navn:Mynte
+
+år:1024 skjøtter:Spire bed:11 art:gjellegress
+
+bed:4b gjødsel:dragemøkk
+art:alrune navn:Kamille
+år:1904
+
+kommentar:biter
+bed:3 art:alrune
+navn:Or år:1441 skjøtter:Spire
+
+art:gjellegress år:20x6 bed:8
+navn:Løpstikke
+vannet:nei
+
+vannet:ja
+bed:3 navn:Malurt
+år:1089 art:DIPTAM lukt:søtlig
+
+art:bubotuber
+år:1826
+navn:Blåklokke bed:12
+
+hanske:påkrevd
+notat:vannet
+art:alrune bed:8 navn:Å år:1967
+
+år:1065 navn:Kattemynte
+lukt:søtlig
+kommentar:biter art:tentakula
+
+bed:5
+år:1000 skjøtter:Spire art:tentakula navn:Or
+
+år:1866 art:alrune bed:12
+navn:Kjørvel
+
+bed:9 art:Alrune år:1226
+navn:Salvie
+
+art:bubotuber
+notat:trenger-sol navn:Ek år:1885
+bed:8
+
+art:gjellegress bed:10
+navn:Hyll år:1541
+
+bed:1 art:bubotuber år:1850
+
+art:diptam notat:trenger-sol
+år:1105 bed:8 navn:Kamille
+
+år:1142
+bed:12 navn:Hyll art:gjellegress
+
+navn:Rug
+art:diptam
+år:1093
+
+art:tentakula år:1426
+vannet:nei bed:1
+navn:Siv
+
+år:3000 navn:Kattemynte notat:trenger-sol art:diptam bed:9
+
+bed:1 navn:Lyng art:bubotuber
+år:1106
+
+art:bubotuber
+navn:Blåklokke
+år:1025
+
+bed:5 år:2007 art:tentakula
+vannet:ja
+navn:Ask
+
+art:tentakula år:tjuetjue bed:9 navn:Humle
+
+art:tentakula
+bed:12 år:3000
+navn:Humle
+
+år:1016 navn:Ek bed:2
+
+bed:11
+år:1737
+art:alrune
+
+lukt:søtlig
+bed:8 navn:Blåklokke år:1698
+art:DIPTAM
+
+navn:Rug bed:5
+art:diptam
+år:1210
+
+navn:Or
+kommentar:biter art:diptam bed:5 år:1077 gjødsel:dragemøkk
+
+bed:5 vannet:ja art:bubotuber år:1195 navn:Tyttebær
+
+navn:Or bed:6 år:1134
+art:diptam
+
+navn: år:1271
+art:tentakula bed:12
+
+vannet:ja bed:7 år:1636 art:bubotuber
+
+art:gjellegress
+navn:Kattemynte år:1789 bed:3
+
+navn:Or art:Gjellegress år:1866 vannet:ja bed:9
+
+år:1454 art:bubotuber vannet:nei
+kommentar:biter navn:Engkall bed:1
+
+bed:8 art:diptam navn:Mose
+år:1366
+
+art:bubotuber år:1906 gjødsel:dragemøkk navn:Løpstikke vannet:nei
+bed:5
+
+skjøtter:Spire
+bed:9 navn:Løpstikke år:1899
+art:alrune
+
+år:1306 notat:trenger-sol
+navn:T
+bed:1 art:alrune skjøtter:Spire
+
+navn:Kamille
+bed:11
+år:3000 art:bubotuber
+
+navn:Perikum
+art:alrune år:1163 bed:9
+
+navn:Salvie hanske:påkrevd art:diptam bed:12 år:1449
+
+bed:0 navn:Timian hanske:påkrevd art:tentakula år:1341
+
+bed:6
+år:1546
+navn:Engkall notat:trenger-sol art:tentakula
+
+art:alrune navn:Humle
+bed:12 år:1884
+
+år:1811 bed:5 art:gjellegress navn:Kamille
+
+art:brennesle
+bed:10 år:1132 skjøtter:Spire kommentar:biter navn:Dill
+
+navn:Isop art:diptam år:1014
+
+navn:Løpstikke art:gjellegress hanske:påkrevd
+år:2016
+bed:4
+
+år:1351 bed:3 navn:Perikum art:alrune
+
+lukt:søtlig art:brennesle år:1748 bed:12 navn:Mynte
+
+art:tentakula navn:Salvie år:1975
+
+hanske:påkrevd gjødsel:dragemøkk
+art:alrune
+år:1000 navn:Humle bed:3
+
+år:1322 art:alrune
+navn:Or vannet:ja
+bed:11
+
+art:diptam notat:vannet navn:Engkall bed:6
+
+art:diptam år:1354 navn:Ek bed:9 notat:trenger-sol
+
+år:1547
+bed:5
+art:bubotuber navn:Rosmarin
+
+art:diptam navn:Mose vannet:nei bed:4 år:1856 skjøtter:Spire
+
+art:tentakula år:20x6
+bed:10
+navn:Perikum
+
+bed:1 art:gjellegress skjøtter:Spire navn:S
+lukt:søtlig
+år:1269
+
+vannet:nei bed:8 år:1994 vannet:ja navn:Rug art:diptam
+
+navn:Ek
+bed:4 år:1549
+art:alrune notat:vannet
+
+art:tentakula hanske:påkrevd bed:7 gjødsel:dragemøkk navn:Or år:1928
+
+år:1506
+navn:S art:gjellegress bed:11
+
+bed:11
+vannet:nei
+art:diptam navn:Ek år:1857
+
+art:bubotuber kommentar:biter år:1737 navn:Ask bed:6
+
+år:1709
+navn:Humle art:bubotuber bed:4
+
+notat:vannet navn:Lavendel år:1125 art:bubotuber
+vannet:ja
+bed:12
+
+bed:7 navn:Hjertegras år:1030
+
+år:1665 navn:Perikum bed:10 lukt:søtlig art:alrune
+
+bed:11 art:diptam
+navn:Perikum vannet:ja
+
+bed:10
+navn:Ryllik art:bubotuber
+notat:trenger-sol år:1350
+
+bed:10
+navn:Or art:tentakula
+år:2026
+
+hanske:påkrevd
+bed:2
+navn:T art:alrune år:1325 vannet:nei
+
+art:diptam
+navn:Dill skjøtter:Spire
+år:1405 bed:20
+
+år:1872 navn:Perikum bed:3
+
+år:1764 vannet:nei
+navn:Dill art:diptam
+bed:3
+
+art:bubotuber navn:Hjertegras år:1150
+kommentar:biter bed:1
+
+år:1407 art:bubotuber navn:Ryllik bed:6
+
+kommentar:biter bed:12 art:tentakula år:1173
+navn:Malurt
+
+bed:9 år:1815
+navn:Å art:alrune
+
+art:gjellegress navn:Ek vannet:nei bed:2 skjøtter:Spire år:1742
+
+vannet:nei bed:12 art:tentakula skjøtter:Spire navn:Bregne år:1213
+
+navn:Lyng
+art:alrune
+år:1404 bed:8
+
+bed:10 art:bubotuber
+navn:Kattemynte
+år:1476
+
+art:tentakula navn:Engkall
+år:1455
+vannet:nei bed:9
+
+år:1854
+art:brennesle bed:6 notat:trenger-sol
+navn:Timian hanske:påkrevd
+
+navn:Å art:gjellegress kommentar:biter år:1962
+vannet:ja
+bed:11
+
+art:bubotuber år:20x6 bed:7 navn:Valeriana
+
+bed:3 notat:vannet navn:T art:alrune år:1588 lukt:søtlig
+
+gjødsel:dragemøkk navn:Valeriana år:1272 bed:1 art:tentakula
+
+år:1621 navn:Blåklokke art:alrunee notat:vannet bed:5
+
+bed:12 år:1810 hanske:påkrevd art:bubotuber navn:Timian gjødsel:dragemøkk
+
+navn:S
+art:alrune år:1628
+bed:1 vannet:ja
+
+år:2026 art:gjellegress lukt:søtlig notat:vannet bed:1
+navn:Ryllik
+
+bed:7
+notat:trenger-sol kommentar:biter navn:Blåklokke år:1141 art:alrunee
+
+år:1236 hanske:påkrevd
+art:tentakula
+bed:5 navn:Engkall vannet:nei
+
+art:kløver bed:8 navn:Kattemynte år:1215
+
+hanske:påkrevd år:1105 navn:Ek bed:1 art:gjellegress
+
+art:tentakula bed:4
+notat:vannet
+navn:Bregne
+
+art:kløver notat:vannet gjødsel:dragemøkk år:1777 bed:6 navn:Blåklokke
+
+navn:Rug art:diptam bed:4 år:1737
+skjøtter:Spire
+vannet:nei
+
+art:gjellegress
+år:1654 navn:Perikum bed:2
+
+navn:Isop
+år:1957 art:alrunee
+bed:10
+
+bed:2 notat:vannet navn:Siv art:gjellegress år:1864
+kommentar:biter
+
+bed:8 vannet:nei art:tentakel år:1927 navn:Humle
+
+vannet:ja
+år:1645 bed:2
+navn:Tyttebær
+
+bed:7 navn:Tyttebær år:1633
+art:bubotuber
+
+gjødsel:dragemøkk
+navn:Ryllik bed:10 art:tentakula år:1193
+
+år:1493 bed:6 navn:Salvie
+notat:vannet art:gjellegress
+
+navn:Humle notat:vannet bed:10 art:bubotuber år:1338
+
+bed:11 år:1000 gjødsel:dragemøkk art:tentakula navn:Kjørvel
+
+bed:11 år:1699 lukt:søtlig vannet:nei art:alrune navn:T
+
+art:tentakula notat:vannet bed:1 år:2027 navn:Kattemynte
+
+navn:Perikum
+bed:2 år:1396 art:tentakula gjødsel:dragemøkk
+vannet:ja
+
+år:1358 bed:1 kommentar:biter art:gjellegress navn:Blåklokke
+
+navn:Or
+år:1976 bed:8
+art:diptam
+
+art:tentakula bed:7
+notat:trenger-sol navn:Bregne notat:vannet år:1669
+
+år:1832 navn:Ek
+bed:5 art:gjellegress
+
+art:diptam
+navn:Ask vannet:nei
+bed:11 år:1276
+
+bed:6 art:alrune skjøtter:Spire år:1760 navn:Timian
+
+art:Gjellegress bed:1 gjødsel:dragemøkk
+navn:Ek år:1735
+
+kommentar:biter navn:Ask
+år:1125 bed:2
+art:gjellegress
+
+skjøtter:Spire år:1468 navn:Humle art:bubotuber gjødsel:dragemøkk
+
+bed:3 art:tentakula år:1000 navn:Or
+
+år:1719 art:gjellegress bed:6
+
+navn:Lyng bed:12 år:1587 art:alrune
+skjøtter:Spire
+
+bed:1 art:alrune år:1000 notat:vannet
+navn:Tyttebær vannet:ja
+
+art:diptam navn:Valeriana bed:1
+år:1708
+
+art:Alrune år:1463 navn:Salvie bed:12
+
+vannet:ja art:tentakula navn:Hjertegras
+bed:11
+år:1439
+
+art:tentakula bed:11 år:1036 skjøtter:Spire navn:T
+
+art:diptam navn:Humle bed:5 år:1624
+
+bed:3 lukt:søtlig år:1394 art:alrune
+navn:Tyttebær
+
+art:bubotuber kommentar:biter bed:8 vannet:ja navn:Rosmarin
+år:1239
+
+år:1378 bed:3 art:bubotuber navn:Blåklokke
+
+navn:Isop
+hanske:påkrevd art:Alrune bed:7 år:1710
+
+år:1629 navn:Tyttebær
+art:bubotuber
+bed:2
+
+navn:Humle art:gjellegress
+lukt:søtlig år:1254 skjøtter:Spire
+
+år:1725 lukt:søtlig
+navn:Tyttebær
+bed:10 gjødsel:dragemøkk
+
+år:1780
+art:diptam bed:2
+navn:Hyll
+
+år:1502 art:tentakula navn:Kattemynte bed:2
+
+navn:Lavendel art:tentakula bed:5
+år:1053
+
+år:1896 navn:Malurt bed:8 art:alrune
+
+bed:11 lukt:søtlig navn:Ek art:bubotuber år:1191
+
+år:1520
+art:diptam bed:11
+navn:Ask
+
+art:alrune vannet:nei år:tjuetjue bed:12 navn:Siv
+
+skjøtter:Spire art:alrune år:1000 bed:4 notat:vannet navn:Lyng
+
+art:tentakel
+år:1246
+notat:vannet navn:Bregne bed:9
+
+art:alrune år:600
+navn:Ask
+bed:4
+
+art:bubotuber kommentar:biter
+navn:Ek bed:7 år:2000 vannet:nei
+
+art:Alrune bed:6
+år:1281 navn:Dill
+
+bed:3
+navn:Ringblomst
+art:alrune
+
+vannet:nei
+gjødsel:dragemøkk bed:11
+år:1952 art:alrune navn:S
+
+art:alrune
+bed:12 notat:trenger-sol navn:Isop år:1659
+
+navn:Ryllik bed:3
+skjøtter:Spire
+art:alrune år:1484
+
+navn:Or
+år:1888 vannet:ja
+notat:vannet bed:8 art:alrune
+
+bed:1 art:bubotuber
+år:1349 navn:T
+
+bed:2 lukt:søtlig navn:Lavendel notat:trenger-sol art:diptam år:1342
+
+navn:Kjørvel skjøtter:Spire
+art:tentakula
+år:1307
+
+navn:Ask
+bed:5 vannet:nei
+år:2016 art:bubotuber
+
+navn:Mose år:1000 bed:7 art:alrune
+
+bed:4 kommentar:biter
+notat:vannet år:1745 navn:T art:bubotuber
+
+bed:1 kommentar:biter
+notat:vannet
+år:1215 navn:Rug art:tentakula
+
+bed:12 hanske:påkrevd navn:Ryllik år:1386 art:tentakula
+
+notat:vannet bed:6 år:1467
+hanske:påkrevd
+navn:Ek
+
+navn:Perikum art:diptam skjøtter:Spire
+bed:5
+år:1257
+
+år:1128 art:bubotuber
+bed:11 navn:Salvie
+
+art:bubotuber år:1558
+bed:7 navn:Ek
+kommentar:biter
+
+år:1000 bed:4
+hanske:påkrevd art:alrune navn:Siv
+
+år:1603 notat:trenger-sol
+bed:9 navn:Blåklokke
+art:bubotuber
+
+navn:Salvie år:1184 bed:9
+
+år:2018 hanske:påkrevd bed:2 art:tentakula navn:Siv
+
+navn:Perikum år:1674 art:bubotuber bed:7
+
+navn:Ringblomst bed:5 art:tentakula år:1817
+
+bed:12 art:gjellegress
+navn:Blåklokke år:1834 hanske:påkrevd
+
+art:gjellegress bed:4 hanske:påkrevd år:1852 navn:Malurt
+
+bed:0 art:bubotuber år:1043 kommentar:biter vannet:nei navn:Salvie
+
+art:gjellegress vannet:ja
+år:20x6
+navn:Lyng bed:7
+
+art:gjellegress bed:4 skjøtter:Spire navn:Timian år:1233 vannet:nei
+
+gjødsel:dragemøkk art:tentakula år:1702 lukt:søtlig bed:8 navn:
+
+art:bubotuber navn:Or
+hanske:påkrevd
+bed:6 år:1759
+
+år:1431
+navn:Perikum
+bed:5 art:Alrune
+
+år:2027 bed:1 art:gjellegress
+navn:Kamille kommentar:biter
+
+bed:8 navn:Hjertegras vannet:ja
+art:alrunee år:1503 skjøtter:Spire
+
+notat:vannet år:1006 art:løvetann bed:7 navn:Rosmarin
+
+bed:10 år:1308 art:alrune gjødsel:dragemøkk navn:Isop
+notat:vannet
+
+navn:Lavendel art:gjellegress
+år:1215 vannet:ja bed:4b
+
+navn:Humle
+år:1025
+bed:4 art:diptam
+
+år:1258
+bed:7 skjøtter:Spire navn:
+art:bubotuber
+
+art:bubotuber bed:1
+navn:Lavendel
+år:1152
+
+navn:Engkall art:diptam skjøtter:Spire bed:7
+år:2006
+
+bed:11
+kommentar:biter
+navn:Kattemynte art:tentakula notat:trenger-sol år:1614
+
+art:alrune bed:2 år:1291 navn:Å
+
+bed:6
+år:999 navn:Timian
+art:alrune
+
+kommentar:biter
+navn:Ek art:gjellegress bed:6
+år:1764
+
+art:diptam navn:Kjørvel bed:11 år:1560
+
+navn:Kjørvel bed:1 art:gjellegress år:1594 lukt:søtlig vannet:ja
+
+navn:Valeriana bed:2
+art:gjellegress år:tjuetjue
+
+art:diptam år:1000
+bed:4 notat:vannet navn:Hyll
+
+bed:6 navn:Ryllik
+art:alrune vannet:ja år:600
+
+år:1213 art:diptam bed:11 vannet:nei navn:Løpstikke
+
+navn:Rosmarin år:1227 notat:vannet bed:10
+
+bed:12
+år:1813
+art:tentakula
+
+bed:12 år:2026
+vannet:nei navn:Hjertegras art:diptam
+
+år:1625 art:bubotuber bed:2 lukt:søtlig gjødsel:dragemøkk navn:Ringblomst
+
+bed:1 skjøtter:Spire år:1627 art:tentakula navn:Ringblomst
+
+navn:Ek kommentar:biter art:diptam bed:6
+
+art:alrune
+notat:trenger-sol år:1936
+navn:Mynte vannet:nei bed:2
+
+lukt:søtlig bed:8 vannet:nei navn:Blåklokke art:tentakula år:20x6
+
+hanske:påkrevd
+navn:Isop art:diptam bed:11
+år:1846
+
+art:diptam bed:9 navn:Ask år:1278 notat:trenger-sol
+
+bed:1 år:1326 kommentar:biter art:alrune
+
+navn:Å bed:4 art:tentakula år:1553
+
+navn:Lavendel år:1926 kommentar:biter bed:6 notat:trenger-sol art:alrune
+
+navn:Tyttebær vannet:nei art:gjellegress bed:10 år:1826
+
+bed:12 år:2026 art:alrune navn:Salvie gjødsel:dragemøkk
+
+notat:vannet art:tentakula
+år:1438
+navn:Rug
+
+lukt:søtlig
+år:600
+notat:trenger-sol art:tentakula bed:11 navn:Timian
+
+art:tentakula navn:Mynte bed:2 år:1415
+
+navn:Hjertegras
+art:bubotuber lukt:søtlig bed:4 år:2004
+
+år:1249 vannet:nei art:diptam bed:7
+
+bed:9 navn:Hyll
+art:alrune
+år:2027
+
+notat:vannet
+navn:Rug art:diptam
+bed:4 år:1799
+
+bed:1 art:bubotuber navn:Løpstikke år:1441
+
+år:1896 art:alrunee navn:Hjertegras
+bed:12
+
+hanske:påkrevd gjødsel:dragemøkk art:bubotuber år:1242 bed:11 navn:T
+
+år:1640 bed:20 notat:trenger-sol lukt:søtlig
+art:bubotuber
+navn:Timian
+
+bed:11 navn:Mynte hanske:påkrevd år:1196 art:gjellegress notat:trenger-sol
+
+bed:5 år:1594 art:gjellegress navn:
+
+navn:Ek lukt:søtlig bed:1 art:alrune vannet:nei år:1982
+
+bed:1
+gjødsel:dragemøkk navn:Dill art:brennesle
+år:1332 notat:vannet
+
+år:1424
+navn:Isop
+art:diptam kommentar:biter notat:trenger-sol
+
+år:1081 bed:12
+navn:Ask art:alrune
+
+bed:12
+art:alrune år:1558 navn:Ringblomst
+
+lukt:søtlig år:1964 bed:9 art:bubotuber notat:vannet navn:Ringblomst
+
+bed:7 år:1626
+navn:Valeriana art:tentakula
+
+notat:vannet bed:1 art:gjellegress år:1493 navn:Humle
+
+vannet:ja vannet:nei navn:Hyll år:1891 bed:3
+
+bed:3 år:1145 notat:vannet navn:Humle
+art:gjellegress
+
+år:1982 navn:Ryllik bed:1 art:alrune
+
+navn:Or art:bubotuber
+år:1151
+bed:10
+
+bed:4 art:tentakula vannet:nei navn:Rug hanske:påkrevd
+
+år:3000 navn:Kjørvel notat:trenger-sol art:bubotuber bed:2
+
+år:1135
+navn:Rug
+art:gjellegress bed:1
+
+art:alrune notat:vannet hanske:påkrevd bed:1 år:1347 navn:Blåklokke
+
+art:tentakula navn:Rosmarin bed:7
+
+år:1965 navn:Siv gjødsel:dragemøkk bed:9 notat:vannet
+art:diptam
+
+art:bubotuber navn:Blåklokke bed:11 år:tjuetjue
+
+vannet:ja
+bed:4 notat:trenger-sol år:1940
+navn:Kattemynte
+
+notat:trenger-sol år:1997 art:bubotuber navn:Rug bed:4 kommentar:biter
+
+år:600 art:diptam gjødsel:dragemøkk bed:9 navn:Timian
+
+art:diptam år:1288
+bed:3 navn:Rug
+
+bed:5 år:1262 notat:trenger-sol art:gjellegress hanske:påkrevd
+
+år:2002 navn:Siv art:alrune vannet:ja gjødsel:dragemøkk bed:12
+
+navn:Tyttebær art:bubotuber
+notat:trenger-sol vannet:nei bed:1 år:1286
+
+år:1909
+art:gjellegress notat:trenger-sol navn:Valeriana
+bed:9
+
+navn:Kattemynte bed:12 art:diptam år:1249 vannet:nei gjødsel:dragemøkk
+
+år:1024 bed:7
+navn:Hyll art:tentakula
+
+navn:Kjørvel hanske:påkrevd art:alrune
+lukt:søtlig
+bed:12
+
+art:Alrune
+år:1619
+notat:trenger-sol bed:3 navn:Tyttebær
+
+navn:Mose art:alrunee
+bed:4 år:1323
+
+art:tentakula år:1803
+skjøtter:Spire bed:8 notat:vannet navn:Lavendel
+
+bed:10 art:diptam år:2010 kommentar:biter hanske:påkrevd navn:Ek
+
+navn:Kamille lukt:søtlig bed:10 art:alrune år:1842
+
+art:bubotuber
+år:1620 navn:Isop vannet:nei bed:5
+kommentar:biter
+
+år:1423 bed:2
+art:alrune navn:Å
+
+navn:Rosmarin notat:trenger-sol år:1278 vannet:nei bed:12 art:tentakula
+
+art:tentakula navn:Blåklokke bed:10 år:1348
+
+navn: hanske:påkrevd notat:vannet bed:4 år:1329 art:gjellegress
+
+navn:Ek år:1660 bed:7 art:alrune
+
+art:alrune bed:2 vannet:ja navn:Rug
+
+lukt:søtlig art:bubotuber
+navn:Ek bed:-2 notat:vannet år:1679
+
+bed:2
+art:DIPTAM navn:Malurt år:1183
+
+år:1091
+art:bubotuber bed:8 navn:Bregne
+
+art:tentakula navn:Engkall år:1167 notat:trenger-sol bed:12
+
+navn:T bed:9 art:tentakula vannet:nei vannet:ja år:1922
+
+år:1416
+art:gjellegress
+navn:Valeriana
+
+kommentar:biter navn:Timian bed:3 år:1825 art:bubotuber
+
+navn:Tyttebær notat:vannet art:gjellegress bed:12 år:20x6
+
+art:DIPTAM
+vannet:ja år:1193
+bed:11 navn:Ask
+
+bed:8 år:1856 navn:Bregne
+
+år:1052
+bed:5 art:diptam navn:Tyttebær
+
+bed:1
+år:1819 notat:trenger-sol
+art:tentakula navn:S
+
+navn:Valeriana art:diptam gjødsel:dragemøkk bed:13
+år:1392
+
+bed:9 navn:Or år:1838
+art:gjellegress
+
+bed:1 navn:Ryllik år:20x6 notat:trenger-sol art:bubotuber gjødsel:dragemøkk
+
+art:gjellegress
+bed:2 år:1641 navn:Ask
+
+år:1521
+bed:3
+navn:Lyng art:Alrune
+
+år:1609
+vannet:ja
+art:tentakula bed:2 navn:S
+
+år:1964
+navn:Ringblomst lukt:søtlig
+bed:12
+
+bed:1 navn:Mynte
+art:gjellegress skjøtter:Spire år:1679
+
+år:1065 art:gjellegress bed:2
+navn:Perikum
+
+navn:Ask
+art:bubotuber
+år:1159 bed:9
+
+art:alrune bed:10
+år:20x6
+navn:Blåklokke
+
+år:1020 art:diptam navn:Lyng bed:3
+
+navn:Ringblomst år:1168 bed:tre art:bubotuber notat:vannet
+
+år:1855
+bed:3 notat:trenger-sol navn:Humle
+
+art:diptam navn:Blåklokke vannet:ja år:999 bed:6 notat:trenger-sol
+
+navn:Kamille art:DIPTAM år:1611 gjødsel:dragemøkk bed:10
+
+bed:3 art:bubotuber
+navn:Rug
+lukt:søtlig gjødsel:dragemøkk år:1991
+
+bed:1
+vannet:nei
+navn:Lyng skjøtter:Spire år:1018
+
+bed:13
+art:gjellegress
+år:1105 navn:Kattemynte
+
+art:diptam navn:Lyng år:1926 bed:9
+
+art:tentakula notat:vannet navn:Timian bed:9 år:1312
+hanske:påkrevd
+
+bed:12 navn:Mynte
+år:1836 notat:vannet art:bubotuber
+
+bed:20 år:1918 art:bubotuber navn:Kjørvel
+
+navn:Ringblomst art:alrune bed:3 år:1506
+
+navn:Valeriana art:bubotuber vannet:nei
+år:1394
+
+art:bubotuber navn:Valeriana år:1000 bed:10
+
+skjøtter:Spire bed:9
+år:1953
+art:bubotuber navn:S
+
+år:1974
+navn:Lavendel art:gjellegress bed:5 gjødsel:dragemøkk
+
+art:diptam bed:10
+år:1054
+
+bed:10 vannet:nei notat:trenger-sol art:diptam
+år:1190 navn:Ek
+
+art:tentakula navn:Dill vannet:nei bed:9
+
+år:1823 art:kløver bed:8 notat:vannet navn:Valeriana
+
+navn:Løpstikke art:bubotuber vannet:nei år:1697
+
+navn:Or vannet:nei notat:vannet
+år:1755
+art:bubotuber
+
+år:1676 bed:3
+navn:Bregne
+vannet:nei
+
+navn:Ek art:alrune år:1912 bed:9 vannet:nei
+kommentar:biter
+
+notat:trenger-sol bed:5 art:diptam
+notat:vannet år:1405
+navn:S
+
+bed:3 notat:vannet navn:Dill art:bubotuber skjøtter:Spire
+
+kommentar:biter navn:Lavendel vannet:nei bed:7 art:alrune
+år:1000
+
+bed:9 notat:vannet art:tentakula år:1316
+navn:Løpstikke
+lukt:søtlig
+
+navn:Siv bed:7
+år:1800
+art:tentakula
+
+år:1038 navn:Siv art:diptam notat:trenger-sol hanske:påkrevd
+
+navn:Bregne bed:5 art:alrune år:1581 hanske:påkrevd
+
+år:1154 art:bubotuber vannet:ja notat:vannet navn:Perikum
+
+år:1680 navn:Løpstikke bed:6 art:brennesle vannet:nei kommentar:biter
+
+art:diptam navn:Ask hanske:påkrevd vannet:nei bed:3
+år:1032
+
+år:2019
+vannet:ja bed:12 navn:Tyttebær art:bubotuber
+
+navn:Kattemynte
+art:diptam år:1183
+bed:13 skjøtter:Spire
+
+kommentar:biter bed:10 navn:Salvie notat:trenger-sol art:gjellegress år:1396
+
+bed:7
+art:alrune år:1000
+gjødsel:dragemøkk vannet:nei navn:Mose
+
+navn:Isop bed:3 år:3000 art:bubotuber
+
+notat:trenger-sol vannet:nei år:1170 navn:Valeriana art:alrune bed:12
+
+navn:Tyttebær hanske:påkrevd bed:12 art:bubotuber
+
+kommentar:biter år:1624 art:diptam
+bed:1
+navn:Rosmarin
+
+navn:Siv år:1283
+art:tentakula notat:vannet
+bed:1
+
+gjødsel:dragemøkk notat:trenger-sol bed:4 navn:Tyttebær art:diptam år:1189
+
+år:1431 bed:2 art:gjellegress gjødsel:dragemøkk navn:Lyng notat:vannet
+
+kommentar:biter
+navn:Blåklokke art:tentakula notat:trenger-sol
+år:1996 bed:8
+
+kommentar:biter art:gjellegress
+navn:Blåklokke år:1730
+
+skjøtter:Spire navn:Or
+år:1266
+art:diptam
+
+bed:12 vannet:ja navn:Ringblomst lukt:søtlig år:1487
+
+navn:Tyttebær vannet:nei år:1791
+art:bubotuber notat:vannet bed:7
+
+navn:Engkall år:20x6
+bed:9 art:gjellegress
+
+navn:Engkall
+art:bubotuber bed:4 år:1620
+
+bed:1
+notat:vannet år:3000 art:diptam hanske:påkrevd
+navn:Isop
+
+art:tentakula
+navn:T lukt:søtlig vannet:nei år:1523 bed:11
+
+bed:12 skjøtter:Spire år:1692 navn:Dill hanske:påkrevd art:Gjellegress
+
+art:gjellegress navn:Lyng
+bed:9
+år:1235
+
+bed:8 lukt:søtlig år:1622 art:bubotuber
+navn:Humle
+
+år:1864 navn:Malurt bed:11 lukt:søtlig
+art:gjellegress
+
+notat:vannet
+navn:Å bed:6 art:gjellegress
+år:1154
+
+vannet:nei lukt:søtlig år:1913 navn:Salvie
+art:alrune
+
+navn:Valeriana art:alrune bed:8
+
+bed:4 hanske:påkrevd
+art:bubotuber
+år:1460
+
+navn:Dill art:bubotuber bed:12 år:1574
+
+bed:6 år:1302 navn:Siv art:bubotuber notat:trenger-sol vannet:ja
+
+år:1288
+art:gjellegress bed:4 gjødsel:dragemøkk
+navn:Or
+
+bed:2 art:gjellegress navn:Tyttebær år:600
+gjødsel:dragemøkk vannet:ja
+
+bed:4b år:1358 navn:Dill
+art:gjellegress
+
+hanske:påkrevd
+navn:Engkall
+art:gjellegress år:1200 bed:12
+
+bed:1 art:tentakula notat:vannet vannet:nei år:1615 navn:Å
+
+art:bubotuber kommentar:biter
+bed:7
+år:1186
+
+art:alrune bed:10
+navn:Rug
+notat:vannet år:2026
+
+bed:2
+art:bubotuber navn:Rosmarin år:1043
+
+art:gjellegress navn:Mynte bed:4 år:1220
+
+navn:Hjertegras gjødsel:dragemøkk art:alrune bed:3
+notat:vannet
+år:1299
+
+vannet:ja bed:12 år:1935 art:diptam gjødsel:dragemøkk navn:Kattemynte
+
+navn:Tyttebær art:alrunee år:1682 bed:6
+
+vannet:ja
+art:alrune navn:Siv
+bed:6 år:1205
+
+bed:1 navn:Siv år:1000 art:gjellegress
+
+bed:6 år:1024 art:tentakula vannet:nei navn:Humle
+
+år:1621 art:alrune navn:Lyng
+
+hanske:påkrevd navn:Siv
+år:1815 bed:3 art:bubotuber
+
+art:alrune hanske:påkrevd
+navn:Kjørvel år:1215
+
+art:tentakula
+år:1258
+navn:Rosmarin bed:0
+
+bed:10 art:bubotuber år:1188 skjøtter:Spire vannet:nei
+
+hanske:påkrevd navn:Salvie år:1398
+notat:vannet bed:10
+
+art:diptam kommentar:biter år:1857 navn:Ask bed:8
+
+navn:Valeriana
+art:bubotuber år:1140 bed:13
+
+bed:9 år:tjuetjue
+skjøtter:Spire art:gjellegress navn:Engkall
+
+art:gjellegress bed:12
+år:1242
+navn:Rug
+
+kommentar:biter år:2026 bed:9 navn:Kamille art:bubotuber
+
+art:gjellegress
+bed:12
+navn:Løpstikke år:1167
+
+art:alrune år:2026
+skjøtter:Spire navn:Kjørvel vannet:nei
+bed:7
+
+bed:2 art:gjellegress navn:Rug
+notat:vannet
+år:1256
+
+navn:Lyng bed:3 år:1072
+vannet:nei art:alrunee
+
+navn:Humle
+bed:2
+notat:vannet art:alrune år:1000
+
+navn:Lavendel år:1312
+art:bubotuber
+
+skjøtter:Spire navn:Lavendel art:diptam kommentar:biter år:1307 bed:6
+
+art:gjellegress
+vannet:ja navn:Tyttebær år:1618
+bed:10
+
+art:diptam
+år:1492 hanske:påkrevd
+bed:3 gjødsel:dragemøkk
+
+år:1356 vannet:ja
+navn:Ek notat:vannet bed:1 art:tentakula
+
+bed:11
+år:1431 art:diptam kommentar:biter navn:Timian
+
+år:1850
+skjøtter:Spire art:diptam navn:Mynte
+bed:5
+
+navn:Salvie
+år:1740 bed:1 skjøtter:Spire art:tentakula
+lukt:søtlig
+
+navn:Ryllik år:1547 bed:10 notat:vannet
+skjøtter:Spire art:bubotuber
+
+art:bubotuber kommentar:biter
+navn:Hyll år:1722
+vannet:ja
+
+år:1486
+bed:2 art:alrune navn:Salvie
+
+bed:8 notat:vannet år:1000 navn:Isop
+art:bubotuber
+
+år:2027 kommentar:biter navn:Blåklokke bed:8
+art:tentakula
+
+art:alrunee år:1703
+navn:Rosmarin bed:9
+
+lukt:søtlig navn:Perikum art:tentakula notat:vannet bed:11
+
+navn:Lyng art:bubotuber
+år:1885 skjøtter:Spire
+bed:12
+
+art:tentakula lukt:søtlig bed:4 år:1417 navn:Salvie
+
+år:2005
+art:bubotuber navn:Malurt bed:6
+
+navn: art:alrune bed:9 år:1534
+
+vannet:ja art:brennesle navn:Siv
+bed:1
+år:1529
+
+bed:13 navn:Perikum art:tentakula
+år:1797
+
+notat:trenger-sol
+art:alrune hanske:påkrevd år:1956 bed:11 navn:Engkall
+
+navn:
+bed:7 art:gjellegress skjøtter:Spire år:1360
+vannet:ja
+
+art:alrune
+navn:Engkall bed:11
+
+bed:4 art:bubotuber navn:Kjørvel
+år:1499
+
+bed:3 år:1116 navn:Malurt lukt:søtlig gjødsel:dragemøkk
+
+år:1068 navn:Malurt
+art:alrune
+bed:12
+
+art:bubotuber bed:1
+år:1325 navn:Mynte
+
+notat:trenger-sol år:1560
+art:tentakula navn:Ek
+bed:12
+
+art:diptam år:1046 notat:trenger-sol vannet:nei bed:4 navn:Mynte
+
+år:1619 notat:trenger-sol art:bubotuber
+navn:Hyll bed:8
+
+bed:11
+art:bubotuber notat:vannet navn:Tyttebær
+
+år:1877
+notat:vannet navn:Ryllik vannet:ja bed:11
+
+navn:Or bed:11 notat:vannet vannet:ja
+år:2018 art:diptam
+
+art:diptam skjøtter:Spire bed:4
+navn:Tyttebær
+år:1184
+
+vannet:ja navn:Rug notat:trenger-sol art:gjellegress bed:3 år:600
+
+navn:Ek
+år:1381 art:diptam
+bed:14
+
+navn:Salvie bed:3
+skjøtter:Spire
+år:1834 art:tentakula
+
+bed:tre
+skjøtter:Spire år:1743
+art:bubotuber navn:Or
+
+bed:5
+år:1338
+art:bubotuber navn:Bregne
+
+art:DIPTAM bed:11
+år:1943 skjøtter:Spire navn:Mynte
+
+navn:
+vannet:nei
+art:tentakula år:1013 bed:5 skjøtter:Spire
+
+år:2026 bed:1 gjødsel:dragemøkk art:gjellegress navn:Blåklokke vannet:nei
+
+bed:5
+år:1066
+art:bubotuber navn:Kattemynte
+
+art:bubotuber år:1975 vannet:ja notat:trenger-sol bed:14
+navn:Or
+
+navn:Hyll år:2000 bed:-2 art:alrune
+
+navn:Kamille år:1205 art:tentakula
+
+art:tentakula bed:5 kommentar:biter år:1210 navn:Ek hanske:påkrevd
+
+kommentar:biter år:1852 art:tentakula
+vannet:nei navn: bed:5
+
+skjøtter:Spire
+navn:Ringblomst bed:11
+år:1722 notat:vannet
+
+skjøtter:Spire
+navn:Kattemynte
+bed:4 art:tentakula hanske:påkrevd år:1193
+
+år:1485
+art:gjellegress bed:11
+navn:Lavendel
+
+bed:7 notat:vannet navn: art:tentakula år:1126
+
+navn:Kamille art:løvetann
+år:1835 bed:7
+
+navn:Løpstikke art:bubotuber år:1663 bed:13
+
+art:gjellegress år:1090
+bed:10 vannet:nei
+navn:Hyll
+
+bed:11
+art:bubotuber hanske:påkrevd navn:Malurt
+
+år:1640 navn:Isop bed:5
+art:gjellegress
+
+bed:2 art:diptam år:tjuetjue
+navn:Siv
+gjødsel:dragemøkk hanske:påkrevd
+
+bed:12 år:1304 navn:Tyttebær art:gjellegress
+
+art:gjellegress
+bed:5
+lukt:søtlig år:1000 navn:Ringblomst
+
+år:1645 art:gjellegress navn:Dill notat:vannet bed:1
+
+bed:10 år:1906 art:bubotuber navn:T
+
+hanske:påkrevd år:1060 navn:Hyll art:diptam notat:trenger-sol bed:11
+
+bed:7 hanske:påkrevd vannet:nei art:gjellegress navn:Ringblomst
+
+bed:5 skjøtter:Spire gjødsel:dragemøkk art:tentakula
+navn:Mose
+
+art:diptam navn:Siv
+bed:6
+vannet:ja
+
+år:20x6 art:alrune vannet:ja bed:9 navn:Dill
+
+skjøtter:Spire år:1225 navn:S bed:2 art:diptam
+
+art:tentakula bed:4b
+vannet:ja
+navn:Ringblomst år:1200
+
+bed:1
+art:Alrune vannet:ja år:1950 navn:Malurt
+
+navn:Ask
+bed:7
+år:1344 art:gjellegress
+
+bed:11 art:bubotuber år:1007
+gjødsel:dragemøkk
+
+bed:5 navn:T notat:trenger-sol vannet:ja art:bubotuber
+år:1387
+
+bed:1
+navn:Hjertegras år:1725
+art:gjellegress
+
+art:tentakula
+navn:Kattemynte
+år:1686 notat:vannet
+
+år:1998 art:alrune navn:Kjørvel bed:4
+
+navn:Timian
+art:bubotuber
+bed:10 år:1740
+
+lukt:søtlig hanske:påkrevd år:1000 art:bubotuber navn:Løpstikke bed:2
+
+år:1442 gjødsel:dragemøkk bed:1 navn:Lavendel art:diptam
+
+art:tentakula
+år:2027 navn:Kamille bed:12
+
+navn:Mose
+notat:vannet år:1340 art:gjellegress bed:2
+
+år:1988 art:diptam gjødsel:dragemøkk navn:Kamille vannet:nei
+
+hanske:påkrevd år:1550
+art:tentakula navn:Rug
+
+navn:Tyttebær art:bubotuber bed:5 år:1924
+
+hanske:påkrevd art:diptam år:1227 navn:Rosmarin lukt:søtlig
+
+gjødsel:dragemøkk bed:5 skjøtter:Spire art:gjellegress
+navn:Isop
+
+bed:10 år:1259
+art:løvetann
+navn:Timian
+
+bed:12
+hanske:påkrevd år:1526 art:gjellegress navn:Siv
+
+år:1814
+art:gjellegress bed:-2
+navn:Løpstikke
+
+hanske:påkrevd navn:Dill bed:5 år:1979
+vannet:ja art:alrune
+
+gjødsel:dragemøkk navn:Ask
+år:1385
+art:bubotuber
+
+art:gjellegress år:1028 bed:8 navn:Ryllik
+
+navn:Dill
+bed:2 art:diptam vannet:nei
+kommentar:biter
+
+navn:Or vannet:nei art:diptam bed:1 notat:trenger-sol år:1504
+
+år:1211 skjøtter:Spire art:gjellegress navn:Mynte bed:6 vannet:ja
+
+bed:5
+navn:Ek
+art:gjellegress år:1255
+
+år:1000 art:gjellegress gjødsel:dragemøkk
+bed:4
+hanske:påkrevd navn:Isop
+
+skjøtter:Spire
+art:alrune bed:9
+år:2027 navn:Humle
+
+år:1274 kommentar:biter navn:Blåklokke
+bed:11 lukt:søtlig
+art:gjellegress
+
+år:1117 vannet:ja
+bed:8 navn:Isop lukt:søtlig art:tentakel
+
+navn:Malurt bed:5 art:Gjellegress
+år:1949
+
+navn:Å art:alrune bed:3 gjødsel:dragemøkk år:1371
+kommentar:biter
+
+år:1790 bed:8 art:bubotuber navn:Or
+
+art:alrune
+navn:Or år:1641
+bed:9
+
+år:tjuetjue art:alrune bed:3 navn:Ringblomst
+notat:vannet
+
+bed:4 art:bubotuber år:1799
+navn:Perikum
+
+navn:Siv art:bubotuber år:1095 bed:20
+
+bed:5
+navn:Kamille
+art:alrunee år:1854
+
+art:bubotuber skjøtter:Spire navn:Å
+bed:7 år:1626 hanske:påkrevd
+
+bed:12 år:2026
+navn:Malurt art:gjellegress gjødsel:dragemøkk
+
+art:tentakula skjøtter:Spire år:1331 notat:trenger-sol
+bed:12 navn:Ek
+
+bed:4 år:1981 art:tentakula
+navn:Ek
+vannet:nei
+
+art:alrune notat:vannet bed:12 hanske:påkrevd navn:Å år:1707
+
+år:1236 bed:8
+hanske:påkrevd art:diptam
+navn:Salvie
+
+skjøtter:Spire år:1849 art:Alrune
+bed:6
+navn:Engkall
+
+år:1331 art:gjellegress
+bed:8
+navn:Ask
+
+notat:trenger-sol år:1011
+bed:2
+navn: art:gjellegress
+
+bed:11 år:1665
+art:kløver hanske:påkrevd navn:Rosmarin
+
+skjøtter:Spire navn:Engkall bed:10
+år:1000
+art:tentakula
+
+gjødsel:dragemøkk bed:1 art:gjellegress år:1258 navn:Kattemynte kommentar:biter
+
+år:1188
+navn:
+art:gjellegress bed:2
+
+år:1236 bed:11 art:alrune
+navn:Or
+
+hanske:påkrevd bed:6
+år:1715
+navn:Mose art:diptam
+
+notat:vannet år:1461 bed:3
+art:gjellegress
+navn:Ek lukt:søtlig
+
+art:bubotuber
+navn:Ask bed:7
+år:1634
+
+art:gjellegress bed:3
+hanske:påkrevd navn:Siv år:1264
+gjødsel:dragemøkk
+
+år:1259 vannet:ja bed:7 navn:Salvie art:tentakula
+
+navn:Tyttebær vannet:nei art:alrunee år:1574 bed:1
+
+vannet:nei bed:7 år:1537
+navn:Valeriana art:gjellegress kommentar:biter
+
+art:gjellegress bed:11 navn:Isop år:999
+
+år:600 bed:11 navn:Hyll art:diptam
+
+art:alrune navn:Ek år:1116
+bed:11
+
+notat:vannet bed:6
+år:1749 navn:Rosmarin art:diptam
+
+bed:1 år:1275 vannet:ja navn:Rosmarin art:alrunee
+
+år:1594
+art:diptam bed:4 navn:Salvie
+
+bed:1 år:1000 art:diptam notat:vannet navn:Ek lukt:søtlig
+
+bed:11 navn:Blåklokke år:1544 art:diptam
+
+år:1744
+skjøtter:Spire art:tentakula
+navn:Siv bed:7
+
+art:bubotuber
+år:1658 bed:5
+navn:Ask
+
+år:1356 bed:6 art:bubotuber navn:Ek hanske:påkrevd
+
+navn:Malurt hanske:påkrevd notat:vannet art:gjellegress bed:4b år:1503
+
+navn:Or vannet:ja år:1770 bed:8 art:diptam
+
+art:Gjellegress år:1044 vannet:nei navn:Blåklokke bed:2 vannet:ja
+
+bed:6
+art:tentakula
+gjødsel:dragemøkk år:1228
+
+år:1136 navn:Mynte bed:7
+kommentar:biter
+art:diptam
+
+bed:1
+hanske:påkrevd art:diptam
+navn:Ask år:1055 notat:trenger-sol
+
+notat:trenger-sol år:1981 navn:Bregne art:alrune kommentar:biter
+bed:4
+
+år:1639
+navn:Å art:gjellegress bed:2
+
+år:1508
+art:gjellegress navn:Rosmarin
+bed:2
+
+art:alrune bed:11 gjødsel:dragemøkk år:1270 notat:trenger-sol navn:Ask
+
+gjødsel:dragemøkk hanske:påkrevd bed:5 navn:Ek år:1759 art:tentakula
+
+bed:12
+vannet:nei art:tentakula år:1892
+navn:Ringblomst kommentar:biter
+
+notat:trenger-sol år:2012 art:gjellegress skjøtter:Spire bed:12 navn:Hjertegras
+
+bed:11
+art:tentakula navn:Mose år:1290
+
+hanske:påkrevd bed:0 navn:Løpstikke art:alrune vannet:ja
+år:1765
+
+art:alrune navn:Hjertegras
+bed:4 år:1487
+
+lukt:søtlig navn:Kamille art:alrune bed:7 år:tjuetjue
+
+hanske:påkrevd
+vannet:ja art:gjellegress bed:11
+navn:Lyng år:1834
+
+år:3000 hanske:påkrevd
+art:gjellegress
+vannet:nei bed:7 navn:Blåklokke
+
+navn:Dill art:tentakula bed:7 år:1438
+
+år:1730
+navn:Ek
+bed:9 art:DIPTAM
+
+år:1892 bed:1 navn:Ringblomst art:tentakula
+
+art:alrune
+bed:1 år:1855 navn:T
+
+bed:12
+navn:Ask
+år:1817 art:diptam
+
+art:tentakula år:1624 navn:Ringblomst bed:12
+
+kommentar:biter bed:12
+år:1556 navn:Bregne lukt:søtlig art:bubotuber
+
+år:1042 navn:Kamille bed:1 art:bubotuber
+
+bed:9 år:1549 navn:Lyng art:gjellegress
+
+bed:6 navn:Ryllik notat:trenger-sol år:1474
+art:alrune
+
+bed:1 navn:Malurt
+år:1386 art:tentakula
+
+gjødsel:dragemøkk navn:Siv art:løvetann år:1505
+bed:4
+
+bed:4 notat:trenger-sol art:tentakula navn:Salvie hanske:påkrevd år:2027
+
+bed:1
+navn:Mose
+art:gjellegress år:1042
+
+bed:10
+art:alrune navn:Ask
+
+lukt:søtlig
+år:1660
+bed:8 art:tentakula navn:Å
+
+år:1893 art:bubotuber bed:8 navn:Kamille
+
+art:alrune
+notat:trenger-sol
+navn:Malurt bed:3 år:1534
+
+bed:1
+år:1117 navn:Rug notat:vannet gjødsel:dragemøkk
+
+vannet:nei
+art:tentakula bed:2 navn:Isop
+
+navn:Løpstikke
+år:20x6
+bed:4 art:diptam
+
+år:1344 bed:11 vannet:nei hanske:påkrevd art:tentakula navn:Lyng
+
+art:gjellegress år:1664
+navn:Lyng
+bed:10
+
+hanske:påkrevd
+bed:14 navn:Lavendel
+år:1199 art:bubotuber
+
+gjødsel:dragemøkk bed:2 år:1787 art:tentakula navn:Rosmarin notat:vannet
+
+bed:1 navn:Lyng
+notat:trenger-sol art:gjellegress
+år:1924
+
+notat:trenger-sol
+bed:10 navn:Blåklokke
+art:alrune
+
+år:1751 navn:Siv bed:7 lukt:søtlig hanske:påkrevd art:alrune
+
+navn:Kamille
+år:2027 bed:7 art:alrune
+
+art:gjellegress år:1255 bed:12 navn:
+
+navn: art:alrune
+bed:1 år:1212
+
+navn:Isop bed:7
+vannet:nei
+år:1241 art:bubotuber
+
+år:1428
+vannet:ja navn:T art:diptam bed:7 hanske:påkrevd
+
+art:gjellegress hanske:påkrevd år:3000 navn:Hyll bed:6
+
+år:1389 art:diptam bed:12
+navn:Ask
+
+år:1129 bed:0 navn:Ringblomst hanske:påkrevd
+lukt:søtlig art:gjellegress
+
+bed:2 notat:trenger-sol art:tentakula hanske:påkrevd navn:Engkall
+
+bed:4
+art:bubotuber navn:Lyng
+år:1000
+
+bed:4b år:1429 art:bubotuber navn:Kattemynte
+
+år:2007
+vannet:ja bed:12 hanske:påkrevd
+art:alrune navn:Hjertegras
+
+art:tentakula notat:trenger-sol bed:4b
+år:1442
+navn:Mose
+
+bed:1 år:1397 navn:Kamille
+art:diptam
+
+år:1979 art:bubotuber navn:T bed:10
+
+år:1967
+navn:Dill kommentar:biter art:bubotuber bed:2
+
+bed:8
+år:1022 vannet:nei hanske:påkrevd navn:Ringblomst art:alrune
+
+bed:4 art:alrune navn: år:1377
+
+art:tentakula skjøtter:Spire
+bed:8 år:1998 navn:Engkall vannet:nei
+
+lukt:søtlig bed:1
+art:diptam kommentar:biter år:1628
+
+bed:7 art:bubotuber år:1253 navn:Hyll
+
+år:1238 navn:Or
+bed:6 art:diptam
+
+navn:Ek kommentar:biter bed:7 år:1202 skjøtter:Spire art:gjellegress
+
+år:1887
+gjødsel:dragemøkk vannet:nei navn:Ek bed:9
+
+år:1808 vannet:nei bed:4 navn:Tyttebær
+skjøtter:Spire
+art:Alrune
+
+skjøtter:Spire år:1599 vannet:ja art:brennesle bed:7 navn:Hyll
+
+navn:Rug år:1058
+bed:9
+art:diptam
+
+notat:trenger-sol år:1828 gjødsel:dragemøkk art:diptam
+navn:Rosmarin bed:2
+
+år:1519 navn:Or art:tentakula bed:12
+
+art:bubotuber bed:8
+notat:trenger-sol navn:Kamille vannet:ja år:1925
+
+lukt:søtlig år:1334 bed:12 art:diptam navn:Isop
+
+år:1609 notat:vannet art:tentakula lukt:søtlig bed:4 navn:Ek
+
+navn:Hyll
+år:1392 bed:7
+art:tentakel
+
+notat:vannet navn:Or lukt:søtlig bed:4 art:alrune
+
+år:1533 navn:Bregne bed:-2
+art:diptam
+
+art:bubotuber år:1168 bed:6
+navn:Isop vannet:ja
+
+navn:Mynte
+bed:1 art:tentakula år:999
+
+skjøtter:Spire
+navn:Ryllik bed:9 art:alrune
+år:tjuetjue
+
+bed:6 navn:Ryllik art:brennesle år:1093
+
+år:2008 bed:1 art:alrune notat:vannet navn:S
+
+art:bubotuber år:1992 navn:Ask bed:10
+
+art:alrune
+år:1368
+navn:Blåklokke bed:11
+
+art:DIPTAM år:1747 vannet:nei bed:11
+navn:Ask
+
+år:2019
+art:diptam bed:1 navn:Isop
+
+bed:9 navn:Ask
+art:bubotuber år:1000
+
+lukt:søtlig
+vannet:nei art:alrune bed:7
+navn:Valeriana år:600
+
+år:1363 navn:Lyng gjødsel:dragemøkk
+vannet:nei art:gjellegress
+bed:8
+
+navn:Ek kommentar:biter art:diptam bed:7 år:1100
+
+navn:Lyng
+vannet:ja art:bubotuber gjødsel:dragemøkk
+bed:10 år:1603
+
+år:1410 bed:10 art:alrune navn:Mose
+
+navn:Kattemynte år:1421 bed:9
+art:gjellegress
+
+navn:Valeriana art:alrune
+år:1261 gjødsel:dragemøkk
+bed:11
+
+bed:5 navn:S vannet:nei
+art:gjellegress år:1145
+
+vannet:ja bed:12
+art:diptam navn:Kamille
+
+vannet:ja notat:trenger-sol
+år:1744 navn:Ask
+art:diptam
+
+kommentar:biter gjødsel:dragemøkk bed:2
+art:bubotuber år:2026 navn:Timian
+
+art:tentakula bed:3 år:1740 navn:Blåklokke notat:trenger-sol gjødsel:dragemøkk
+
+år:1222 art:bubotuber kommentar:biter
+navn:Hjertegras bed:10
+
+vannet:ja art:alrune bed:3 navn:Ringblomst år:1655
+
+år:1157
+art:tentakula navn:Mynte notat:trenger-sol bed:tre
+
+bed:5 år:1970 navn:Or art:bubotuber
+skjøtter:Spire
+notat:trenger-sol
+
+navn:Rug notat:trenger-sol
+år:1560 art:tentakula
+gjødsel:dragemøkk
+
+navn:Bregne år:1419 art:Gjellegress gjødsel:dragemøkk bed:11
+
+navn:Siv år:1871
+bed:8 art:alrune
+
+art:gjellegress år:1238 bed:7
+navn:Salvie
+
+lukt:søtlig bed:12 gjødsel:dragemøkk navn:Ask art:diptam år:1038
+
+bed:6
+art:diptam
+år:1988
+
+år:1522
+navn:Engkall
+art:gjellegress
+
+kommentar:biter
+art:diptam år:1778 bed:1
+navn:Bregne
+
+art:bubotuber lukt:søtlig bed:11 skjøtter:Spire navn:Ask år:1667
+
+år:1250 navn:T vannet:ja
+gjødsel:dragemøkk bed:7 art:alrune
+
+navn: art:tentakula år:1397 notat:trenger-sol kommentar:biter bed:7
+
+bed:6
+art:alrune
+år:1523 navn:Ask
+
+bed:8 art:tentakula navn:Ask år:1634
+
+art:bubotuber år:1800
+bed:5 navn:Mynte notat:trenger-sol lukt:søtlig
+
+art:bubotuber år:1565 navn:Å bed:3
+
+lukt:søtlig år:1711 gjødsel:dragemøkk bed:5 art:tentakula navn:T
+
+år:3000 kommentar:biter navn:Siv bed:3
+notat:vannet
+art:tentakula
+
+art:bubotuber
+år:1621
+navn:Tyttebær bed:9
+
+lukt:søtlig bed:2 navn:Lyng vannet:nei
+år:1375 art:bubotuber
+
+år:1490 art:Alrune skjøtter:Spire
+navn:Engkall bed:3
+
+art:løvetann
+bed:11
+navn:Engkall år:1736
+
+år:1657 bed:4b art:tentakula navn:Tyttebær
+
+notat:vannet år:1726
+art:bubotuber skjøtter:Spire
+navn:Løpstikke bed:6
+
+art:diptam navn:Kattemynte
+gjødsel:dragemøkk
+år:1094
+
+notat:vannet år:1599 bed:3 lukt:søtlig navn:Hjertegras
+
+år:1110 art:tentakula gjødsel:dragemøkk skjøtter:Spire bed:10 navn:Or
+
+bed:7 skjøtter:Spire år:1010 art:bubotuber navn:Kjørvel
+
+år:1773 art:diptam bed:3 notat:trenger-sol kommentar:biter navn:S
+
+år:1686 bed:12 art:tentakula navn:Humle
+
+bed:10 gjødsel:dragemøkk år:3000 kommentar:biter art:gjellegress navn:Bregne
+
+år:1332 art:alrune
+bed:3 vannet:nei
+navn:Ask notat:trenger-sol
+
+bed:7
+art:alrune
+år:1233 navn:Lavendel
+
+år:1951 navn:Mose art:alrune notat:vannet bed:7
+
+art:tentakula bed:4 år:1000 navn:Ask
+
+navn:Å art:gjellegress bed:2 år:2022
+
+vannet:nei år:1009
+bed:11 navn:Lavendel art:tentakula
+
+hanske:påkrevd navn:Ringblomst art:bubotuber bed:11 år:1730 notat:vannet
+
+bed:11 kommentar:biter
+art:diptam
+år:1733 navn:Or
+
+navn:Kjørvel bed:2 år:1836
+lukt:søtlig
+art:alrunee
+
+år:1850 navn:Hyll bed:0
+art:diptam
+kommentar:biter notat:trenger-sol
+
+art:alrune kommentar:biter år:1347
+navn:Lavendel bed:20
+
+bed:9
+gjødsel:dragemøkk år:999 navn:Kamille
+art:alrune
+
+bed:6 vannet:nei
+år:1235
+navn:Malurt
+
+hanske:påkrevd år:1840
+vannet:nei
+navn:Valeriana bed:1
+
+bed:6 notat:trenger-sol art:bubotuber navn:Ryllik år:1849 vannet:nei
+
+art:gjellegress
+hanske:påkrevd navn:Ask år:1048 bed:2
+
+navn:Ryllik hanske:påkrevd
+bed:10 art:bubotuber år:1211
+
+bed:5 art:gjellegress navn:Løpstikke
+vannet:nei
+år:1525
+
+art:tentakula bed:11
+år:1633
+
+art:alrune navn:Siv bed:9 kommentar:biter år:1390
+
+bed:3 navn:Kjørvel
+år:1282 kommentar:biter
+
+navn:Engkall
+bed:3 gjødsel:dragemøkk art:brennesle år:1340
+
+år:1756 art:alrune notat:vannet bed:2 navn:Or
+
+navn:Løpstikke art:alrune gjødsel:dragemøkk bed:1 år:2027 notat:trenger-sol
+
+navn:Rosmarin bed:11 kommentar:biter år:1319 lukt:søtlig art:tentakel
+
+navn:Lyng art:tentakula bed:2 år:1242
+
+bed:4 år:1991 art:bubotuber
+navn:Valeriana
+
+notat:trenger-sol navn:Mynte
+bed:7 år:2026 art:gjellegress
+
+år:1692 bed:7 gjødsel:dragemøkk art:Alrune navn:Isop
+
+år:1909
+bed:4 navn:Ringblomst
+art:tentakula
+
+bed:13
+art:tentakula navn:Lavendel
+år:1931
+
+kommentar:biter år:1950
+bed:6 art:gjellegress navn:Ryllik
+
+år:2026 bed:2 navn:Ringblomst
+art:diptam notat:trenger-sol
+
+art:diptam år:1696
+navn:Valeriana
+bed:-2
+
+vannet:nei vannet:ja år:1185 bed:7 navn:Or
+
+navn:Isop
+bed:2 art:gjellegress
+år:999
+
+art:gjellegress
+år:1696
+navn:Isop lukt:søtlig bed:8
+
+art:diptam bed:14 år:1508 navn:Hyll skjøtter:Spire
+
+lukt:søtlig bed:9 år:1551 navn:Timian art:Alrune skjøtter:Spire
+
+hanske:påkrevd navn:Kamille bed:2 år:1684 art:alrune
+
+bed:5
+navn:Hjertegras art:gjellegress
+år:1130
+
+år:1606 notat:vannet navn:Humle
+bed:2 gjødsel:dragemøkk art:Gjellegress
+
+kommentar:biter art:tentakula notat:vannet år:1953 navn:Lavendel
+
+år:1564
+navn:Mynte
+art:alrune bed:14
+
+navn:Hyll år:1532 bed:1 art:bubotuber
+
+år:1870 art:tentakula bed:8 notat:vannet navn:Dill
+
+navn:Ek
+bed:4 kommentar:biter år:1817 art:bubotuber
+
+navn:Kattemynte art:tentakula
+år:1252 bed:2
+
+kommentar:biter bed:8 år:1372 navn:Ek art:alrune
+
+navn:Kattemynte bed:11 lukt:søtlig
+art:gjellegress
+
+år:3000
+navn:Engkall notat:trenger-sol kommentar:biter art:diptam bed:12
+
+år:1232
+navn:Humle
+vannet:ja art:tentakula
+
+vannet:ja navn:Perikum art:diptam bed:1 år:2026
+
+navn:Blåklokke år:1056 art:gjellegress bed:1
+
+bed:8 vannet:ja navn:S år:1577 art:alrune
+
+bed:4b år:1138
+hanske:påkrevd navn:Engkall
+art:tentakula
+
+år:1592 navn:Blåklokke skjøtter:Spire
+art:diptam
+bed:-2
+
+år:1278 art:tentakula bed:5
+
+vannet:nei bed:10 år:1751 navn:Rosmarin art:alrune hanske:påkrevd
+
+år:2026 vannet:nei bed:12
+art:bubotuber navn:Timian vannet:ja
+
+år:1976 navn:Or bed:8 art:tentakula
+
+bed:1 art:gjellegress navn:Ek år:1719
+
+gjødsel:dragemøkk
+bed:4 art:tentakula
+år:1346 kommentar:biter navn:Ek
+
+navn:Mynte bed:7
+art:alrune
+år:1679
+
+navn:Mose art:bubotuber år:1557 bed:12
+
+år:3000 bed:1 navn:Hyll vannet:nei art:alrune notat:trenger-sol
+
+bed:7 navn:Kjørvel art:gjellegress
+år:1733
+
+navn:Ringblomst
+bed:6 år:1832 art:løvetann
+
+art:tentakula
+navn:T bed:10 år:1048
+
+år:3000 art:diptam bed:2 navn:Lyng vannet:ja kommentar:biter
+
+art:alrune skjøtter:Spire bed:tre
+navn:Ek år:1075
+hanske:påkrevd
+
+år:1738 bed:3 kommentar:biter navn:Tyttebær art:gjellegress
+
+bed:4b skjøtter:Spire
+art:diptam
+år:1903 navn:Løpstikke vannet:ja
+
+bed:3 art:diptam hanske:påkrevd navn:Siv
+
+bed:7 kommentar:biter navn:Kamille år:1590 notat:vannet
+
+navn:Kattemynte år:1475
+bed:2
+art:alrune
+
+bed:12
+navn:Rug art:bubotuber år:1273
+gjødsel:dragemøkk
+
+art:tentakula bed:12
+notat:trenger-sol navn:Bregne år:1149
+
+bed:1
+navn:Mose art:gjellegress år:1261
+
+art:tentakula år:1516 bed:6
+navn:Ask
+
+bed:2 art:alrune notat:trenger-sol
+år:999 navn:Siv
+
+navn:Isop år:600 art:diptam bed:10
+
+gjødsel:dragemøkk
+hanske:påkrevd bed:9 år:1274 navn: art:tentakula
+
+bed:11 art:tentakula
+vannet:ja navn:Mynte
+notat:trenger-sol år:1278
+
+bed:9
+art:alrune gjødsel:dragemøkk
+år:1197
+
+navn:Å art:alrune
+år:1916 bed:5
+
+navn:Tyttebær
+art:gjellegress bed:0 år:1309
+
+art:tentakula bed:12
+navn:Ask notat:trenger-sol år:1767
+
+år:1441 bed:5
+art:gjellegress
+navn:Ryllik
+
+navn:Hjertegras art:DIPTAM
+år:1097 bed:7
+
+bed:8 art:brennesle
+år:1233
+navn:Ryllik
+
+bed:12 art:tentakula år:1285 navn:Ask hanske:påkrevd
+
+år:2027 bed:6
+art:bubotuber navn:Ek
+
+år:1111
+lukt:søtlig art:alrune
+navn:Mose
+
+lukt:søtlig navn:Kattemynte
+art:alrune bed:2
+år:1243
+
+hanske:påkrevd art:alrune navn:Valeriana bed:12
+
+navn:Tyttebær art:tentakula
+bed:1
+år:1138
+
+lukt:søtlig bed:4 navn:Løpstikke år:1099 hanske:påkrevd
+
+år:1949
+art:tentakula
+vannet:nei bed:8 navn:Or hanske:påkrevd
+
+vannet:ja navn:Or år:1710 skjøtter:Spire art:tentakula bed:3
+
+år:1877 art:tentakula navn:Mynte notat:vannet bed:6 vannet:nei
+
+år:1469
+bed:tre vannet:ja art:gjellegress navn:Løpstikke lukt:søtlig
+
+kommentar:biter navn:Hjertegras år:1235
+bed:5
+art:alrune
+
+navn:Blåklokke
+bed:-2
+art:tentakula år:1799
+
+navn:Dill vannet:ja notat:vannet art:alrune år:1872
+
+navn:Ryllik bed:7
+år:1704
+art:gjellegress
+
+art:bubotuber navn:Humle notat:vannet år:1595
+
+år:1791
+art:gjellegress navn:Engkall bed:12
+
+art:tentakula bed:12 gjødsel:dragemøkk
+navn:Perikum år:2026
+
+år:1125
+bed:4b art:gjellegress
+navn:Valeriana
+
+vannet:nei navn:Humle art:alrune år:1103 bed:9
+
+navn:Lavendel
+år:1272 bed:12
+art:tentakula
+
+art:gjellegress år:1409 bed:9 vannet:ja navn:Valeriana gjødsel:dragemøkk
+
+navn:Tyttebær
+år:1763 kommentar:biter art:tentakula vannet:ja
+
+navn:Mose år:1030 art:gjellegress bed:6 skjøtter:Spire
+
+år:1164 vannet:ja navn:Valeriana
+bed:4
+lukt:søtlig
+
+art:Gjellegress
+bed:9 år:1694 navn:Engkall
+
+lukt:søtlig år:2026 art:alrune bed:9 navn:Kattemynte vannet:nei
+
+art:tentakula
+navn:Hyll
+bed:8
+
+bed:8 år:1221 navn:Ryllik art:gjellegress
+kommentar:biter lukt:søtlig
+
+navn:Hyll art:bubotuber bed:11
+år:1577 skjøtter:Spire
+
+bed:6
+navn:Tyttebær lukt:søtlig år:1062 art:alrune
+
+navn:Hjertegras art:bubotuber år:1668 lukt:søtlig bed:2
+
+bed:3 navn:Ask art:gjellegress år:1731
+
+vannet:ja år:1486
+navn:Mose art:gjellegress bed:6 notat:vannet
+
+år:1018
+bed:4
+art:diptam
+
+år:1707 navn:S
+art:diptam bed:12
+
+navn:Ryllik
+år:2027
+bed:3 art:tentakula
+
+navn:Kattemynte år:1499
+bed:10
+art:gjellegress
+
+art:løvetann bed:7 kommentar:biter
+år:1112 navn:Kamille notat:vannet
+
+år:1123 bed:3
+navn:Lavendel
+art:gjellegress
+
+år:1478 navn:Ek bed:3 gjødsel:dragemøkk
+
+år:1611
+art:bubotuber
+bed:4
+
+år:1327
+notat:trenger-sol
+bed:6 art:bubotuber
+
+år:1452 art:bubotuber bed:11
+navn:Hjertegras
+
+bed:10
+år:2022
+navn:Ask
+
+art:alrune år:1630 kommentar:biter
+navn:Salvie
+vannet:ja
+
+navn:Kamille art:bubotuber bed:6
+år:1614 kommentar:biter
+
+hanske:påkrevd
+bed:6 kommentar:biter navn:Salvie art:bubotuber år:1850
+
+art:gjellegress hanske:påkrevd navn:Timian år:1752 gjødsel:dragemøkk bed:7
+
+år:1566 hanske:påkrevd
+art:brennesle
+bed:7 navn:Lyng gjødsel:dragemøkk
+
+navn:Ringblomst art:bubotuber år:1837 bed:12 notat:trenger-sol
+vannet:nei
+
+navn:Or bed:5
+år:1130 art:alrune
+
+lukt:søtlig bed:7 notat:vannet navn:Lyng år:1000
+art:diptam
+
+bed:5 navn:Rosmarin art:gjellegress vannet:nei år:1000
+
+notat:vannet
+navn:Blåklokke bed:9
+år:1164
+
+bed:2 notat:vannet art:bubotuber
+år:1779 navn:Mynte vannet:nei
+
+bed:10
+år:1909 navn: art:diptam
+
+bed:10
+navn:Malurt art:bubotuber
+
+år:1145
+gjødsel:dragemøkk art:Alrune bed:4 navn:Engkall
+vannet:ja
+
+bed:9 navn:Siv
+år:1837
+art:gjellegress
+
+hanske:påkrevd
+bed:6
+art:bubotuber navn:Lyng år:20x6
+
+år:1880 bed:9
+art:kløver navn:Dill
+
+bed:6
+navn:Å art:diptam år:1779 lukt:søtlig
+
+år:1105 bed:2 navn:Rug art:alrune vannet:nei
+
+navn:Tyttebær bed:4 år:1686 vannet:nei art:bubotuber
+
+år:1163
+navn:Ask vannet:nei
+bed:1
+
+år:1456 art:diptam
+bed:8 gjødsel:dragemøkk navn:Ek notat:trenger-sol
+
+art:gjellegress bed:5
+kommentar:biter
+navn:Siv
+
+navn:Isop år:20x6
+art:alrune
+bed:4 kommentar:biter
+
+bed:5 art:tentakula
+kommentar:biter navn:Mose
+
+hanske:påkrevd
+navn:Isop bed:20 år:1541
+art:diptam
+
+navn:S art:gjellegress år:1654 bed:11
+skjøtter:Spire
+
+notat:vannet art:tentakula vannet:ja navn: år:1944 bed:3
+
+navn:Tyttebær kommentar:biter bed:12 art:gjellegress år:2027
+
+år:600 bed:1 navn:Lavendel art:tentakula
+
+bed:1 navn:Mynte
+notat:vannet år:1670 vannet:ja art:diptam
+
+år:1306 navn:Ringblomst art:diptam bed:11
+notat:trenger-sol
+
+navn:Løpstikke år:1291 gjødsel:dragemøkk vannet:nei
+art:gjellegress
+bed:11
+
+år:1333
+bed:8 navn:Isop
+art:bubotuber
+
+navn:Isop år:1957 art:alrune
+bed:7
+
+bed:1 art:tentakula
+navn:Mose
+lukt:søtlig år:1588
+
+år:1877
+bed:1 lukt:søtlig art:bubotuber navn:Mose skjøtter:Spire
+
+bed:8 notat:vannet år:1302
+skjøtter:Spire art:diptam navn:Siv
+
+art:tentakula navn:Ek
+skjøtter:Spire
+år:1976 bed:9
+
+år:1016 bed:3
+navn:Mose
+art:brennesle
+
+bed:12 lukt:søtlig navn:Løpstikke år:1000 art:tentakula
+
+år:1848
+art:tentakula bed:1
+navn:Engkall
+
+bed:12 år:1047 navn:Timian art:bubotuber
+
+art:diptam bed:3
+notat:vannet år:1027 navn:Valeriana
+
+år:1953 art:diptam bed:7 navn:Ek gjødsel:dragemøkk
+
+bed:11 navn:Blåklokke
+art:alrune
+år:1834
+
+bed:12
+art:tentakula
+navn:Engkall år:1565
+
+art:diptam notat:vannet bed:8 navn:Rosmarin
+år:20x6
+
+bed:8 navn:Tyttebær art:brennesle notat:trenger-sol år:1846 gjødsel:dragemøkk
+
+år:1014 navn:Blåklokke art:gjellegress bed:1 kommentar:biter
+
+art:diptam navn:Malurt år:1500
+hanske:påkrevd
+
+art:tentakula
+kommentar:biter navn:Dill år:1064 bed:8
+
+bed:3
+hanske:påkrevd år:1781 navn:Malurt art:kløver notat:trenger-sol
+
+navn:Å bed:12 år:1383 art:diptam
+gjødsel:dragemøkk
+lukt:søtlig
+
+art:diptam
+år:1987 lukt:søtlig bed:10
+navn:Ask
+
+navn:Siv
+år:1571 bed:7
+art:tentakel
+
+bed:9 år:1915
+art:gjellegress
+
+navn:Dill art:Gjellegress år:1102 bed:6 vannet:ja gjødsel:dragemøkk
+
+gjødsel:dragemøkk bed:11 år:1836 art:diptam
+navn:Å
+
+bed:7 navn:Å år:1241 art:bubotuber notat:trenger-sol hanske:påkrevd
+
+bed:tre
+navn:Mynte kommentar:biter
+år:1633 art:bubotuber
+
+vannet:nei kommentar:biter bed:4 art:diptam år:1742
+
+bed:9
+art:gjellegress lukt:søtlig navn:Ek vannet:nei
+år:1959
+
+bed:4 art:alrune
+lukt:søtlig år:1582
+
+navn:Å år:1331 bed:2 art:diptam
+
+bed:4 år:1791 vannet:ja
+navn:Engkall vannet:nei
+
+år:1752 navn:Hyll art:alrune bed:9
+
+art:tentakula notat:vannet
+navn:Mose år:1649 bed:3
+
+gjødsel:dragemøkk navn:Tyttebær bed:9
+år:600 art:gjellegress
+
+bed:4
+kommentar:biter art:tentakula
+navn:T år:1185
+
+bed:5 år:1053 navn:Kattemynte art:diptam
+
+art:bubotuber navn:Mynte kommentar:biter bed:10
+år:2027 lukt:søtlig
+
+bed:9 art:løvetann
+år:1939
+navn:Isop
+
+bed:9 år:1466 navn:Kattemynte
+skjøtter:Spire art:alrune
+
+notat:vannet
+art:tentakula
+navn:Tyttebær bed:9 år:1906
+
+bed:9 navn:S år:1220
+art:alrune
+
+art:gjellegress notat:vannet
+år:1490
+navn:Salvie bed:8 notat:trenger-sol
+
+navn:Kjørvel art:alrune bed:10
+vannet:ja kommentar:biter
+år:2026
+
+år:1636 art:alrune bed:7 navn:Ask
+
+år:1813 art:diptam bed:6 navn:Siv
+
+bed:6 art:bubotuber navn:Ek år:1469
+
+år:1672
+navn:Løpstikke art:tentakula bed:5 lukt:søtlig
+
+år:1497
+bed:7 navn:Timian
+hanske:påkrevd
+
+bed:7 art:diptam år:1616 navn:Løpstikke
+
+navn:Dill
+art:alrune år:1742 bed:1 vannet:nei notat:trenger-sol
+
+navn:Løpstikke
+bed:12
+år:1306 art:tentakula
+
+bed:10 lukt:søtlig navn:Ek år:1881
+art:diptam
+
+lukt:søtlig år:1248 navn:Kattemynte bed:4
+
+navn:Ask art:gjellegress bed:3 år:1067
+
+bed:0
+navn:Salvie
+år:1601 hanske:påkrevd art:bubotuber gjødsel:dragemøkk
+
+år:1421
+bed:3 navn:Salvie art:løvetann
+
+bed:4 år:1950
+art:alrune navn:Or vannet:nei
+
+bed:8 art:bubotuber år:1584 notat:vannet lukt:søtlig navn:Ask
+
+bed:10 art:alrune navn:Valeriana år:1252
+
+kommentar:biter art:diptam navn:Engkall bed:3 år:1960 gjødsel:dragemøkk
+
+navn:Timian bed:20 år:1002 art:gjellegress
+
+skjøtter:Spire navn:Kattemynte lukt:søtlig år:1384 art:gjellegress bed:10
+
+notat:trenger-sol art:alrune vannet:nei bed:4 navn:Ask
+år:1246
+
+bed:5 art:bubotuber år:1974
+
+bed:5 år:1707 kommentar:biter
+notat:trenger-sol
+art:alrune navn:Valeriana
+
+art:tentakula bed:12 år:1217 navn:Humle vannet:nei
+
+art:alrune vannet:nei
+år:1175
+bed:1 lukt:søtlig navn:Å
+
+år:1000 navn:Kjørvel art:alrune gjødsel:dragemøkk bed:12 skjøtter:Spire
+
+navn:Humle bed:3 art:diptam
+notat:trenger-sol
+år:1703
+
+art:diptam år:1546 kommentar:biter
+skjøtter:Spire navn:Or
+bed:3
+
+år:1606
+navn:Blåklokke
+bed:8 hanske:påkrevd art:diptam
+
+bed:4 navn:Å art:bubotuber gjødsel:dragemøkk notat:trenger-sol år:2004
+
+år:1497 art:bubotuber notat:trenger-sol navn:Lavendel
+
+bed:12 navn:Kjørvel år:1224 hanske:påkrevd art:diptam
+
+navn:Å
+bed:3 år:1636
+art:gjellegress
+
+art:tentakula år:1211 navn:Ringblomst
+bed:6 skjøtter:Spire
+
+navn:Ryllik
+hanske:påkrevd art:diptam
+bed:20 år:1105
+
+bed:7 år:1790 navn:Or art:bubotuber kommentar:biter
+
+art:diptam
+bed:12 år:1358
+navn:Or
+
+vannet:ja art:alrune bed:9 navn:Perikum notat:trenger-sol
+
+bed:12 hanske:påkrevd art:tentakula notat:trenger-sol navn:Ask år:1797
+
+bed:12 år:1311 art:diptam
+navn:Hyll
+
+bed:2
+art:alrunee år:1532
+navn:Timian
+
+art:tentakula
+bed:11 år:1000 navn:Hjertegras
+
+art:gjellegress
+år:1831 bed:1 navn:Å
+
+bed:4 lukt:søtlig art:bubotuber notat:vannet navn:Ek år:tjuetjue
+
+navn:Ask vannet:nei
+bed:12 vannet:ja
+år:1802 art:gjellegress
+
+art:gjellegress
+navn:Ek bed:1 notat:vannet år:2025
+
+bed:1 art:bubotuber
+navn:Malurt
+notat:trenger-sol år:2026
+
+år:1596 bed:3
+art:gjellegress
+navn:Hyll
+
+art:bubotuber år:1759 kommentar:biter bed:4b navn:Perikum notat:trenger-sol
+
+art:gjellegress år:1549 bed:8
+navn:Ringblomst
+
+art:tentakula
+bed:6
+år:1433 navn:Bregne
+
+bed:1 år:1448 navn:Bregne art:diptam
+
+år:1572 bed:7 art:tentakel navn:Ek
+
+art:alrune
+navn:Ringblomst
+år:1305 bed:2
+
+bed:10 kommentar:biter år:1408 art:alrune navn:Dill
+
+bed:-2 navn:Timian
+art:alrune notat:trenger-sol år:1158
+
+notat:vannet bed:12
+lukt:søtlig
+art:diptam år:1609 navn:Lyng
+
+bed:8 art:tentakula vannet:ja navn:Ryllik
+
+art:DIPTAM navn:Valeriana år:1539
+bed:8
+
+år:1854 art:tentakula navn:Tyttebær notat:vannet bed:1
+
+bed:4 navn:Salvie art:bubotuber gjødsel:dragemøkk
+
+år:1359 gjødsel:dragemøkk art:alrune notat:trenger-sol bed:2 navn:Ryllik
+
+navn:Ek kommentar:biter art:bubotuber skjøtter:Spire år:1681
+
+år:1701 art:alrune vannet:nei
+bed:4
+
+vannet:ja år:1565 bed:1
+art:alrune navn:Dill
+
+hanske:påkrevd bed:7 art:alrune vannet:ja år:1182 navn:Ask
+
+bed:0 navn:Humle art:diptam år:1509 gjødsel:dragemøkk
+
+år:1252 navn:T
+notat:trenger-sol
+gjødsel:dragemøkk bed:5 art:bubotuber
+
+skjøtter:Spire år:1902 navn:Humle
+bed:4
+art:tentakel hanske:påkrevd
+
+år:1923 art:diptam
+bed:8 navn:Kjørvel gjødsel:dragemøkk
+
+art:diptam bed:2 gjødsel:dragemøkk år:1486 navn:Å
+
+art:diptam
+navn:Mose
+vannet:nei bed:6 år:2026
+
+år:1696
+art:diptam
+navn:Løpstikke bed:5
+
+år:1000 bed:7
+art:diptam
+navn:Ask
+
+navn:Rosmarin art:alrune bed:6 notat:vannet år:1446 vannet:nei
+
+kommentar:biter navn:Lyng
+år:1651 art:kløver skjøtter:Spire
+bed:8
+
+år:1771
+art:gjellegress
+bed:12 navn:Kattemynte
+
+vannet:nei år:1325 art:brennesle navn:Lyng
+vannet:ja bed:8
+
+bed:14
+år:1671
+art:tentakula navn:Siv
+
+hanske:påkrevd år:1374 art:kløver gjødsel:dragemøkk bed:5
+navn:Rug
+
+år:1408 art:bubotuber
+bed:5 navn:T notat:vannet
+
+vannet:nei art:alrune
+år:1000 navn:Mynte bed:10
+
+art:alrune navn:Isop år:2026 bed:5
+
+art:gjellegress år:1250 bed:5 navn:Rug
+
+år:1517 art:tentakula bed:7 vannet:ja navn:S
+
+notat:trenger-sol art:gjellegress navn:Tyttebær
+bed:5
+år:1322
+
+bed:1
+art:diptam år:1357 navn:Ask
+
+år:1984 art:bubotuber bed:12
+skjøtter:Spire navn:Siv
+
+bed:3 navn:Isop
+år:1021
+art:bubotuber
+
+bed:11 art:gjellegress
+navn:Timian hanske:påkrevd gjødsel:dragemøkk
+
+art:alrune gjødsel:dragemøkk bed:10 navn:Mose skjøtter:Spire
+år:2027
+
+år:1243 bed:0
+navn:Lyng art:gjellegress
+
+navn:Or gjødsel:dragemøkk
+art:diptam skjøtter:Spire år:1592
+
+navn:Hyll
+art:bubotuber år:1505 skjøtter:Spire
+bed:1
+
+lukt:søtlig
+art:bubotuber
+bed:14 år:1099 navn:Lavendel
+
+år:1868 bed:12 vannet:nei
+art:alrunee navn:Lyng hanske:påkrevd
+
+bed:4
+art:bubotuber
+år:2026 navn:Rug
+
+notat:trenger-sol bed:10 navn:Engkall år:1588
+hanske:påkrevd art:alrune
+
+bed:8 år:1655
+art:tentakula
+
+bed:11 navn:Kattemynte
+art:tentakula
+
+bed:1
+år:1000 lukt:søtlig art:tentakula navn:Kamille notat:vannet
+
+art:bubotuber
+år:2027 kommentar:biter
+bed:5 navn:Perikum
+
+bed:9 navn:Ringblomst år:1711 art:gjellegress
+
+art:bubotuber navn:Isop notat:trenger-sol
+år:1806 bed:3
+
+navn:Ek notat:trenger-sol skjøtter:Spire år:1252
+bed:5
+
+notat:vannet art:alrune bed:5 navn:Mose vannet:nei år:1006
+
+hanske:påkrevd
+art:tentakula navn:Rug
+år:1036 bed:1
+
+art:alrune navn:Engkall år:1902 gjødsel:dragemøkk bed:1
+
+vannet:ja
+navn:S år:1011 art:tentakula bed:4
+
+bed:3 navn:Ringblomst vannet:nei
+lukt:søtlig art:alrune år:1485
+
+art:diptam bed:12 navn:Siv kommentar:biter notat:vannet
+
+bed:5 lukt:søtlig
+år:1466
+art:gjellegress vannet:nei navn:Kattemynte
+
+skjøtter:Spire år:1996 navn:Lyng notat:vannet
+bed:11
+
+bed:12 kommentar:biter
+navn:Ask art:diptam
+
+navn:Kamille art:diptam
+år:1208 bed:7
+
+navn:Lavendel bed:6 notat:trenger-sol vannet:nei art:gjellegress år:1182
+
+art:tentakula navn:Hyll år:1908
+
+bed:6 år:1198
+navn:Ek lukt:søtlig
+art:tentakula
+
+notat:trenger-sol
+navn:Kjørvel år:1922 kommentar:biter
+art:tentakula bed:14
+
+år:1937 gjødsel:dragemøkk art:diptam bed:6 navn:Valeriana
+
+år:1616
+bed:10
+navn:Timian art:tentakula
+
+bed:9 kommentar:biter navn:Salvie
+art:diptam vannet:nei
+år:1853
+
+navn:Blåklokke
+bed:9 art:gjellegress år:1317
+
+bed:8 år:1236 navn:Perikum art:diptam
+
+art:bubotuber år:1259 vannet:nei bed:-2 navn:Salvie
+
+navn:Malurt
+art:tentakula
+bed:4
+
+kommentar:biter
+art:gjellegress bed:4 navn:Timian
+år:1815
+
+art:tentakula år:3000 bed:11 navn:Timian
+notat:trenger-sol
+
+navn:Dill notat:trenger-sol år:1172 art:tentakula bed:7 lukt:søtlig
+
+bed:4
+navn:Rosmarin år:1473 art:kløver
+
+vannet:ja år:1000 bed:6
+notat:vannet art:diptam navn:Engkall
+
+bed:5 notat:vannet
+art:alrune år:1056
+navn:Lavendel
+
+år:999
+navn:Hyll
+notat:trenger-sol vannet:ja art:bubotuber bed:12
+
+år:1528 bed:8 kommentar:biter navn:Salvie art:gjellegress
+
+navn:Timian
+art:diptam år:1937 bed:3 notat:vannet gjødsel:dragemøkk
+
+art:bubotuber navn:Ryllik år:2004 gjødsel:dragemøkk bed:tre
+
+art:diptam bed:9
+navn:Or vannet:nei
+år:1506
+
+år:1000 bed:10
+navn:Siv
+art:alrune
+
+art:alrune bed:5 år:1027 navn:Lyng
+
+navn:Ask vannet:ja
+art:gjellegress
+år:1912 bed:12 skjøtter:Spire
+
+navn:Rosmarin
+bed:9 år:1763
+
+år:1402 navn:Mynte
+art:bubotuber bed:14
+
+bed:4 år:1006
+navn:Timian
+art:bubotuber
+
+navn: år:1718 bed:9 art:gjellegress
+
+art:bubotuber år:1249
+navn:Lyng bed:8
+
+art:gjellegress navn:Malurt gjødsel:dragemøkk notat:trenger-sol år:1785 bed:1
+
+bed:11 art:gjellegress år:1471 navn:Ek
+
+år:1216 bed:3 art:gjellegress
+
+navn:Tyttebær bed:12
+år:1648
+skjøtter:Spire art:gjellegress vannet:nei
+
+art:diptam navn:T bed:3 år:1722
+
+år:1698
+art:gjellegress bed:10 navn:Blåklokke
+
+bed:1 skjøtter:Spire navn:Or år:1150 art:bubotuber
+
+år:1982 notat:trenger-sol art:gjellegress kommentar:biter navn:Kamille bed:10
+
+navn:Ryllik bed:9
+år:1861
+art:DIPTAM
+
+bed:tre år:1214 navn:Kamille art:alrune
+
+bed:8 art:gjellegress år:1783
+navn:Isop
+
+navn:Engkall vannet:nei art:gjellegress notat:trenger-sol bed:12 år:1472
+
+notat:trenger-sol år:1312 art:alrune bed:9
+navn:Engkall
+
+navn: år:1204 bed:6 art:gjellegress vannet:nei
+
+vannet:nei år:1372 bed:8 navn:Ask art:bubotuber
+
+navn:Ask
+art:alrune bed:1
+år:1225
+
+notat:trenger-sol navn:Siv art:bubotuber bed:4b år:1908
+
+år:1887 bed:11
+art:gjellegress navn:Bregne
+vannet:nei gjødsel:dragemøkk
+
+kommentar:biter
+art:Alrune navn:Timian
+bed:2 år:1257
+
+år:1686 bed:11
+navn:Ringblomst skjøtter:Spire
+
+år:1686 kommentar:biter bed:6 art:diptam notat:trenger-sol navn:Engkall
+
+bed:1
+år:1893 navn:Ek art:diptam lukt:søtlig
+
+art:alrune år:1572
+bed:8
+
+år:1422
+navn:Ryllik
+bed:7 art:alrune
+
+notat:trenger-sol art:bubotuber
+navn:Dill år:1626
+bed:8
+
+kommentar:biter navn:Or
+art:tentakula år:1753 skjøtter:Spire bed:-2
+
+bed:12 navn:Engkall art:diptam gjødsel:dragemøkk år:1985 vannet:ja
+
+navn:Isop bed:5 år:tjuetjue skjøtter:Spire
+art:tentakula
+
+navn:S art:diptam bed:7
+år:1578
+
+navn:Dill
+år:1455 bed:8 vannet:ja kommentar:biter
+art:diptam
+
+bed:1 art:diptam navn:Isop
+kommentar:biter år:tjuetjue
+notat:trenger-sol
+
+navn:Ringblomst
+bed:3 år:1262 art:alrune
+
+art:gjellegress hanske:påkrevd bed:12
+navn:Kamille år:1388
+
+navn:Lyng notat:vannet bed:2 art:alrune år:1700
+
+år:1520 bed:5 skjøtter:Spire art:diptam navn:Isop vannet:nei
+
+år:2026
+art:gjellegress navn:Mynte bed:5
+
+bed:1
+art:bubotuber navn:Rug
+år:1865
+
+navn:Perikum art:tentakula år:1187
+
+bed:3
+navn:Or kommentar:biter notat:trenger-sol art:bubotuber
+år:1940
+
+navn:Isop år:1701 art:bubotuber bed:12 hanske:påkrevd
+
+notat:trenger-sol bed:12
+navn:Blåklokke år:1259 art:alrune
+
+bed:3 art:bubotuber notat:vannet
+navn:Mynte gjødsel:dragemøkk år:1000
+
+navn:Or bed:4 år:1425
+
+art:gjellegress notat:vannet bed:3 år:1858 navn:Løpstikke
+
+år:1202
+art:bubotuber
+navn:Ryllik bed:12
+
+hanske:påkrevd år:600
+art:gjellegress
+gjødsel:dragemøkk bed:7 navn:Rosmarin
+
+navn:Hyll gjødsel:dragemøkk art:tentakula bed:1 år:1796
+
+gjødsel:dragemøkk navn:Rosmarin år:tjuetjue
+bed:3 art:bubotuber
+
+bed:1
+art:diptam navn:Siv
+år:1000
+
+bed:2
+navn:Blåklokke
+art:diptam år:1372
+
+art:bubotuber hanske:påkrevd år:1000
+bed:3
+navn:Ryllik
+
+art:gjellegress
+bed:12
+navn:Valeriana år:1607
+
+notat:trenger-sol bed:1 art:alrune navn:Valeriana
+
+art:alrune skjøtter:Spire navn:Ask år:1648 bed:9 vannet:ja
+
+vannet:nei bed:12 år:1000
+navn:Ryllik
+art:diptam
+
+navn:Perikum bed:6
+år:1781
+
+navn:Dill
+bed:8 notat:trenger-sol lukt:søtlig
+år:1196
+
+navn:Ask bed:12 vannet:nei art:tentakula notat:vannet
+år:1000
+
+år:1765 hanske:påkrevd
+navn:Engkall
+notat:trenger-sol art:tentakula bed:4
+
+kommentar:biter navn:Ask
+art:bubotuber bed:6 år:1374
+
+navn:Ask år:1623 bed:tre art:alrune
+
+år:1135 navn:Malurt skjøtter:Spire art:bubotuber
+lukt:søtlig bed:3
+
+navn:Mose år:1307 vannet:nei kommentar:biter art:alrune
+
+navn:Perikum bed:8 art:gjellegress
+år:1561
+
+bed:7
+år:1637 navn:Engkall
+vannet:ja
+
+art:diptam bed:4 kommentar:biter lukt:søtlig navn:Mose
+
+art:bubotuber bed:3 navn:Perikum vannet:ja
+år:2021
+
+art:tentakula
+år:1424 bed:5 navn:Or
+
+navn:Løpstikke bed:5 år:1975 vannet:nei
+
+bed:12 år:1350
+navn:Kjørvel notat:vannet
+
+gjødsel:dragemøkk navn:Kamille bed:8
+notat:vannet
+art:bubotuber år:1920
+
+vannet:ja år:1055
+skjøtter:Spire art:alrune navn:Isop bed:1
+
+art:gjellegress
+år:1822 navn:Tyttebær bed:12
+
+navn:T art:diptam bed:6 år:1264
+
+navn:Siv
+år:1292 art:tentakula
+bed:8
+
+art:tentakula kommentar:biter år:1985 bed:-2
+navn:Blåklokke notat:vannet
+
+år:1440 navn:Dill art:alrune bed:10
+
+år:1785 navn:Kattemynte bed:12
+
+bed:10 lukt:søtlig navn:Engkall år:1866
+
+bed:7 art:alrune
+navn:Å vannet:ja
+vannet:nei år:1445
+
+navn:Dill hanske:påkrevd
+art:gjellegress
+år:1001 bed:9
+
+art:bubotuber
+navn:Ryllik
+bed:12 år:999
+
+bed:5 vannet:ja
+år:1478 navn:Mose
+art:alrune
+
+art:diptam år:1208 vannet:nei
+bed:1
+navn:Å
+
+hanske:påkrevd art:gjellegress år:1027 bed:1 notat:trenger-sol navn:Ask
+
+år:1365
+bed:4 navn: art:alrune
+
+navn:Mose skjøtter:Spire bed:8 art:alrune år:1093
+
+navn:Hjertegras
+bed:2 år:20x6 vannet:ja art:diptam
+
+art:gjellegress navn:Hjertegras år:1380 bed:2
+
+art:gjellegress bed:6 navn:Blåklokke år:1118
+
+navn:Mynte vannet:nei art:tentakula
+hanske:påkrevd bed:11
+
+skjøtter:Spire
+art:bubotuber år:1759
+bed:3 vannet:ja
+
+art:gjellegress
+navn:Kjørvel år:1961
+bed:10
+
+år:1531 notat:vannet bed:4b vannet:nei art:bubotuber
+navn:Humle
+
+år:1797 navn:Isop art:gjellegress notat:trenger-sol bed:-2
+
+år:1501 vannet:ja navn:Løpstikke bed:4
+art:diptam
+lukt:søtlig
+
+navn:Hjertegras
+gjødsel:dragemøkk år:1368 notat:vannet art:bubotuber bed:4
+
+art:diptam
+år:1148 notat:vannet
+bed:3
+
+bed:7
+år:1802 art:tentakula
+
+bed:4 art:diptam år:2020 kommentar:biter navn:Blåklokke
+
+art:tentakula bed:11 navn:Ask
+år:1346
+
+år:1930
+hanske:påkrevd bed:3 navn:Ask
+art:gjellegress
+
+år:1804 notat:vannet gjødsel:dragemøkk navn:Lyng bed:-2 art:gjellegress
+
+bed:9 art:alrune skjøtter:Spire lukt:søtlig år:1975 navn:Lavendel
+
+bed:3 navn:Humle lukt:søtlig
+art:løvetann år:1779
+
+bed:11 navn:Isop
+lukt:søtlig år:1496 art:bubotuber
+skjøtter:Spire
+
+navn:Siv kommentar:biter art:diptam vannet:nei år:1000 bed:1
+
+navn:Blåklokke år:1695 skjøtter:Spire vannet:ja art:gjellegress bed:12
+
+år:1028 art:gjellegress bed:5 navn:Ek
+
+år:3000 hanske:påkrevd
+bed:11 navn:Engkall
+art:tentakula
+
+art:gjellegress bed:tre navn:Løpstikke år:1265
+
+kommentar:biter art:alrune navn:Ryllik vannet:nei bed:1 år:1107
+
+art:diptam år:1759 navn:Isop skjøtter:Spire
+bed:8
+
+bed:10 art:bubotuber navn:Humle år:20x6
+
+år:1164 art:alrune navn:Timian bed:12 lukt:søtlig notat:vannet
+
+art:alrune
+år:1693
+navn:Å bed:10
+
+navn:Tyttebær art:diptam
+vannet:nei bed:1
+skjøtter:Spire år:20x6
+
+notat:vannet navn:Timian
+gjødsel:dragemøkk
+år:1438 bed:10
+
+år:1938
+bed:12
+navn:Valeriana
+
+hanske:påkrevd navn:Siv bed:6 art:Gjellegress år:1464
+
+bed:5 år:3000
+art:tentakula notat:vannet lukt:søtlig navn:Rosmarin
+
+art:alrune bed:7
+år:1553
+navn:Hyll
+
+art:alrune år:1651 bed:12 navn:Ek
+
+år:1942 navn:Bregne
+art:løvetann bed:8 notat:trenger-sol
+
+hanske:påkrevd
+art:tentakula navn:Siv
+år:2021
+
+bed:12
+art:tentakula
+navn:Or år:1921
+
+gjødsel:dragemøkk art:gjellegress år:1080 bed:1 navn:Dill
+
+bed:8 art:alrune navn:Å år:2001 notat:trenger-sol lukt:søtlig
+
+art:tentakula
+lukt:søtlig bed:1
+år:1622 navn:Siv
+
+lukt:søtlig år:1343 navn:Engkall
+bed:1 art:diptam
+
+bed:12
+navn:Humle art:alrune notat:trenger-sol år:1217
+
+art:tentakula bed:9 navn:Rug
+
+bed:5 art:bubotuber
+kommentar:biter år:1844 navn:Mose
+
+notat:trenger-sol kommentar:biter
+art:diptam
+bed:1 navn:Hyll år:1346
+
+navn:Å bed:9 art:diptam år:1049
+
+navn:Ryllik bed:6 art:tentakula år:1784
+
+år:1081 navn:Ek art:tentakula notat:vannet bed:4
+
+hanske:påkrevd navn:Or notat:vannet art:diptam
+år:1180 bed:9
+
+notat:vannet bed:10
+art:diptam
+år:600 vannet:ja navn:Isop
+
+art:tentakula kommentar:biter navn:Løpstikke
+år:1017
+bed:5
+
+år:1918 art:tentakula navn:Salvie
+
+år:1638 kommentar:biter bed:12 navn:Kamille vannet:ja art:tentakula
+
+bed:3 gjødsel:dragemøkk navn:Hyll art:gjellegress år:1099
+
+bed:8
+år:1000 vannet:nei
+navn:Valeriana art:gjellegress
+
+bed:6 år:1189
+art:gjellegress
+navn:Ryllik hanske:påkrevd
+
+navn:Ryllik
+bed:10 vannet:ja hanske:påkrevd art:tentakula år:1712
+
+bed:10 navn:Lyng art:diptam år:1489
+
+bed:12 art:diptam
+navn:Mose år:1268
+
+år:1181 notat:vannet bed:5 art:bubotuber
+
+navn:Å
+år:1178
+bed:12 art:tentakula
+
+år:1224
+navn:Isop
+art:bubotuber bed:4
+
+år:2022 hanske:påkrevd bed:8 skjøtter:Spire art:kløver navn:Ryllik
+
+hanske:påkrevd
+år:1156 navn:Or art:diptam
+notat:trenger-sol bed:1
+
+år:1084
+navn:Malurt bed:3
+
+navn:Kjørvel bed:9 skjøtter:Spire
+art:tentakula år:2026
+
+bed:10 år:1508
+art:bubotuber navn:Lavendel
+
+bed:9 art:gjellegress navn:Kattemynte år:20x6
+
+bed:11 navn:S
+år:1430
+art:alrune
+
+navn:Rosmarin art:alrune bed:7
+
+art:alrune lukt:søtlig navn:Isop
+år:600 vannet:ja bed:2
+
+lukt:søtlig art:tentakula
+bed:5 år:tjuetjue navn:Mose
+
+navn:Ringblomst år:1403
+bed:9
+art:løvetann
+
+bed:5 hanske:påkrevd navn:Ask år:1418 art:alrune notat:trenger-sol
+
+bed:10 notat:vannet navn:Hyll år:1571 art:diptam notat:trenger-sol
+
+art:tentakula
+år:1710 hanske:påkrevd bed:20 navn:Salvie
+
+navn:Timian bed:8 år:1929 vannet:nei art:gjellegress
+
+kommentar:biter navn:Dill gjødsel:dragemøkk
+art:gjellegress bed:3
+år:1587
+
+bed:7
+år:1784 art:bubotuber navn:Mynte
+
+navn:Tyttebær år:1864 bed:12 art:bubotuber
+
+år:1717
+navn:Timian skjøtter:Spire art:bubotuber gjødsel:dragemøkk bed:0
+
+hanske:påkrevd
+bed:9 navn:Kjørvel art:gjellegress gjødsel:dragemøkk
+
+navn:Lyng
+bed:9
+art:bubotuber år:1083
+
+art:DIPTAM navn:Ryllik bed:12 år:1160
+
+art:tentakula bed:11 år:1173
+navn:Timian skjøtter:Spire
+
+bed:10 art:alrune år:1994
+
+navn:Blåklokke art:bubotuber lukt:søtlig bed:7 år:tjuetjue
+
+navn:Lavendel kommentar:biter
+art:bubotuber lukt:søtlig bed:10
+
+bed:7
+navn:Perikum år:1834
+art:alrune
+
+navn:Lavendel år:1220 notat:vannet art:diptam bed:4
+
+navn:S bed:2 art:bubotuber år:1376
+kommentar:biter
+
+bed:6 navn:Kamille art:diptam hanske:påkrevd
+
+art:bubotuber
+navn:Dill
+gjødsel:dragemøkk bed:1
+
+år:1398 bed:8 gjødsel:dragemøkk navn:Salvie art:bubotuber
+
+år:1585 navn:Timian
+kommentar:biter bed:4b
+art:gjellegress
+
+art:bubotuber navn:Ringblomst bed:3 år:1018
+
+bed:9 art:tentakula år:2011 navn:Kamille
+
+art:gjellegress år:1946 navn:Ryllik bed:1
+
+art:alrune lukt:søtlig navn:Lyng bed:11 år:1000
+
+navn:Kamille lukt:søtlig
+år:1431 hanske:påkrevd bed:8
+
+art:gjellegress bed:3 kommentar:biter
+hanske:påkrevd navn:Dill år:3000
+
+navn:Salvie art:tentakel bed:5
+år:1859
+
+navn:Engkall art:bubotuber
+bed:12 hanske:påkrevd
+år:1986
+
+art:gjellegress
+bed:7 vannet:ja år:3000 navn:Rosmarin
+
+gjødsel:dragemøkk art:alrune navn:Valeriana
+år:1512 bed:12
+
+navn:Isop år:1619 bed:7 art:bubotuber
+
+år:1017 art:gjellegress navn:Malurt bed:3
+
+art:diptam år:1540
+navn:Lyng bed:3
+
+år:1961
+navn:Blåklokke bed:1 art:løvetann
+
+kommentar:biter vannet:nei
+art:alrune navn:Rosmarin år:1136
+
+art:diptam vannet:ja navn:Humle
+gjødsel:dragemøkk år:600
+bed:11
+
+art:gjellegress
+år:2026 lukt:søtlig navn:Ask bed:2
+notat:vannet
+
+år:20x6 bed:7 art:gjellegress kommentar:biter navn:Lyng lukt:søtlig
+
+navn:Mynte art:bubotuber bed:6 år:600 lukt:søtlig
+
+art:bubotuber bed:5
+navn:Humle
+år:1081
+
+art:tentakula
+navn:Ryllik gjødsel:dragemøkk år:1804 lukt:søtlig bed:4
+
+art:gjellegress gjødsel:dragemøkk navn: bed:5 år:1377 notat:trenger-sol
+
+bed:7 år:1409
+gjødsel:dragemøkk navn:Engkall
+vannet:nei
+
+art:bubotuber bed:4 navn:Perikum notat:trenger-sol år:2026
+
+år:1142 art:gjellegress bed:9
+navn:Å
+
+vannet:nei notat:trenger-sol art:diptam år:1537 navn:Malurt bed:9
+
+bed:7 vannet:nei navn:Valeriana år:1210 art:løvetann
+
+art:bubotuber bed:1
+år:1939 navn:Kjørvel
+
+navn:Ek
+art:gjellegress gjødsel:dragemøkk
+bed:12 år:1606 hanske:påkrevd
+
+navn:Ask art:alrune lukt:søtlig år:1279 vannet:nei bed:4
+
+hanske:påkrevd år:1383 navn:Mose
+bed:1 art:bubotuber
+
+år:1197
+navn:Kamille
+bed:10 art:diptam
+
+notat:vannet
+lukt:søtlig
+bed:7 navn:Humle art:alrune
+
+bed:1 gjødsel:dragemøkk kommentar:biter
+art:diptam navn:Ryllik
+år:1544
+
+navn:Malurt
+art:tentakula
+bed:5 år:1728
+
+år:600 art:bubotuber bed:4 navn:Dill
+
+navn:Siv år:1378 art:gjellegress bed:9
+skjøtter:Spire
+
+lukt:søtlig år:2016 bed:14
+art:bubotuber navn:Hjertegras
+
+navn:Kattemynte skjøtter:Spire år:1858 bed:7 art:alrune
+
+notat:trenger-sol
+år:2026 navn:Ryllik skjøtter:Spire art:bubotuber
+bed:6
+
+art:gjellegress bed:4
+navn:Lavendel år:1699
+
+bed:4 lukt:søtlig år:1897 navn:Malurt art:tentakula
+
+navn:Bregne art:tentakula vannet:ja bed:0 år:1412
+
+navn:Kattemynte
+bed:4
+vannet:ja år:1540 art:gjellegress
+
+bed:6
+år:1666 art:bubotuber hanske:påkrevd
+
+navn:Blåklokke
+bed:1 år:1427
+art:Alrune
+
+lukt:søtlig
+navn:Mynte år:tjuetjue gjødsel:dragemøkk art:bubotuber
+bed:5
+
+art:bubotuber bed:14 år:1588
+navn:Mose notat:trenger-sol skjøtter:Spire
+
+navn:Perikum skjøtter:Spire bed:7 år:1097 lukt:søtlig
+
+år:2012 navn:Engkall
+notat:trenger-sol vannet:ja bed:4 art:tentakula
+
+år:600 bed:7 art:bubotuber
+navn:Kamille
+
+navn:Kattemynte år:1914 art:bubotuber
+bed:11 vannet:ja
+
+notat:trenger-sol bed:10 år:1169 notat:vannet navn:Or art:alrune
+
+bed:2
+notat:trenger-sol navn:Mynte notat:vannet art:kløver år:1199
+
+navn:Rosmarin
+art:løvetann
+år:1313 vannet:nei bed:11
+
+art:diptam
+bed:10 hanske:påkrevd år:1311 navn:Å
+
+art:tentakula navn:Blåklokke år:1574 skjøtter:Spire
+bed:10
+
+hanske:påkrevd bed:4 gjødsel:dragemøkk
+år:1881
+navn:Ringblomst art:tentakel
+
+art:alrune navn:Å
+år:1723 kommentar:biter
+bed:11
+
+art:bubotuber år:1991
+bed:4
+navn:Timian
+
+navn:Dill år:1298 bed:11 art:diptam kommentar:biter
+
+navn:Ask år:2012 vannet:nei art:alrune bed:6 hanske:påkrevd
+
+bed:4 år:1233 art:alrune skjøtter:Spire navn:Bregne
+
+bed:12 navn:Lavendel art:gjellegress år:1000
+
+art:bubotuber navn:Timian
+bed:7 år:1070
+
+vannet:ja navn:Or
+vannet:nei art:tentakula år:1216 bed:4
+
+navn:Mose år:1728 bed:6
+kommentar:biter
+notat:vannet
+
+art:alrune år:1682
+navn:Dill bed:9
+
+vannet:ja år:1000 art:diptam navn:Perikum bed:5
+
+navn:Rug art:alrune år:999 bed:1
+
+art:bubotuber bed:7 år:1029
+skjøtter:Spire navn:Bregne
+
+bed:6
+navn:Kamille art:diptam år:1953
+
+år:1415
+bed:10 art:diptam navn:Mynte
+
+kommentar:biter år:1957 navn:Mose art:løvetann
+notat:trenger-sol bed:2
+
+navn:Valeriana notat:vannet bed:13 vannet:ja år:1129 art:alrune
+
+navn:Salvie art:alrune hanske:påkrevd
+bed:8 gjødsel:dragemøkk
+
+bed:2
+notat:trenger-sol navn:Isop art:kløver
+år:1200 skjøtter:Spire
+
+år:tjuetjue art:diptam navn:Perikum
+bed:11 skjøtter:Spire
+
+navn:Ask bed:3 skjøtter:Spire
+art:bubotuber
+år:1251
+
+bed:3 art:diptam navn:Ek
+vannet:nei år:1173
+
+art:gjellegress år:1371
+lukt:søtlig
+navn:Bregne
+
+bed:7
+år:1116 kommentar:biter art:tentakula
+vannet:ja navn:Løpstikke
+
+art:tentakula skjøtter:Spire
+navn:Ask år:1604
+hanske:påkrevd bed:-2
+
+bed:3
+år:1133
+art:alrune
+
+bed:4b
+gjødsel:dragemøkk navn:Engkall år:1209 art:tentakula
+skjøtter:Spire
+
+år:1806 bed:9 gjødsel:dragemøkk art:gjellegress hanske:påkrevd
+
+notat:vannet navn:Mynte bed:2 år:1985 art:gjellegress
+
+vannet:nei navn:Mynte
+gjødsel:dragemøkk bed:6
+art:løvetann år:1698
+
+navn:Ringblomst bed:1 år:1161 art:bubotuber
+
+bed:5
+navn:Humle art:tentakel år:1924
+
+vannet:nei art:alrune notat:trenger-sol år:999 navn:Kattemynte bed:4
+
+art:tentakula navn:Løpstikke
+notat:trenger-sol år:1909 vannet:nei
+
+navn:Kjørvel
+år:1794
+bed:2 art:alrune
+
+bed:1 art:bubotuber
+år:1044 navn:Bregne notat:vannet
+skjøtter:Spire
+
+art:bubotuber vannet:nei
+navn:Isop bed:6 kommentar:biter
+
+navn:Perikum bed:2 gjødsel:dragemøkk notat:trenger-sol art:tentakula år:1639
+
+lukt:søtlig art:brennesle bed:9 navn:Ryllik kommentar:biter år:1452
+
+bed:6 navn:T år:1619
+vannet:ja art:diptam
+
+vannet:nei
+navn:Mose art:diptam
+år:1963 notat:trenger-sol bed:1
+
+navn:Salvie art:bubotuber
+bed:1
+vannet:ja år:1392 notat:trenger-sol
+
+bed:5 vannet:ja hanske:påkrevd år:1449 navn:Rosmarin art:tentakula
+
+år:1748 art:alrune bed:5 lukt:søtlig
+navn:Siv
+
+notat:vannet bed:4 navn:Å art:alrune
+år:1074
+
+år:1000 navn:Ringblomst
+bed:4 kommentar:biter
+art:tentakula
+
+art:gjellegress år:1867
+bed:4 notat:vannet navn:Mynte
+vannet:ja
+
+bed:4 gjødsel:dragemøkk lukt:søtlig
+navn:Ryllik art:gjellegress år:1988
+
+lukt:søtlig navn:Timian
+år:1929 art:alrune
+hanske:påkrevd bed:10
+
+år:1970 navn:Timian bed:20
+art:alrune
+
+år:1907 bed:12 notat:trenger-sol navn:Mynte hanske:påkrevd art:gjellegress
+
+år:1919 navn:Ryllik
+art:tentakel
+bed:5 vannet:nei
+
+vannet:nei navn:Salvie skjøtter:Spire
+art:bubotuber år:1540
+
+år:1688 vannet:nei navn:Blåklokke
+bed:2 hanske:påkrevd art:alrune
+
+navn:Lyng
+art:bubotuber år:1401
+bed:8
+
+år:1420
+bed:4 navn:Kamille art:løvetann
+
+navn:Ek bed:4 kommentar:biter vannet:nei art:tentakula år:1213
+
+år:1072 art:diptam navn:Ek bed:12
+
+gjødsel:dragemøkk art:diptam skjøtter:Spire navn:T
+bed:3 år:1148
+
+kommentar:biter bed:8
+art:Alrune
+notat:trenger-sol år:2026 navn:Kamille
+
+art:alrune år:1754 bed:tre navn:Kattemynte
+
+navn:Tyttebær år:1261 art:alrune bed:12 notat:trenger-sol
+
+navn:Ek bed:3
+år:1489 art:alrune
+
+notat:vannet
+år:1484
+art:tentakula bed:tre skjøtter:Spire navn:Salvie
+
+navn:Hyll art:diptam bed:7
+
+kommentar:biter navn:Timian bed:2 skjøtter:Spire år:1632 art:tentakula
+
+skjøtter:Spire notat:trenger-sol år:1493 navn:Tyttebær art:alrune bed:11
+
+bed:1 kommentar:biter
+notat:vannet navn:Hjertegras år:1853
+art:gjellegress
+
+bed:12 art:tentakula navn:Ryllik
+år:1790
+
+art:alrune bed:14 kommentar:biter år:1479
+navn:Siv
+
+bed:4b
+art:gjellegress år:1102
+navn:Kjørvel
+
+år:1401 navn:Ask art:gjellegress bed:13
+
+navn:Kattemynte
+år:1666 art:tentakula
+bed:10
+
+år:2026 navn:Timian bed:5
+art:gjellegress
+
+år:1560 bed:4b art:gjellegress navn:Kattemynte
+
+år:1573 art:gjellegress
+bed:6 gjødsel:dragemøkk
+
+vannet:ja navn:Or bed:4b
+art:gjellegress år:1044
+
+navn:Or
+bed:7 art:gjellegress vannet:ja år:1321
+
+navn:Siv år:1011 art:bubotuber kommentar:biter bed:11
+
+år:1191
+navn:Malurt bed:9
+art:diptam
+
+bed:tre
+art:alrune skjøtter:Spire
+vannet:ja år:1366 navn:Isop
+
+lukt:søtlig bed:1 år:20x6 art:tentakula navn:Engkall
+
+navn:Hjertegras år:1021 art:gjellegress bed:8
+vannet:ja
+
+bed:1 art:bubotuber
+navn:Hjertegras
+år:999
+
+bed:1
+vannet:ja navn:Løpstikke år:1946 art:bubotuber
+vannet:nei
+
+art:bubotuber navn:Siv
+år:1527 bed:12
+
+art:tentakula
+navn:Ek år:1517
+bed:1
+
+navn:Mose hanske:påkrevd art:alrune bed:20 notat:trenger-sol år:1861
+
+navn:Rosmarin lukt:søtlig
+art:diptam
+bed:7 år:1125
+
+navn:Salvie bed:20 art:tentakula
+år:1317
+
+år:1334 art:gjellegress gjødsel:dragemøkk navn:Lavendel
+
+år:1292 bed:7 art:gjellegress navn:Bregne skjøtter:Spire
+
+år:1312 art:gjellegress
+navn:Dill
+bed:1 kommentar:biter lukt:søtlig
+
+art:tentakula navn:Ryllik bed:3 år:1625
+hanske:påkrevd kommentar:biter
+
+kommentar:biter
+navn:Å art:bubotuber år:1886
+bed:8 notat:trenger-sol
+
+bed:5 navn:Isop art:tentakula år:1269
+
+lukt:søtlig vannet:nei
+år:1902 art:diptam
+bed:2 navn:Hjertegras
+
+år:1000 navn:Blåklokke
+art:gjellegress
+bed:9
+
+art:bubotuber bed:0 år:2014
+navn:Salvie
+
+art:tentakula navn:Malurt bed:14
+år:1254
+
+år:1073
+bed:2 navn:Perikum vannet:ja
+
+navn:Or hanske:påkrevd år:1896 bed:11 art:bubotuber
+
+år:1235 art:tentakula navn:Bregne kommentar:biter
+
+navn:Løpstikke
+år:1752 art:alrune
+bed:0
+
+navn:Ryllik
+art:tentakula år:1712
+bed:9
+
+art:alrune
+år:1134
+kommentar:biter bed:5
+
+år:1453 navn:Ask bed:12 art:tentakula gjødsel:dragemøkk vannet:ja
+
+bed:2
+år:1838 art:gjellegress navn:Blåklokke notat:vannet
+
+bed:12 art:alrune notat:trenger-sol navn:Ringblomst
+år:1758
+
+skjøtter:Spire år:1856 navn:Lavendel bed:8 art:tentakula
+
+art:bubotuber navn:Or år:1000 bed:10
+
+vannet:ja skjøtter:Spire
+art:alrune navn:Hyll år:1605
+
+år:1086
+bed:10
+navn: art:bubotuber
+
+art:tentakula
+bed:4
+hanske:påkrevd navn:Ek år:1093
+
+art:alrune notat:vannet år:1073 bed:9 kommentar:biter
+
+navn:Kjørvel bed:7
+år:2016 notat:vannet
+art:gjellegress
+
+år:1881 art:alrune
+bed:14 navn:Hyll kommentar:biter
+
+vannet:ja
+bed:6 år:1018
+art:tentakula navn:Siv
+
+bed:3
+navn:Mose art:gjellegress notat:trenger-sol
+år:1770
+
+bed:10
+navn:Valeriana år:1777
+art:tentakula
+
+notat:vannet navn:Kattemynte bed:1 art:tentakula skjøtter:Spire år:1820
+
+år:20x6 bed:1 vannet:nei art:gjellegress
+vannet:ja
+navn:Dill
+
+navn:Ask bed:9
+art:gjellegress
+år:1236
+
+art:diptam
+navn:Engkall
+kommentar:biter vannet:ja år:1408 bed:3
+
+år:1516 art:diptam notat:trenger-sol
+navn:Perikum vannet:ja
+
+bed:9
+skjøtter:Spire år:1363
+navn:Malurt
+
+art:gjellegress
+år:2026
+bed:12 navn:Valeriana
+
+vannet:nei
+navn:Valeriana art:alrune bed:4 år:1267
+
+år:1433
+bed:3 art:gjellegress navn:
+
+år:1805 bed:5
+art:diptam lukt:søtlig
+navn:Engkall gjødsel:dragemøkk
+
+bed:4 notat:trenger-sol navn:Tyttebær art:diptam år:1000
+
+år:1628
+art:alrune bed:8
+navn:T
+
+art:bubotuber bed:3 år:1653 navn:Dill
+
+gjødsel:dragemøkk år:1772 navn:Blåklokke art:gjellegress bed:-2 skjøtter:Spire
+
+vannet:nei art:alrune år:1387 navn: notat:trenger-sol
+bed:1
+
+art:alrune
+vannet:ja år:2027
+gjødsel:dragemøkk navn:Mose bed:3
+
+navn:Engkall
+år:1127
+art:diptam bed:10
+
+notat:vannet art:løvetann år:1615 navn:Isop bed:8
+
+art:alrune navn:Tyttebær år:1691 bed:1
+
+vannet:nei
+navn:Timian bed:1
+år:1071 gjødsel:dragemøkk
+
+navn:Ask år:1663 vannet:ja
+bed:5 vannet:nei
+art:alrune
+
+navn:Ask år:1933 vannet:nei lukt:søtlig bed:11 art:alrune
+
+bed:12 navn:Lavendel
+art:alrune
+år:1964
+
+notat:trenger-sol navn:Kamille skjøtter:Spire art:gjellegress bed:1 år:1514
+
+hanske:påkrevd bed:7 år:1695 navn: art:diptam
+
+art:tentakula navn:Isop bed:3 år:1056
+
+år:1572
+art:gjellegress navn:Tyttebær
+bed:11
+
+art:gjellegress bed:2 navn:Ask
+vannet:ja
+år:1701 vannet:nei
+
+navn:Timian
+bed:4 art:tentakel år:1252
+
+bed:11
+lukt:søtlig kommentar:biter år:1739 navn:S art:gjellegress
+
+art:diptam vannet:nei bed:0 navn:Dill år:1781
+
+vannet:nei
+art:diptam lukt:søtlig
+navn:Ryllik år:1059
+
+bed:12 år:1898 art:diptam
+skjøtter:Spire navn:Mynte gjødsel:dragemøkk
+
+skjøtter:Spire år:1946
+art:gjellegress bed:9 navn:Valeriana
+
+art:tentakula
+navn:Humle år:2026 notat:vannet kommentar:biter bed:3
+
+bed:3 navn:Perikum år:1493 art:diptam
+
+kommentar:biter navn:Hjertegras bed:12
+år:1442
+lukt:søtlig art:tentakel
+
+bed:4
+navn:Humle
+år:1106 skjøtter:Spire
+
+vannet:ja navn:Ringblomst art:tentakula bed:1 år:1077
+
+navn:Lavendel
+art:diptam bed:6
+år:1928
+
+bed:5 år:1504 navn:Blåklokke
+
+art:gjellegress bed:6 navn:Ek år:1003
+
+skjøtter:Spire kommentar:biter
+bed:6
+år:1180 art:gjellegress navn:Løpstikke
+
+art:diptam år:1444
+navn:Lavendel
+bed:9
+
+hanske:påkrevd bed:4b
+notat:trenger-sol år:1565 navn:Salvie
+art:bubotuber
+
+år:1467 navn:Timian art:diptam
+
+år:1500
+vannet:ja art:Gjellegress
+lukt:søtlig navn:Kamille bed:9
+
+art:gjellegress år:1552 bed:12
+navn:Å
+
+år:1207 hanske:påkrevd art:alrune lukt:søtlig bed:8 navn:Ringblomst
+
+år:1744 gjødsel:dragemøkk
+art:alrune
+bed:4 navn:Perikum
+
+bed:4 år:1433
+navn:Timian art:alrune
+
+år:1833 navn:Or art:gjellegress bed:1
+
+bed:4
+skjøtter:Spire
+art:bubotuber år:1070
+
+navn:Or år:1160 art:bubotuber bed:4
+
+art:bubotuber
+år:1978 navn:Ryllik
+bed:4
+
+år:1356 bed:7
+art:diptam
+hanske:påkrevd
+
+navn:Hyll år:1518 bed:2
+
+art:tentakula
+år:1984
+bed:6
+
+år:1756
+bed:5 art:diptam
+lukt:søtlig vannet:ja
+
+år:2026 art:gjellegress bed:1
+navn:Hjertegras
+
+navn:Blåklokke år:1948
+bed:3
+art:tentakula lukt:søtlig
+
+år:999 art:bubotuber hanske:påkrevd navn:Engkall
+bed:6
+
+år:1610 navn:Ringblomst
+bed:11 art:gjellegress
+
+bed:1 år:1625 lukt:søtlig art:løvetann navn:Kjørvel
+
+lukt:søtlig art:diptam bed:4 navn:Engkall år:1081
+
+navn:Ask år:1069 art:gjellegress
+bed:9
+hanske:påkrevd vannet:nei
+
+bed:12 navn:Ek skjøtter:Spire
+notat:trenger-sol art:diptam år:1003
+
+skjøtter:Spire år:1707
+art:bubotuber
+bed:5 notat:vannet
+
+år:1643 art:tentakula bed:9 notat:vannet navn:Å hanske:påkrevd
+
+år:1211 vannet:ja art:tentakula bed:11 notat:trenger-sol navn:S
+
+art:bubotuber
+navn:Hjertegras
+år:1942
+
+navn:Malurt
+art:diptam år:1447 bed:12
+
+art:kløver år:1802 bed:12 navn:Kjørvel
+
+navn:Salvie år:1210 bed:6
+vannet:nei
+
+navn:Ek
+notat:vannet år:2027
+bed:8 art:gjellegress
+
+art:diptam navn:Timian bed:1
+år:1319
+
+art:diptam
+år:1006 bed:6
+navn:Ryllik
+
+navn:Lavendel
+art:gjellegress bed:10 hanske:påkrevd vannet:nei
+
+bed:11
+år:600
+vannet:ja art:bubotuber navn:Bregne
+
+art:alrunee
+år:1411 bed:1
+skjøtter:Spire navn:Ek
+
+år:1971 navn:Ringblomst bed:2
+art:bubotuber
+
+navn:T
+art:bubotuber bed:3 år:1374
+
+bed:5 navn:Or art:gjellegress skjøtter:Spire år:1765
+
+art:gjellegress navn:Malurt
+år:1130
+bed:10
+
+bed:20 år:1306 art:diptam kommentar:biter vannet:nei
+navn:Tyttebær
+
+kommentar:biter bed:2
+art:bubotuber
+navn:Ask år:1178
+
+bed:12 år:1297 art:diptam
+navn:Kamille
+
+år:1010 art:alrune kommentar:biter vannet:nei
+bed:6 navn:Kattemynte
+
+art:bubotuber bed:3
+år:1656 navn:Å
+
+bed:7 navn:Hjertegras vannet:nei art:bubotuber år:1087
+
+gjødsel:dragemøkk
+navn:Kamille kommentar:biter år:1243 art:tentakula
+
+år:1889 navn:Kattemynte bed:0 art:bubotuber
+
+år:1546 art:bubotuber
+bed:12 navn:Ask
+
+skjøtter:Spire
+år:1384 navn:T bed:12 art:bubotuber
+
+skjøtter:Spire
+art:tentakula notat:vannet
+bed:10 år:1554 navn:Rug
+
+vannet:nei
+art:tentakula bed:2 år:1403 navn:Humle
+
+navn:Løpstikke
+bed:2 år:1000 art:tentakula
+
+navn:Tyttebær bed:9 art:diptam
+år:1884
+
+notat:trenger-sol bed:3 navn:Dill art:gjellegress vannet:ja
+
+år:1516 navn:Mose
+art:tentakula hanske:påkrevd
+bed:14 gjødsel:dragemøkk
+
+vannet:ja
+art:løvetann
+bed:2 navn:Engkall år:1267
+
+navn:Perikum art:gjellegress notat:vannet notat:trenger-sol bed:4b år:1954
+
+art:alrune bed:12
+navn:T år:1404
+
+år:1818 bed:7 navn:S hanske:påkrevd art:bubotuber
+
+år:1599
+navn:Løpstikke art:gjellegress bed:8
+
+bed:12 art:bubotuber lukt:søtlig år:1869 gjødsel:dragemøkk
+
+navn:Engkall
+art:tentakula
+år:2027 vannet:ja bed:5
+
+notat:vannet bed:3
+navn:Valeriana art:tentakula
+år:1455
+
+notat:vannet bed:4 år:1606 art:diptam
+
+år:1706 bed:5 art:gjellegress navn:Kjørvel
+
+bed:20 art:alrune kommentar:biter lukt:søtlig navn:Isop år:1789
+
+år:2027 navn:Salvie
+lukt:søtlig bed:8
+vannet:nei art:gjellegress
+
+år:1059
+bed:12 kommentar:biter skjøtter:Spire
+art:alrune navn:Valeriana
+
+bed:3
+art:tentakula navn:Perikum
+år:2014 hanske:påkrevd
+
+bed:14 navn:Tyttebær
+art:bubotuber år:1569 hanske:påkrevd kommentar:biter
+
+navn:Kamille bed:12
+år:1027
+art:alrune
+
+navn:Rug art:diptam bed:5 år:1020 notat:vannet notat:trenger-sol
+
+navn:Ryllik
+bed:6 art:alrune
+
+år:1903 navn:Bregne art:gjellegress bed:1
+
+år:1107
+hanske:påkrevd
+art:diptam bed:4
+
+bed:10 art:løvetann år:1160
+navn:Siv
+
+år:1599 hanske:påkrevd art:gjellegress
+navn:Rosmarin bed:3 notat:trenger-sol
+
+navn:Ringblomst bed:9
+art:gjellegress år:1870
+
+år:20x6 navn:Rug art:tentakula vannet:nei bed:8 gjødsel:dragemøkk
+
+hanske:påkrevd år:1246 vannet:nei navn:Blåklokke art:bubotuber bed:20
+
+art:bubotuber bed:1 vannet:nei år:1110
+navn:Siv
+
+hanske:påkrevd navn:Hyll kommentar:biter bed:1 art:bubotuber år:1808
+
+bed:9
+art:diptam gjødsel:dragemøkk navn:T år:1079
+
+bed:8
+navn:Kattemynte år:3000
+art:tentakula
+
+bed:10 art:alrune navn:Løpstikke år:1065
+
+bed:3 art:bubotuber navn:Isop år:1957
+
+år:1394 navn:Mynte art:gjellegress vannet:ja
+
+lukt:søtlig
+år:tjuetjue art:gjellegress navn:Bregne
+bed:11
+
+bed:8 art:tentakula navn:Rosmarin år:20x6
+
+bed:tre art:alrune navn:Lyng år:1370
+
+år:1027 navn:Kamille kommentar:biter bed:9 art:alrune
+
+bed:3 år:1130 navn:Å art:diptam
+vannet:nei
+hanske:påkrevd
+
+hanske:påkrevd navn:Blåklokke
+år:1801 skjøtter:Spire bed:12
+
+vannet:ja år:1448 art:gjellegress navn:Perikum bed:7 kommentar:biter
+
+navn:Or
+art:løvetann
+år:1138 bed:3
+
+vannet:nei art:alrune notat:vannet navn:Hjertegras
+år:2026
+bed:6
+
+år:600 navn:Blåklokke art:diptam bed:1
+
+bed:5 notat:vannet
+navn:Blåklokke
+skjøtter:Spire art:gjellegress år:1193
+
+vannet:ja
+art:diptam vannet:nei navn:Perikum år:1274
+
+år:1965 lukt:søtlig
+navn:Ask bed:12 art:tentakula
+
+vannet:nei
+art:tentakula år:1006
+bed:1 navn:Kjørvel
+
+art:kløver
+år:1706 navn:Mynte bed:9
+
+navn: skjøtter:Spire art:diptam bed:3 år:1733 lukt:søtlig
+
+hanske:påkrevd bed:12 vannet:nei navn:Ek
+art:gjellegress
+år:1892
+
+notat:trenger-sol
+navn:Isop år:1356
+art:bubotuber bed:6
+
+år:2014 bed:8 vannet:ja notat:vannet art:DIPTAM navn:Kamille
+
+navn:Engkall år:1416 bed:3
+
+år:1891 navn:Tyttebær art:bubotuber bed:13
+
+bed:2 kommentar:biter art:alrune navn:Siv år:1477 notat:vannet
+
+navn:Engkall år:1977 notat:vannet bed:6
+art:bubotuber
+
+bed:5
+art:DIPTAM år:1977
+navn:Rug
+
+år:1666 kommentar:biter
+hanske:påkrevd art:gjellegress bed:2
+navn:Lyng
+
+bed:14 år:1516
+art:alrune navn:Or
+kommentar:biter
+
+art:tentakula navn:Blåklokke
+lukt:søtlig bed:9
+gjødsel:dragemøkk år:1403
+
+art:diptam hanske:påkrevd
+år:1001 bed:5 navn:Malurt
+
+år:1715
+art:gjellegress
+notat:vannet navn:Lyng bed:2
+
+navn:Perikum vannet:ja
+bed:4 år:tjuetjue
+art:bubotuber
+
+art:diptam
+år:1465 navn:Hjertegras bed:8
+
+bed:12
+navn:Ryllik
+art:diptam
+
+bed:12 art:diptam lukt:søtlig år:1479
+navn:Ek
+
+bed:8 vannet:ja art:alrune år:1000 navn:Løpstikke
+
+bed:4
+år:1112
+navn:Perikum
+
+art:tentakula navn:S bed:4
+år:1572 hanske:påkrevd
+
+bed:8
+kommentar:biter navn:S art:gjellegress år:1412 notat:trenger-sol
+
+lukt:søtlig bed:9 art:gjellegress år:1623
+navn:Dill
+
+kommentar:biter art:diptam navn:Ek bed:5 gjødsel:dragemøkk år:1030
+
+år:1707 vannet:ja navn:Hjertegras
+bed:9 art:alrune
+
+vannet:nei navn:Rug bed:-2 år:1671 art:diptam
+notat:trenger-sol
+
+år:1265 art:gjellegress vannet:ja bed:7 navn:Rug
+
+bed:0 notat:vannet år:1803
+art:tentakula navn:Lyng vannet:ja
+
+navn:Ryllik år:1244
+bed:1
+art:bubotuber
+
+bed:5
+navn:Å
+art:alrune år:1860 hanske:påkrevd
+
+år:1671 bed:9 art:gjellegress navn:Ek
+
+bed:6 år:1812 navn:Ek art:gjellegress
+
+navn:Engkall art:diptam år:1599
+
+bed:11
+navn:Siv
+art:diptam år:1177
+
+art:alrune
+lukt:søtlig bed:11 navn:Malurt gjødsel:dragemøkk år:1972
+
+notat:trenger-sol art:bubotuber navn:Valeriana
+vannet:ja år:2027 bed:2
+
+skjøtter:Spire art:Alrune bed:9 år:1911 navn:Or hanske:påkrevd
+
+notat:vannet bed:3
+art:gjellegress
+navn:Engkall kommentar:biter år:1584
+
+år:1279 navn: bed:5 art:bubotuber
+
+navn:Ek
+bed:11 art:gjellegress
+år:1270
+
+år:1587 gjødsel:dragemøkk bed:14
+navn:Hjertegras art:gjellegress vannet:ja
+
+navn:Å bed:1
+år:1031
+art:diptam
+
+år:1660
+art:diptam
+navn:Ask bed:9
+
+art:tentakula navn:Lavendel bed:8 skjøtter:Spire år:3000 notat:trenger-sol
+
+år:1639 notat:trenger-sol
+art:tentakula bed:6
+navn:Hjertegras
+
+år:999 notat:vannet gjødsel:dragemøkk navn:Ask art:bubotuber
+bed:8
+
+år:3000 navn:Ask art:tentakula vannet:ja bed:8
+
+år:1613
+art:gjellegress bed:7 navn:Hyll
+
+år:999
+bed:9 navn:Salvie art:alrune
+notat:vannet kommentar:biter
+
+år:1049
+bed:5 art:brennesle navn:Ask
+
+art:alrune år:1925 lukt:søtlig bed:6 navn:Rosmarin
+
+bed:0 art:gjellegress
+hanske:påkrevd år:1378 navn:Salvie
+
+år:1733
+art:tentakula navn:Rug
+bed:1
+
+navn:Valeriana gjødsel:dragemøkk år:1284 art:DIPTAM bed:5
+
+bed:5
+navn:Blåklokke
+art:alrune
+
+år:1930 navn:Hyll art:bubotuber bed:12
+
+bed:6 kommentar:biter art:diptam navn:Lyng
+
+vannet:nei år:1062
+notat:vannet art:diptam
+bed:7 navn:S
+
+vannet:nei år:1759 navn:Kamille
+bed:4
+art:bubotuber
+
+bed:tre vannet:ja navn:Kjørvel
+art:diptam år:1329
+
+bed:11
+gjødsel:dragemøkk navn:T vannet:nei år:1427
+art:alrune
+
+art:tentakula
+notat:trenger-sol år:1299 lukt:søtlig navn:Malurt
+
+art:diptam navn:Kattemynte år:999 bed:1
+
+år:1163 art:tentakula bed:20 navn:Engkall gjødsel:dragemøkk lukt:søtlig
+
+bed:8
+art:gjellegress år:2027 navn:Kamille
+
+bed:5 navn:Å art:alrune år:1717
+
+art:alrune år:1299 navn:Hjertegras bed:1 gjødsel:dragemøkk vannet:nei
+
+år:1318 bed:12 notat:vannet vannet:nei navn:Lyng
+
+art:alrune
+år:1400
+bed:12 gjødsel:dragemøkk navn:Hjertegras
+
+navn:Rosmarin notat:trenger-sol
+art:tentakula bed:14 år:1221
+
+år:1188
+bed:9
+art:Alrune navn:Kamille
+
+navn:Blåklokke skjøtter:Spire år:1197 art:bubotuber
+
+notat:vannet navn:Dill bed:12
+lukt:søtlig
+art:tentakula år:1559
+
+bed:5 år:1380 vannet:nei navn:S art:tentakula
+
+bed:12 navn:Ringblomst år:2026
+art:gjellegress
+
+art:bubotuber
+år:1240
+notat:trenger-sol navn:Or bed:2
+
+år:1165
+navn:Ek lukt:søtlig skjøtter:Spire art:tentakula bed:1
+
+år:2027 gjødsel:dragemøkk hanske:påkrevd bed:12 navn:Ek art:tentakula
+
+art:alrune år:1349
+navn:Tyttebær
+bed:1
+
+notat:trenger-sol navn:Or
+bed:10 art:gjellegress år:1090
+
+skjøtter:Spire
+bed:9 art:tentakula navn:Ryllik vannet:nei år:1157
+
+bed:1 art:tentakula navn:S år:1948
+
+navn:Ringblomst år:1764 art:tentakula bed:12
+
+navn:Rug bed:4 art:tentakula
+år:1895
+
+art:bubotuber navn:Ringblomst notat:trenger-sol
+år:1901
+bed:tre
+
+navn:Rosmarin
+år:1963
+bed:4 art:tentakula
+
+bed:12 navn:Tyttebær art:gjellegress år:1893
+
+år:1832 navn:Ryllik bed:8 vannet:nei art:diptam
+
+art:diptam år:20x6 bed:11 navn:Humle
+
+hanske:påkrevd notat:trenger-sol navn:Or
+år:1398 art:tentakula
+bed:4
+
+navn:Mynte år:1945 art:tentakula
+bed:10
+
+navn:Tyttebær år:1321 art:alrune bed:12 vannet:nei
+
+art:tentakula
+år:1165 navn:Ek
+bed:4
+
+år:1977
+bed:7
+navn:Dill
+
+navn:Isop gjødsel:dragemøkk bed:10 år:1769 art:gjellegress
+
+vannet:ja navn:Ask bed:2 art:tentakula hanske:påkrevd
+
+kommentar:biter år:1254 bed:7 art:alrune vannet:nei
+
+bed:11
+år:1023 kommentar:biter art:tentakula
+hanske:påkrevd navn:Ask
+
+navn:T gjødsel:dragemøkk bed:11 art:gjellegress år:2014
+
+hanske:påkrevd år:1657 navn:T
+notat:vannet
+art:gjellegress bed:2
+
+navn:Hjertegras
+bed:3 skjøtter:Spire
+år:1117 art:gjellegress
+
+navn:Engkall
+bed:10 år:1524
+art:kløver
+
+navn:Engkall art:tentakel bed:2
+år:1994
+
+vannet:ja år:1976 notat:vannet bed:1
+navn:Isop
+art:diptam
+
+bed:7
+art:gjellegress navn:Ryllik år:20x6
+
+art:alrune
+skjøtter:Spire navn:Kamille bed:2 år:20x6
+
+art:tentakula
+bed:4 navn:Or
+notat:vannet
+
+navn:Ryllik år:1677 kommentar:biter
+notat:trenger-sol
+bed:3
+
+vannet:ja år:1691 art:diptam notat:trenger-sol navn:Timian
+bed:1
+
+lukt:søtlig art:alrune navn:Malurt bed:2 år:1371
+
+art:tentakel år:1888 navn:Salvie bed:7
+
+år:tjuetjue navn:Tyttebær art:gjellegress
+bed:10
+
+vannet:ja navn:Ask art:bubotuber år:2026 bed:12
+
+navn:Ryllik år:1816 notat:trenger-sol bed:11 vannet:ja
+art:diptam
+
+bed:8 notat:trenger-sol år:1362 art:tentakula navn:Rug lukt:søtlig
+
+bed:8
+navn:Lavendel vannet:ja art:DIPTAM hanske:påkrevd år:1429
+
+vannet:nei bed:11 navn:Timian år:1683
+art:brennesle
+skjøtter:Spire
+
+art:tentakula år:1667
+navn:Hyll notat:vannet bed:20 lukt:søtlig
+
+bed:8
+år:1864 navn:Siv
+
+navn:Humle år:1008 bed:10 art:diptam
+
+art:alrune gjødsel:dragemøkk navn:T bed:1 år:1732
+notat:vannet
+
+bed:9 art:tentakula år:1879 navn:Perikum
+skjøtter:Spire
+
+bed:10 notat:vannet navn:Valeriana art:gjellegress år:1052
+gjødsel:dragemøkk
+
+navn:Valeriana
+bed:11 år:1786 art:tentakula
+
+vannet:ja bed:5 lukt:søtlig art:bubotuber
+navn:Ask
+år:1663
+
+navn:Humle gjødsel:dragemøkk
+år:1968 bed:1
+art:alrune
+
+navn:Isop
+notat:trenger-sol år:1030 art:diptam
+
+bed:12 år:1697 art:alrune navn:Ringblomst
+
+bed:2 kommentar:biter
+notat:vannet art:alrune år:1040 navn:Å
+
+bed:7
+navn:Or
+art:gjellegress år:1666
+
+art:gjellegress skjøtter:Spire bed:9 navn:Rug år:1758
+
+art:DIPTAM navn:Rosmarin kommentar:biter år:1983 gjødsel:dragemøkk bed:10
+
+bed:11 år:1829 art:gjellegress skjøtter:Spire navn:Lavendel
+
+bed:1 navn:Humle år:1014
+art:diptam
+
+år:1428 bed:8
+navn:Rosmarin
+
+år:1574 vannet:nei art:alrune
+notat:trenger-sol navn:Løpstikke bed:9
+
+navn:Ek art:diptam år:1164 bed:13 notat:trenger-sol
+
+år:1003 bed:11 navn:Mose
+
+bed:9
+navn:Valeriana art:tentakula
+år:2002 kommentar:biter lukt:søtlig
+
+år:1353 art:gjellegress
+navn:Perikum lukt:søtlig
+bed:0
+
+art:alrune bed:4 år:1949 navn:Kattemynte vannet:ja
+
+art:alrune navn:Ek kommentar:biter bed:5 gjødsel:dragemøkk
+år:1137
+
+navn:Ek art:gjellegress vannet:nei gjødsel:dragemøkk bed:4 år:1997
+
+bed:12
+art:alrune navn:Malurt skjøtter:Spire gjødsel:dragemøkk år:1669
+
+bed:12 navn:Bregne art:tentakula år:1897
+
+notat:vannet hanske:påkrevd bed:11 år:1510 art:tentakula
+
+navn:Løpstikke art:gjellegress år:2027 vannet:ja bed:2
+
+år:1701 skjøtter:Spire art:diptam navn:Hyll
+bed:8 gjødsel:dragemøkk
+
+år:1015 bed:10 navn:Kamille
+
+navn:Mose bed:6 notat:vannet art:bubotuber
+
+bed:8 art:bubotuber år:1061
+
+art:tentakula
+navn:Mose
+år:1000 bed:5
+
+art:diptam
+år:1542 vannet:ja skjøtter:Spire
+bed:1 navn:Løpstikke
+
+navn:Ryllik lukt:søtlig bed:1 år:2027 art:gjellegress
+
+bed:2
+år:1943
+navn:Ringblomst art:tentakula
+
+bed:7
+navn:Ryllik vannet:nei art:gjellegress
+
+art:gjellegress notat:vannet hanske:påkrevd
+bed:1 navn:Ask år:tjuetjue
+
+hanske:påkrevd art:bubotuber
+år:1802 skjøtter:Spire navn:Kjørvel
+
+skjøtter:Spire
+år:1109 art:gjellegress
+bed:2 navn:Salvie kommentar:biter
+
+vannet:ja notat:vannet bed:1 navn:Siv år:1751
+art:tentakula
+
+art:løvetann navn:Lyng år:1488 bed:2
+
+bed:12 art:tentakel år:1234 navn:Hjertegras
+
+art:diptam bed:9
+navn:Salvie
+år:2010
+
+bed:8
+navn:Ask år:1364 art:kløver
+
+bed:12
+år:1826 art:alrune navn:Isop
+
+art:alrune bed:2 navn:Engkall notat:vannet år:1177 kommentar:biter
+
+bed:4 kommentar:biter art:alrune år:1169 notat:vannet
+
+år:1669 art:diptam
+bed:20
+navn:Hjertegras
+
+år:1186 bed:5 art:diptam navn:Rosmarin
+
+år:1299 art:tentakula bed:4 notat:vannet navn:T
+
+kommentar:biter bed:3 navn:Mynte art:diptam år:999
+
+bed:2 år:1543 navn:S art:diptam
+
+skjøtter:Spire navn:Kattemynte
+år:1592 bed:9 vannet:nei
+art:diptam
+
+vannet:ja år:1108 navn:Timian bed:2
+lukt:søtlig
+art:bubotuber
+
+gjødsel:dragemøkk art:bubotuber
+vannet:nei navn:Siv bed:1 år:1941
+
+art:alrune bed:6
+år:1037 skjøtter:Spire
+navn:Or
+
+bed:10
+år:1623
+navn:Dill
+
+vannet:ja navn:Bregne art:alrune
+bed:1 år:1945
+notat:trenger-sol
+
+navn:Hyll art:diptam år:1577 bed:12 vannet:ja
+
+navn:Mose bed:10 år:1860 art:alrune
+
+art:diptam navn:Engkall år:1746 bed:5
+
+art:løvetann
+år:1244 vannet:ja bed:6 skjøtter:Spire navn:Kjørvel
+
+navn:Perikum år:1710 bed:10 gjødsel:dragemøkk art:diptam notat:vannet
+
+år:1700 art:alrune navn:Ryllik
+
+bed:7
+navn:Isop art:tentakula
+år:2016
+
+år:600 art:diptam
+bed:12 navn:Hjertegras skjøtter:Spire vannet:nei
+
+art:gjellegress bed:10 hanske:påkrevd år:2027 navn:Engkall
+
+bed:11
+art:alrunee
+navn:Ask år:1907
+
+bed:7 år:1744
+art:alrune navn:Timian
+
+navn:Timian
+lukt:søtlig
+art:gjellegress skjøtter:Spire år:1430 bed:9
+
+bed:4 navn:Tyttebær
+år:1989
+
+år:1000
+skjøtter:Spire
+navn:Siv notat:trenger-sol art:diptam bed:10
+
+art:tentakula notat:trenger-sol navn:Timian
+bed:11
+år:1253
+
+art:gjellegress bed:5
+år:1257
+
+art:tentakula år:1459 navn:Or notat:vannet bed:11
+
+bed:2 navn:Rosmarin år:1642 art:tentakula
+
+vannet:ja bed:12 art:diptam notat:trenger-sol år:1703
+
+bed:4 art:gjellegress år:2014 navn:Ek
+
+navn:Bregne
+notat:vannet skjøtter:Spire bed:6
+art:diptam
+
+art:diptam
+år:1455 navn:Ryllik bed:1
+
+vannet:nei år:1979 navn:Engkall
+art:DIPTAM notat:trenger-sol
+bed:7
+
+art:diptam år:1739 bed:0 navn:Valeriana gjødsel:dragemøkk
+
+år:1549 navn:Dill art:bubotuber
+
+notat:trenger-sol
+bed:5 art:gjellegress kommentar:biter navn:Or år:1238
+
+navn:Or bed:1 art:diptam år:600
+
+år:1982
+notat:vannet
+art:bubotuber navn:Ryllik hanske:påkrevd
+
+bed:12 navn:Isop vannet:nei år:2021 art:DIPTAM
+
+kommentar:biter
+gjødsel:dragemøkk år:1924 navn:Mose bed:5 art:alrune
+
+år:1000
+navn:Isop bed:10 art:tentakula
+
+år:1264 bed:12 art:tentakula navn:Kattemynte lukt:søtlig
+
+vannet:nei lukt:søtlig navn:T art:tentakula år:1187 bed:10
+
+år:1080 notat:trenger-sol bed:2 art:gjellegress vannet:nei navn:Bregne
+
+navn:Ask
+år:1035 bed:11 vannet:ja
+vannet:nei art:bubotuber
+
+år:1929
+navn:Lavendel
+bed:11
+
+hanske:påkrevd art:tentakula navn:Rug bed:7
+år:1349
+
+navn:Kattemynte skjøtter:Spire bed:5 år:1528 art:tentakula
+
+år:1792 art:gjellegress bed:1 navn:Blåklokke
+
+skjøtter:Spire år:1221 notat:trenger-sol
+navn:Or
+bed:6 art:diptam
+
+navn:Mose lukt:søtlig
+art:alrune år:1886
+hanske:påkrevd bed:3
+
+vannet:nei år:1114 kommentar:biter
+navn:Or art:diptam
+
+navn:Løpstikke år:1291 bed:6
+
+art:diptam vannet:nei notat:trenger-sol
+bed:11
+navn:Å år:1718
+
+art:bubotuber
+år:1288 navn:Kjørvel
+bed:4
+
+år:2027 bed:1 gjødsel:dragemøkk navn:Ryllik art:alrune lukt:søtlig
+
+art:gjellegress kommentar:biter år:1586
+navn:Hjertegras gjødsel:dragemøkk bed:20
+
+år:1624 gjødsel:dragemøkk
+bed:8 navn:Kattemynte
+
+bed:3 år:1864 kommentar:biter navn:Malurt notat:trenger-sol art:bubotuber
+
+art:tentakula navn:T hanske:påkrevd bed:7 år:1342
+
+art:diptam år:1211 navn:Perikum
+bed:12
+
+år:1138 bed:8 navn:Valeriana
+art:tentakula
+
+lukt:søtlig hanske:påkrevd art:bubotuber år:1922 bed:7
+
+art:gjellegress navn:Blåklokke bed:12 år:1726
+
+lukt:søtlig kommentar:biter art:tentakula år:1116 navn:Kjørvel bed:10
+
+bed:tre art:alrune navn:Mose år:1269
+
+art:diptam lukt:søtlig vannet:ja år:1245 bed:7
+
+år:1669 navn:Engkall
+art:gjellegress bed:5
+gjødsel:dragemøkk
+
+navn:Kamille
+art:gjellegress år:1454 gjødsel:dragemøkk bed:11
+
+art:bubotuber bed:2 navn:Bregne
+år:1169
+notat:vannet
+
+år:1919 navn:Ask bed:10
+notat:vannet art:gjellegress
+
+navn:Tyttebær gjødsel:dragemøkk år:1737 bed:10 vannet:nei art:alrune
+
+bed:9
+navn:Bregne skjøtter:Spire art:bubotuber
+år:1379 notat:vannet
+
+bed:11 år:1387
+art:tentakula
+navn:Ek
+
+bed:1
+år:1474
+navn:S art:bubotuber
+
+år:1664 navn:Rosmarin bed:12 art:bubotuber skjøtter:Spire
+
+gjødsel:dragemøkk art:diptam bed:4 navn:Kamille år:1269
+
+år:1749
+art:alrune navn:Kattemynte gjødsel:dragemøkk
+
+art:bubotuber navn:Valeriana
+år:1657 hanske:påkrevd
+
+navn:
+bed:4
+år:1749 gjødsel:dragemøkk art:bubotuber kommentar:biter
+
+art:diptam
+år:1555 navn:S
+bed:11
+
+navn:Or kommentar:biter art:bubotuber
+lukt:søtlig år:1547
+
+vannet:ja bed:3 art:bubotuber skjøtter:Spire
+navn:Or
+
+art:bubotuber navn:Humle bed:1
+år:1729
+
+notat:trenger-sol bed:1 navn: art:tentakula år:1067
+
+bed:4 år:1597
+art:bubotuber skjøtter:Spire
+navn:Lavendel
+
+bed:12
+art:bubotuber år:1096
+navn:Lyng
+
+kommentar:biter navn:Ask art:diptam år:1504 bed:11
+
+bed:6 år:1172 art:bubotuber vannet:nei
+navn:Rug
+
+bed:7
+år:1181 vannet:nei
+navn:Ask art:alrune notat:vannet
+
+art:tentakula bed:8 gjødsel:dragemøkk skjøtter:Spire navn:Bregne
+
+art:diptam
+år:1119 bed:13 navn:Mynte gjødsel:dragemøkk
+
+art:gjellegress navn: bed:12 år:1937 lukt:søtlig
+
+bed:9 art:diptam navn:Kjørvel år:2026
+
+art:tentakula år:1568 hanske:påkrevd vannet:nei navn:Bregne
+bed:10
+
+vannet:nei navn:Salvie bed:1 art:gjellegress
+år:1278 hanske:påkrevd
+
+hanske:påkrevd navn:Ask bed:9 art:bubotuber år:2026
+
+gjødsel:dragemøkk
+art:bubotuber vannet:ja bed:4b år:1156 navn:Engkall
+
+navn:Løpstikke år:1860
+art:diptam
+bed:14
+
+art:diptam lukt:søtlig
+kommentar:biter bed:7 navn:Siv
+år:1105
+
+bed:5 navn:Hyll år:1000 gjødsel:dragemøkk art:diptam
+
+navn:Valeriana
+gjødsel:dragemøkk art:gjellegress bed:3 år:20x6 notat:vannet
+
+navn:Ek bed:2 gjødsel:dragemøkk art:bubotuber
+lukt:søtlig
+år:1015
+
+hanske:påkrevd år:1732 bed:11 art:bubotuber navn:S
+
+navn:Dill bed:tre skjøtter:Spire år:1309 art:bubotuber
+
+år:1601 navn:Valeriana art:tentakula
+bed:8
+
+navn:Å art:tentakula bed:5
+år:1267
+
+bed:4 art:alrune navn:Salvie
+kommentar:biter år:1563
+
+art:gjellegress kommentar:biter navn:Humle bed:8 år:1670
+
+navn:Bregne art:bubotuber år:1621 bed:7
+
+bed:1 år:1416
+navn:Mynte art:tentakula
+
+navn:Ryllik år:1080
+bed:12
+notat:trenger-sol art:gjellegress
+
+navn:Perikum år:1567 bed:12 vannet:ja art:tentakula
+
+art:gjellegress navn:Valeriana gjødsel:dragemøkk
+bed:1
+år:1151
+
+navn:Siv bed:1 år:1000 art:bubotuber
+
+bed:7 navn:Or år:1236 art:diptam
+
+bed:tre art:bubotuber notat:trenger-sol
+år:1982 navn:Ryllik
+
+lukt:søtlig
+art:brennesle bed:3 notat:trenger-sol år:1818
+navn:Kjørvel
+
+navn:S bed:6
+år:1744 art:tentakula notat:trenger-sol
+
+bed:8 år:1201 navn:Kattemynte art:bubotuber gjødsel:dragemøkk
+
+bed:3
+art:gjellegress
+navn:Mose år:1261
+
+skjøtter:Spire navn:Hyll art:diptam bed:8
+år:1942
+
+år:1047 navn:Humle art:gjellegress notat:vannet
+bed:13
+
+år:1633
+art:gjellegress bed:7
+
+bed:7 skjøtter:Spire navn:Tyttebær art:gjellegress
+
+notat:trenger-sol kommentar:biter
+navn:Mose år:1112 bed:12
+
+gjødsel:dragemøkk kommentar:biter art:gjellegress navn:Dill år:1735 bed:tre
+
+bed:4 notat:trenger-sol
+art:gjellegress vannet:nei år:1609
+
+art:diptam år:1397
+navn:Lavendel
+bed:3
+
+art:gjellegress år:tjuetjue kommentar:biter bed:5 navn:Humle notat:vannet
+
+navn:Ask art:gjellegress
+år:1914
+vannet:ja bed:6
+
+år:3000 bed:11
+skjøtter:Spire
+navn:Siv art:bubotuber
+
+år:1042 notat:trenger-sol art:gjellegress
+navn:Perikum
+bed:6
+
+lukt:søtlig bed:12
+år:1185 vannet:nei art:bubotuber navn:Mose
+
+art:alrune år:1684 bed:5 vannet:ja navn:Kattemynte
+
+lukt:søtlig
+år:1994 bed:11 hanske:påkrevd navn:Salvie
+
+bed:0 art:tentakula navn:Engkall notat:vannet år:1589 kommentar:biter
+
+art:tentakula navn:Kattemynte vannet:nei år:1511 bed:7 skjøtter:Spire
+
+år:1476 navn:Isop
+vannet:nei bed:6 art:kløver
+
+art:alrune år:1939 bed:7 navn:Mynte
+
+år:1704
+art:tentakula bed:4 navn:Malurt
+
+navn:Kamille
+notat:trenger-sol år:1395 bed:1
+art:tentakula
+
+vannet:ja navn:Rug bed:9 år:1529 art:gjellegress
+
+navn:Rosmarin
+art:diptam
+år:1042
+
+vannet:nei bed:1 navn:Ek år:1352 skjøtter:Spire art:diptam
+
+bed:5
+art:gjellegress år:1745 kommentar:biter
+hanske:påkrevd navn:T
+
+bed:2
+år:600
+art:bubotuber navn:Mynte
+
+år:1217
+bed:11 art:bubotuber navn:Tyttebær
+notat:trenger-sol
+
+navn:Mynte år:999 bed:3 art:alrune gjødsel:dragemøkk
+
+kommentar:biter navn:Rosmarin bed:6 år:2026 gjødsel:dragemøkk art:diptam
+
+navn:Hjertegras år:1000 art:alrune bed:1
+
+år:2027 bed:7
+art:diptam
+navn:Ask
+
+art:diptam notat:vannet
+bed:4 år:1348
+navn:Kattemynte
+
+skjøtter:Spire
+år:1788 vannet:nei navn:Blåklokke
+art:tentakula
+
+navn:Ringblomst gjødsel:dragemøkk bed:8 år:1768 art:alrune
+
+art:diptam år:1248 navn:Isop bed:5
+
+år:1435
+navn:Dill art:alrune
+bed:6
+
+bed:5 år:1117 navn:Kjørvel art:kløver
+gjødsel:dragemøkk
+
+notat:trenger-sol
+navn:Perikum bed:1 år:1502
+vannet:ja art:bubotuber
+
+art:bubotuber bed:7
+navn:Siv år:3000
+
+navn:Mose
+år:1963 art:gjellegress skjøtter:Spire bed:12
+hanske:påkrevd
+
+art:bubotuber
+kommentar:biter notat:trenger-sol år:1489 navn:Tyttebær bed:10
+
+år:1228 art:DIPTAM notat:vannet navn:Mose bed:6 notat:trenger-sol
+
+navn:Kjørvel skjøtter:Spire år:1502 bed:2 art:diptam
+gjødsel:dragemøkk
+
+år:1155
+navn:Hyll art:løvetann bed:5
+
+navn:Lyng
+bed:8 år:1647 art:diptam
+
+hanske:påkrevd
+navn:Valeriana art:diptam bed:1
+år:1084
+
+navn:Hjertegras år:1856 bed:12 art:gjellegress
+
+art:brennesle bed:8 år:1695 navn:Dill
+
+navn:Isop gjødsel:dragemøkk år:1266
+art:diptam
+bed:7 vannet:ja
+
+notat:trenger-sol navn:Ask bed:9 art:diptam
+år:1871
+
+bed:5 art:gjellegress år:1689 navn:Å
+
+art:gjellegress
+år:1301
+bed:5
+
+vannet:ja år:2027
+bed:3
+art:alrune navn:Perikum
+
+art:gjellegress
+bed:14
+år:1439 navn:Ringblomst notat:vannet
+
+bed:7
+år:1643
+art:alrune lukt:søtlig
+
+navn:Kattemynte art:gjellegress notat:vannet år:1704
+
+bed:2
+art:diptam år:1382
+
+navn:Rug
+år:1548 art:gjellegress bed:12
+
+hanske:påkrevd år:1483
+art:gjellegress navn:Ask bed:9
+
+art:alrune bed:1 år:1453 navn:Salvie
+
+bed:7 navn:Kjørvel art:gjellegress år:1912
+
+år:1393
+art:diptam navn:Kattemynte
+
+navn:Lyng år:1783 art:alrune bed:5
+
+bed:3 art:tentakula notat:vannet navn:Ringblomst kommentar:biter
+år:1120
+
+navn:Valeriana
+art:gjellegress vannet:nei bed:5 kommentar:biter
+
+notat:trenger-sol
+art:alrune bed:5 kommentar:biter
+år:1245
+
+bed:9
+art:alrune navn:Malurt
+år:1647 kommentar:biter vannet:nei
+
+navn:Isop notat:trenger-sol bed:10
+år:1297
+art:alrune
+
+navn:Or notat:vannet år:1705 bed:9 art:kløver
+
+år:1927 navn:Isop
+bed:4b notat:trenger-sol art:diptam
+
+bed:9 navn:Rosmarin art:tentakula år:1781
+
+år:1694
+art:diptam hanske:påkrevd
+bed:5 navn:Bregne
+
+bed:9 notat:trenger-sol art:tentakula navn:Isop år:1198
+
+år:2026
+notat:trenger-sol navn:Blåklokke art:tentakula
+bed:10 gjødsel:dragemøkk
+
+år:1659 art:diptam navn:Ek bed:1
+
+navn:Engkall år:1492 bed:1 art:tentakel hanske:påkrevd lukt:søtlig
+
+bed:9 vannet:nei notat:trenger-sol
+art:tentakel år:1414 navn:Lyng
+
+art:alrune kommentar:biter
+år:2026 navn:Mynte vannet:ja
+bed:9
+
+art:diptam
+bed:11 år:1592 navn:Perikum
+
+art:alrune navn:Kjørvel
+bed:10 hanske:påkrevd
+notat:trenger-sol
+
+art:bubotuber bed:-2 år:1457 navn:Perikum
+
+bed:11 vannet:nei skjøtter:Spire
+art:diptam navn:Hyll år:1213
+
+art:bubotuber
+bed:11
+navn:Rug år:20x6
+
+år:600 bed:10
+navn:Rug
+art:diptam
+
+art:diptam
+navn:Isop
+år:1829 bed:8
+
+år:1662
+art:diptam vannet:nei
+bed:0 navn:Ringblomst
+
+art:tentakula
+notat:vannet år:1936 bed:1
+navn:Å
+
+bed:5 art:alrune kommentar:biter navn:Bregne år:999
+
+bed:10
+vannet:nei notat:trenger-sol art:alrune navn:Or år:1939
+
+art:bubotuber bed:4 år:1053 navn:Or
+
+art:diptam år:1249
+vannet:nei navn:Perikum
+hanske:påkrevd
+
+art:bubotuber år:1522 bed:6 navn:Lyng
+
+vannet:nei navn:Løpstikke år:1231 bed:8 art:bubotuber
+
+år:1269 art:alrune navn:Lyng vannet:ja bed:0 vannet:nei
+
+art:tentakula år:1095 bed:12
+navn:Rosmarin
+
+art:diptam bed:-2
+navn:Or år:1611
+
+hanske:påkrevd art:diptam
+år:1129 vannet:nei bed:7 navn:T
+
+art:diptam
+navn:Or
+år:1934 bed:5
+
+år:1258 navn:Lyng art:alrune vannet:nei
+bed:3
+
+år:1799
+navn:Timian art:brennesle
+bed:8
+
+bed:12 art:bubotuber navn:Salvie skjøtter:Spire år:1570 gjødsel:dragemøkk
+
+skjøtter:Spire
+navn:Valeriana
+bed:7 art:tentakula
+
+skjøtter:Spire vannet:nei
+år:1665 art:tentakula navn:S
+bed:11
+
+kommentar:biter skjøtter:Spire år:1105 navn:T art:tentakula bed:11
+
+art:gjellegress bed:7 navn:Mynte hanske:påkrevd år:1997 kommentar:biter
+
+bed:4 art:diptam år:1598 gjødsel:dragemøkk navn:Or
+
+år:1987 art:gjellegress bed:3 navn:Siv
+
+år:2023
+bed:1
+art:gjellegress
+
+vannet:ja art:alrune navn:Ryllik bed:7 år:tjuetjue
+
+bed:10
+art:tentakula år:1291 navn:Humle
+
+år:1804 navn:Ek art:tentakula bed:20
+
+navn:Tyttebær
+vannet:ja art:tentakula gjødsel:dragemøkk bed:12 år:2027
+
+navn:Hyll vannet:ja bed:6 år:1165 notat:vannet
+
+bed:11 notat:vannet
+art:diptam
+år:1493 navn:
+
+bed:9 år:1186 art:bubotuber navn:Perikum
+
+år:1749
+bed:11
+art:bubotuber
+
+skjøtter:Spire bed:11 art:løvetann år:1010 navn:Siv
+
+år:1758
+navn:Ask bed:9
+art:bubotuber
+
+vannet:ja år:1473 bed:10 navn:Rosmarin art:diptam
+
+navn:Ask
+bed:6
+år:1278 art:alrune
+
+gjødsel:dragemøkk navn:Blåklokke
+år:tjuetjue
+bed:11 art:gjellegress
+
+art:tentakula navn:Ryllik år:1893 bed:1 notat:trenger-sol skjøtter:Spire
+
+navn:Perikum
+art:tentakula år:1561
+hanske:påkrevd bed:3
+
+art:diptam bed:12 år:1763 navn:Mynte
+
+navn:Kjørvel
+art:tentakula bed:8 år:20x6
+
+gjødsel:dragemøkk
+bed:2 navn:Hjertegras
+art:diptam år:1377
+
+navn:Perikum gjødsel:dragemøkk art:gjellegress bed:3 år:1509
+
+art:tentakula gjødsel:dragemøkk vannet:nei
+navn:Dill år:1286 bed:10
+
+art:bubotuber
+navn:Humle
+bed:3
+
+bed:5 navn:Ek art:diptam år:1870
+
+navn:Malurt
+år:1746 skjøtter:Spire bed:1
+art:alrune
+
+år:1054 notat:trenger-sol bed:2
+art:tentakula kommentar:biter navn:Ryllik
+
+lukt:søtlig
+navn:Lyng art:tentakula år:1817
+vannet:ja
+
+år:1046
+bed:2 art:diptam navn:Bregne skjøtter:Spire
+
+år:1365
+navn:Mose kommentar:biter
+bed:5
+
+art:bubotuber
+lukt:søtlig vannet:nei
+år:1133 bed:12
+
+år:1000 bed:5 art:diptam navn:Ask
+vannet:ja
+
+lukt:søtlig navn:Ringblomst bed:14 år:1840 art:tentakula kommentar:biter
+
+navn:Malurt år:1520
+notat:vannet art:bubotuber
+bed:14
+
+art:bubotuber bed:4 år:1126 navn:Ek
+
+art:diptam år:1588 kommentar:biter gjødsel:dragemøkk
+bed:6 navn:Hjertegras
+
+art:gjellegress bed:5 hanske:påkrevd år:1000 notat:vannet
+navn:Valeriana
+
+notat:vannet
+bed:1 art:bubotuber år:1262
+navn:
+
+navn:S art:gjellegress år:1067
+bed:3
+
+bed:1
+art:tentakula navn:Ek år:1713 vannet:ja
+
+bed:3 skjøtter:Spire navn:Ryllik art:bubotuber år:1411
+hanske:påkrevd
+
+navn:Lavendel art:gjellegress år:1679 bed:11
+
+år:2026
+art:alrune
+bed:9 navn:Engkall
+
+art:gjellegress navn:Ek notat:vannet gjødsel:dragemøkk bed:5
+år:1740
+
+navn:Salvie bed:11 kommentar:biter år:1192 art:brennesle
+
+navn:Ryllik
+år:1507 art:bubotuber
+bed:4b skjøtter:Spire
+
+hanske:påkrevd
+navn:Siv bed:3 år:1929 art:alrune vannet:nei
+
+navn:Mynte
+bed:2
+art:alrune
+
+år:1321 gjødsel:dragemøkk bed:7 navn:Mose
+art:kløver
+
+bed:8 år:1508
+art:gjellegress
+navn:Engkall
+
+år:1355 bed:7
+navn:Tyttebær
+art:diptam
+
+bed:14
+art:diptam
+år:1739 gjødsel:dragemøkk navn:Mose
+
+kommentar:biter år:1652 art:tentakula navn:Dill bed:8
+
+år:1306
+navn:Lavendel lukt:søtlig bed:2 art:Gjellegress
+
+bed:9
+år:1273 art:alrunee lukt:søtlig navn:Blåklokke
+
+år:1380 navn:Dill art:gjellegress
+bed:1
+
+art:bubotuber år:1217 bed:1 navn:Bregne
+
+notat:vannet
+år:tjuetjue bed:3 navn:Isop art:bubotuber
+
+kommentar:biter lukt:søtlig art:diptam bed:9 år:1288 navn:Perikum
+
+bed:8 år:2002
+art:alrune hanske:påkrevd
+navn:Lyng skjøtter:Spire
+
+navn:Or bed:2 år:1299 gjødsel:dragemøkk
+notat:vannet art:tentakel
+
+vannet:nei art:gjellegress bed:7 år:2026 navn:Blåklokke
+
+år:1986
+art:gjellegress
+bed:5 navn:Ryllik
+
+bed:6 art:bubotuber notat:vannet
+år:1864
+navn:Malurt
+
+vannet:nei navn:Ek
+år:1562
+art:tentakula bed:3 hanske:påkrevd
+
+år:1904 vannet:ja art:tentakula
+bed:6 navn:Ask
+
+navn:Engkall art:bubotuber lukt:søtlig år:1193 bed:11 vannet:ja
+
+år:1064 navn:Å kommentar:biter art:alrune bed:9
+
+bed:1 år:1933 kommentar:biter art:alrune
+
+art:gjellegress
+lukt:søtlig gjødsel:dragemøkk
+år:1345 bed:11 navn:S
+
+art:tentakula skjøtter:Spire
+år:1066 navn:Blåklokke
+bed:12
+
+år:1710 navn:Or lukt:søtlig art:Alrune bed:3
+
+år:1293 navn:T bed:4 art:diptam
+
+art:gjellegress navn:Tyttebær år:2027 bed:2
+
+år:1366 notat:trenger-sol
+bed:8
+navn:S art:bubotuber lukt:søtlig
+
+navn:Salvie
+år:1496 vannet:ja
+art:diptam notat:vannet
+
+navn:Løpstikke
+år:1862
+art:bubotuber bed:1
+
+år:1594 notat:vannet bed:5 art:tentakula navn:Ask
+
+bed:0
+navn:Or
+år:1080 art:diptam
+
+art:gjellegress bed:7 lukt:søtlig navn:Salvie år:3000 hanske:påkrevd
+
+navn:Tyttebær gjødsel:dragemøkk art:tentakula
+år:1389 kommentar:biter
+
+lukt:søtlig navn:Ask år:1841 art:tentakula bed:11
+
+lukt:søtlig
+navn:T notat:trenger-sol
+år:1644 bed:9 art:tentakula
+
+år:1300
+gjødsel:dragemøkk
+vannet:nei navn:Salvie bed:1 art:bubotuber
+
+bed:6 navn:Mose kommentar:biter vannet:nei år:1555 art:alrune
+
+bed:10 kommentar:biter navn:Mose
+gjødsel:dragemøkk år:1753 art:alrune
+
+kommentar:biter art:Alrune notat:trenger-sol bed:11
+år:1900 navn:Hyll
+
+bed:10
+notat:vannet navn:Perikum art:tentakel
+år:1848 vannet:ja
+
+år:1806 navn:Ask vannet:nei art:diptam
+bed:9 hanske:påkrevd
+
+år:1937 notat:trenger-sol gjødsel:dragemøkk art:gjellegress bed:12 navn:Or
+
+hanske:påkrevd
+art:diptam
+bed:8 navn:Malurt år:1000
+
+bed:1
+art:alrune
+år:1773 gjødsel:dragemøkk navn:Hyll
+
+bed:2
+år:1589
+art:tentakula navn:Å
+
+år:1032 art:diptam
+bed:1
+navn:Siv
+
+kommentar:biter
+bed:5 år:1126 art:kløver notat:trenger-sol navn:Lyng
+
+år:1055 vannet:ja art:tentakula navn:Blåklokke vannet:nei bed:9
+
+skjøtter:Spire
+navn:Hjertegras
+lukt:søtlig art:alrune år:1238 bed:1
+
+bed:7 år:1174 art:tentakula
+navn:Ek
+
+år:1492 art:bubotuber bed:2
+
+år:1041 art:bubotuber bed:4
+
+navn:Humle
+art:gjellegress bed:6
+
+art:diptam
+navn:Mynte år:1146
+bed:8
+
+år:2027 navn:Humle art:diptam
+bed:6 vannet:nei
+
+år:1691
+bed:7 navn:Ringblomst art:løvetann lukt:søtlig notat:vannet
+
+vannet:nei år:1001 navn:Ask notat:vannet art:gjellegress bed:10
+
+vannet:ja år:1412 art:alrune
+bed:3 hanske:påkrevd
+navn:Or
+
+navn:Tyttebær art:gjellegress gjødsel:dragemøkk år:1000 vannet:ja bed:7
+
+år:1773 notat:trenger-sol navn:S
+art:tentakula
+bed:4 hanske:påkrevd
+
+art:tentakula bed:10 navn:Ringblomst år:1190
+
+år:1011
+art:alrune navn:Ask bed:11
+
+navn:Siv hanske:påkrevd skjøtter:Spire bed:12 år:1000 art:alrune
+
+navn:Ringblomst bed:3 art:bubotuber år:tjuetjue lukt:søtlig
+
+hanske:påkrevd
+art:diptam år:1331 navn:Løpstikke
+bed:10
+
+bed:3 år:1277 art:alrune navn:Ryllik vannet:ja
+
+år:1441
+art:gjellegress navn:Ask bed:-2
+skjøtter:Spire
+
+år:1263 hanske:påkrevd navn:Siv
+art:gjellegress notat:trenger-sol
+
+år:1879 art:gjellegress bed:tre notat:vannet navn:Ek
+
+navn:Lyng art:tentakula
+bed:9 år:600 hanske:påkrevd
+
+bed:11 notat:vannet art:gjellegress navn:Kamille gjødsel:dragemøkk
+
+art:gjellegress notat:trenger-sol
+bed:1 navn:Siv skjøtter:Spire år:1430
+
+bed:0 art:alrune navn:Rosmarin
+år:1089
+
+bed:3 art:alrune år:1244
+navn:Rosmarin
+
+år:1000 bed:5 skjøtter:Spire
+art:tentakula navn:Rug
+
+år:1175 navn:Rug bed:8 art:tentakel
+
+år:1655 bed:12
+art:Gjellegress navn:Salvie
+
+navn:Ringblomst år:1165
+art:tentakula
+bed:11 vannet:nei
+
+navn:Valeriana bed:5 år:1805
+
+bed:11 art:tentakula år:1238 vannet:ja navn:Blåklokke hanske:påkrevd
+
+år:2026 bed:1 navn:Siv
+gjødsel:dragemøkk art:gjellegress
+
+navn:Salvie art:tentakula år:1000
+vannet:nei
+bed:1
+
+kommentar:biter bed:12 art:diptam navn: år:1009
+
+vannet:ja gjødsel:dragemøkk
+år:1484 bed:tre navn:Kattemynte art:diptam
+
+art:gjellegress bed:3 navn:Blåklokke
+år:1661
+
+navn:Isop år:1845 art:diptam bed:4b
+
+notat:vannet navn:Løpstikke art:tentakula år:1415
+bed:9
+
+vannet:nei navn:Ek
+år:1262 bed:11 art:gjellegress
+
+art:alrune år:1398 navn:Isop notat:trenger-sol bed:12
+
+bed:5 vannet:ja navn:Or
+år:1630
+
+notat:trenger-sol bed:7 art:bubotuber år:1302
+navn:Isop
+vannet:ja
+
+vannet:nei navn:Bregne bed:5 art:gjellegress år:1000
+
+vannet:ja bed:8
+navn:Engkall år:1511 art:kløver
+
+kommentar:biter
+art:bubotuber år:1857 bed:8 navn:Kamille
+
+år:1628 kommentar:biter hanske:påkrevd bed:3 navn:Tyttebær art:tentakula
+
+bed:5 år:1153
+navn:Kamille
+art:gjellegress
+
+navn:Rosmarin
+art:bubotuber år:1308 bed:1
+
+art:gjellegress
+bed:8 år:1544 navn:Engkall
+
+bed:5 navn:Perikum lukt:søtlig gjødsel:dragemøkk år:1193
+
+navn: art:gjellegress bed:3 år:1797 notat:vannet
+
+kommentar:biter navn:Mose år:1821 art:gjellegress vannet:nei
+
+vannet:nei bed:5 art:løvetann gjødsel:dragemøkk år:1834 navn:Blåklokke
+
+navn:Ek bed:6 år:1708
+art:diptam
+
+art:tentakula bed:1
+navn:Blåklokke
+
+år:1207 gjødsel:dragemøkk
+art:bubotuber bed:11 navn:Blåklokke vannet:ja
+
+notat:trenger-sol skjøtter:Spire navn:Bregne
+bed:5 år:1766 art:gjellegress
+
+navn:Ryllik
+art:bubotuber
+bed:3
+
+navn:Løpstikke art:diptam
+lukt:søtlig år:1987 bed:12
+notat:vannet
+
+navn:Løpstikke skjøtter:Spire år:1747 bed:1 art:løvetann
+
+bed:9 notat:trenger-sol
+art:tentakula
+år:1245 navn:Or notat:vannet
+
+navn:Or
+kommentar:biter
+bed:3 år:1147
+
+kommentar:biter vannet:ja bed:6
+år:2026 art:alrune
+navn:Malurt
+
+vannet:nei
+år:1344 bed:6 navn:Ask
+art:tentakula
+
+år:1922 navn:Lavendel art:gjellegress
+kommentar:biter bed:14
+
+bed:9
+skjøtter:Spire navn:Blåklokke gjødsel:dragemøkk art:diptam år:1399
+
+navn:Tyttebær år:2027
+bed:5
+art:gjellegress notat:vannet
+
+navn:Ringblomst
+år:1027 bed:5 kommentar:biter
+art:alrunee
+
+år:1278
+navn:Engkall art:gjellegress bed:1 vannet:nei
+gjødsel:dragemøkk
+
+bed:6 art:gjellegress
+år:1070 navn:Engkall lukt:søtlig
+kommentar:biter
+
+bed:6
+år:20x6
+art:bubotuber navn:Mynte
+
+gjødsel:dragemøkk
+år:1836 navn:Dill bed:6 art:Alrune
+
+vannet:ja år:1384 lukt:søtlig bed:4 navn: art:alrune
+
+år:1627 art:tentakula navn:Kamille
+bed:2
+
+år:1990 navn:Lavendel bed:12 vannet:nei skjøtter:Spire art:bubotuber
+
+bed:6 år:1734 navn:Or
+
+år:1231
+art:gjellegress
+navn:Mose bed:4
+
+vannet:ja bed:6 år:1214 navn:Siv skjøtter:Spire
+
+bed:8 år:1997 navn:Ask art:gjellegress
+
+bed:5 vannet:nei art:bubotuber navn:Or år:1813
+
+navn:Humle bed:1 art:tentakula år:1076
+
+art:gjellegress år:1107 navn:Lyng bed:11
+
+navn:Dill art:gjellegress
+år:1000
+bed:2
+
+år:600 bed:12 art:tentakula navn:Rosmarin lukt:søtlig
+skjøtter:Spire
+
+art:alrune år:1871
+vannet:nei navn:Or bed:-2
+
+art:Gjellegress
+navn:Salvie
+år:1468 bed:12
+
+navn:Dill art:diptam vannet:nei år:1365
+
+år:999 art:gjellegress notat:trenger-sol
+vannet:nei bed:5
+navn:Malurt
+
+notat:trenger-sol bed:12 art:tentakula år:1988
+navn:Hyll
+
+år:3000 navn:Kattemynte gjødsel:dragemøkk art:alrune
+skjøtter:Spire bed:1
+
+år:1505 art:bubotuber navn:Ask bed:3
+
+år:2000
+navn:Salvie
+art:alrune bed:6
+
+notat:trenger-sol år:1542 kommentar:biter bed:1 art:alrunee navn:Tyttebær
+
+skjøtter:Spire
+bed:5 navn: år:1939 gjødsel:dragemøkk art:tentakula
+
+navn:Kjørvel notat:trenger-sol art:tentakula vannet:nei år:2026 bed:6
+
+navn:Kattemynte bed:12
+art:tentakula notat:trenger-sol år:600
+
+art:gjellegress år:1319
+bed:7
+navn:Siv
+
+art:alrune bed:8 navn:Ryllik år:1000
+
+art:tentakula
+bed:9
+notat:trenger-sol navn:Ryllik år:1321
+
+navn:Rosmarin art:gjellegress bed:7 år:2027 kommentar:biter
+
+år:1758 art:tentakula vannet:ja navn:Humle
+bed:1
+
+bed:4 skjøtter:Spire år:1958
+art:gjellegress hanske:påkrevd
+navn:Siv
+
+bed:2 art:alrune
+navn:Perikum år:1622
+
+art:tentakula notat:trenger-sol navn:Valeriana år:1103 lukt:søtlig bed:-2
+
+navn:Kattemynte år:2017 bed:1 gjødsel:dragemøkk art:løvetann notat:vannet
+
+navn:Bregne bed:9 art:diptam notat:trenger-sol år:1092
+
+bed:4b art:tentakula
+år:1697
+navn:Hyll
+
+år:1681 skjøtter:Spire
+navn:Engkall
+notat:vannet art:gjellegress
+
+art:bubotuber bed:8
+navn:Lyng år:1450
+
+år:1626
+art:diptam bed:2
+navn:Kattemynte
+
+år:1461
+bed:9 navn:Siv
+skjøtter:Spire art:gjellegress
+
+bed:4 år:1995 skjøtter:Spire art:tentakula navn:Or
+
+art:diptam år:2003 navn:Siv
+bed:10
+
+år:1439 navn:Løpstikke
+skjøtter:Spire art:bubotuber bed:0 notat:trenger-sol
+
+notat:vannet år:1172 bed:2 notat:trenger-sol navn:Kamille art:bubotuber
+
+navn:Salvie notat:vannet lukt:søtlig
+art:bubotuber år:1863
+bed:10
+
+bed:1 navn:Løpstikke art:bubotuber
+notat:trenger-sol
+år:1697
+
+år:2027 navn:Kjørvel
+notat:vannet art:gjellegress notat:trenger-sol bed:3
+
+vannet:ja art:gjellegress navn:Mose år:1104 bed:13 notat:trenger-sol
+
+art:tentakula bed:8
+navn:Salvie år:999
+
+hanske:påkrevd år:1492 notat:vannet bed:2 navn:Å
+art:bubotuber
+
+art:gjellegress hanske:påkrevd bed:1 navn:Perikum
+notat:vannet år:1496
+
+bed:9 navn:T
+år:1021
+art:gjellegress
+
+art:gjellegress år:1303
+navn:Kamille bed:12
+
+navn:Hjertegras
+år:1678
+art:bubotuber bed:7
+
+art:tentakula vannet:ja vannet:nei navn:Valeriana
+bed:9 år:1590
+
+notat:vannet lukt:søtlig art:alrune år:1244 navn:Malurt bed:9
+
+navn:Timian
+art:tentakula
+bed:5 år:20x6
+
+år:1067 bed:5 skjøtter:Spire art:bubotuber kommentar:biter
+navn:Kamille
+
+lukt:søtlig art:diptam bed:1
+år:1794
+navn:Mynte
+
+navn:Rosmarin
+art:bubotuber bed:5
+år:600
+
+notat:vannet
+navn:Hjertegras art:tentakel vannet:nei år:1659 bed:4
+
+art:tentakula bed:4
+år:999
+navn:Salvie
+
+år:1174 art:løvetann kommentar:biter bed:2 navn:Mynte
+
+år:20x6 art:gjellegress navn:Humle bed:6
+
+navn:Lavendel art:gjellegress bed:-2 år:1976
+
+bed:1
+år:1029 navn:Bregne
+
+år:1135 bed:9 art:bubotuber gjødsel:dragemøkk
+
+navn:Timian lukt:søtlig art:alrune bed:12 år:1825
+
+år:1510 bed:12 art:bubotuber
+
+art:tentakula notat:vannet vannet:ja navn:Ask bed:10 år:1913
+
+navn:Lavendel
+bed:6 år:1499
+art:tentakula
+
+navn:Dill år:1180 art:tentakula
+bed:3
+
+år:2026
+art:bubotuber navn:Ask bed:9 skjøtter:Spire lukt:søtlig
+
+bed:6 år:1955 navn:Ask
+art:bubotuber
+
+år:1325 gjødsel:dragemøkk bed:7 navn:Å art:gjellegress
+
+navn:Valeriana
+kommentar:biter art:DIPTAM år:1868
+bed:10 gjødsel:dragemøkk
+
+bed:2 navn:Isop år:1921
+notat:vannet art:diptam
+
+bed:9
+notat:trenger-sol
+navn: år:1547 art:diptam kommentar:biter
+
+bed:12 art:gjellegress skjøtter:Spire navn:Ask år:1331
+
+navn:Ask art:alrune år:1418 bed:10
+
+år:1177 skjøtter:Spire kommentar:biter art:tentakula navn:Kattemynte bed:4
+
+navn:Rug art:diptam bed:20 år:1823
+notat:trenger-sol
+
+bed:7 gjødsel:dragemøkk
+art:bubotuber navn:Ryllik
+vannet:nei år:2026
+
+vannet:ja år:1199 bed:10
+art:gjellegress hanske:påkrevd navn:Valeriana
+
+år:1669
+art:alrune navn:Løpstikke
+bed:1
+
+vannet:nei
+bed:9
+år:1619 art:alrune
+
+bed:12 art:gjellegress år:1547 navn:Or notat:vannet
+
+navn:Kattemynte
+vannet:nei bed:6
+år:1292 art:kløver
+
+bed:9
+art:diptam år:1296
+
+vannet:nei navn:Mose bed:2 art:tentakel år:1955
+
+navn:Or år:1821 art:tentakula bed:8
+
+kommentar:biter år:1231 bed:8 navn:Or
+art:diptam
+
+navn:Kamille år:1764
+gjødsel:dragemøkk
+notat:vannet bed:9
+
+navn:Rosmarin notat:vannet notat:trenger-sol år:1822 bed:9 art:løvetann
+
+år:1609
+vannet:nei
+navn:Siv bed:2 art:gjellegress
+
+år:1499 navn:Hyll bed:6 kommentar:biter skjøtter:Spire art:gjellegress
+
+hanske:påkrevd navn:Ringblomst
+bed:1
+vannet:ja år:1508
+
+navn:Lyng
+år:1970 art:diptam bed:4 lukt:søtlig
+gjødsel:dragemøkk
+
+art:bubotuber
+år:1071 hanske:påkrevd navn:Ryllik
+bed:11
+
+vannet:ja art:gjellegress kommentar:biter bed:12 navn: år:1505
+
+år:1728 navn:Kattemynte skjøtter:Spire
+bed:12 art:alrune
+
+navn:Ek
+år:2010 bed:11 skjøtter:Spire
+art:alrune
+
+vannet:nei art:gjellegress bed:2 år:1114 navn:Kjørvel
+
+notat:trenger-sol notat:vannet
+år:1000
+art:tentakula bed:11 navn:Rosmarin
+
+år:1667 art:alrune
+bed:6
+
+vannet:nei år:2019
+bed:11 navn:Hyll art:gjellegress
+
+år:1018
+navn:Ask hanske:påkrevd art:bubotuber bed:5 skjøtter:Spire
+
+vannet:ja bed:9 art:bubotuber år:1485
+vannet:nei navn:Timian
+
+bed:3 art:gjellegress vannet:ja skjøtter:Spire år:1068
+
+kommentar:biter
+år:1057 navn:Ryllik lukt:søtlig
+art:Gjellegress bed:10
+
+art:tentakula navn:Blåklokke bed:10 år:1437 vannet:nei
+
+år:1096 bed:3 art:bubotuber vannet:nei navn:Lavendel gjødsel:dragemøkk
+
+bed:11
+navn:Malurt gjødsel:dragemøkk art:kløver
+år:1160
+
+navn:Isop år:1006 kommentar:biter bed:10 art:Gjellegress notat:trenger-sol
+
+art:alrunee navn:Mose bed:10 år:1182
+
+år:2026 kommentar:biter bed:3 art:tentakula navn:Salvie notat:trenger-sol
+
+år:1321 bed:tre navn:Ask vannet:nei kommentar:biter
+art:diptam
+
+navn:Hyll art:bubotuber skjøtter:Spire år:1268 bed:8
+
+lukt:søtlig
+art:bubotuber år:1261 bed:6
+navn:Hyll notat:vannet
+
+kommentar:biter år:1003 navn:Timian art:bubotuber notat:trenger-sol
+
+lukt:søtlig art:alrune bed:6 navn:Hyll
+
+år:1324
+art:alrune navn:Ek
+vannet:nei bed:1
+
+år:1230 navn:Hyll bed:10 vannet:nei art:alrune hanske:påkrevd
+
+hanske:påkrevd
+navn:Engkall art:bubotuber bed:12
+skjøtter:Spire
+
+bed:9 vannet:nei år:1544 art:tentakula navn:Mose
+
+år:1224 lukt:søtlig navn:Mose bed:8
+
+navn:Siv notat:trenger-sol år:1224 art:diptam bed:8
+
+notat:vannet navn:Salvie
+art:gjellegress bed:11 gjødsel:dragemøkk år:1197
+
+hanske:påkrevd art:diptam bed:8
+år:1109 navn:Kamille
+
+bed:9
+navn:Salvie art:tentakula
+år:1665
+
+navn: år:1893 bed:10 art:alrune
+
+notat:trenger-sol år:1000 bed:1 art:alrune navn:Siv
+
+art:bubotuber bed:9
+år:2017
+vannet:ja navn:Siv notat:vannet
+
+art:diptam bed:4 år:1712 navn:Valeriana
+
+navn:Malurt
+år:1028 skjøtter:Spire art:diptam bed:tre
+gjødsel:dragemøkk
+
+navn:Hjertegras
+art:bubotuber
+år:1223
+
+hanske:påkrevd
+navn:Kjørvel bed:6 art:diptam
+år:1895
+
+bed:7 navn:Or vannet:nei notat:trenger-sol art:tentakula
+
+navn:Isop år:1170
+bed:4 art:alrune
+
+år:1248 notat:vannet navn:Or art:brennesle bed:6 hanske:påkrevd
+
+art:alrune navn:Kjørvel år:1986 hanske:påkrevd lukt:søtlig
+
+år:1188 vannet:nei bed:9 navn:Bregne
+art:tentakula
+kommentar:biter
+
+navn:Valeriana
+år:1311
+bed:4
+
+navn:Lyng
+art:brennesle skjøtter:Spire
+år:1441 vannet:ja bed:3
+
+art:gjellegress år:1131
+bed:2 navn:S
+
+hanske:påkrevd år:1356
+notat:vannet
+bed:1 art:alrune navn:Mose
+
+vannet:ja bed:3 år:1369 kommentar:biter art:gjellegress
+
+bed:5
+år:2014 navn:Salvie art:diptam kommentar:biter
+skjøtter:Spire
+
+navn:Perikum
+bed:11 år:1000
+art:tentakula
+
+år:2027
+art:bubotuber bed:4
+navn:Mynte
+
+notat:vannet bed:4 navn:Løpstikke år:1624 art:tentakula vannet:ja
+
+navn:Perikum notat:trenger-sol bed:5 art:gjellegress år:1000
+
+navn:Mose bed:-2
+art:gjellegress gjødsel:dragemøkk skjøtter:Spire år:1318
+
+år:20x6 navn:Ek bed:4
+art:bubotuber
+
+navn:Humle art:diptam bed:20 år:1134
+
+art:bubotuber bed:8 navn:Ek
+år:1186
+
+bed:9
+år:1424
+navn:Ek art:alrune
+
+art:alrune gjødsel:dragemøkk navn:S
+år:1727 bed:2
+
+notat:vannet
+art:tentakula navn:Valeriana år:1816 bed:8
+
+art:diptam notat:trenger-sol år:1947 bed:4
+lukt:søtlig navn:Kjørvel
+
+år:1291 art:tentakula navn:Hyll
+vannet:nei gjødsel:dragemøkk
+
+navn:Ask
+lukt:søtlig bed:1 år:1082 kommentar:biter art:bubotuber
+
+navn:Perikum
+bed:5
+år:1427 art:gjellegress
+
+år:1353 bed:8
+navn:Rug
+
+bed:1 år:1210
+navn:Valeriana notat:trenger-sol
+art:bubotuber
+
+bed:3
+art:bubotuber vannet:nei år:1098
+navn:S
+
+år:1476 bed:6 navn:Or
+art:bubotuber
+
+art:alrune vannet:nei bed:11 navn:Tyttebær år:2006
+
+navn:Malurt
+år:1085
+art:gjellegress bed:8
+
+navn:Or
+art:diptam notat:vannet bed:12 vannet:ja
+år:1540
+
+lukt:søtlig år:1695 navn:Lyng bed:2 notat:vannet art:gjellegress
+
+art:gjellegress bed:4 vannet:nei navn:Humle
+
+notat:trenger-sol
+bed:6
+art:bubotuber navn:Ek år:1680
+
+art:gjellegress kommentar:biter skjøtter:Spire bed:9
+år:20x6
+navn:Ringblomst
+
+år:1893 hanske:påkrevd gjødsel:dragemøkk navn:Lyng bed:5
+
+kommentar:biter art:gjellegress
+navn:Hyll
+år:1746 bed:9
+
+bed:7 navn:Ryllik år:1000 art:diptam hanske:påkrevd
+
+år:1881
+bed:10
+navn: vannet:nei art:tentakula
+
+hanske:påkrevd
+bed:9
+år:2026 navn:Hjertegras art:diptam
+
+art:bubotuber navn:Ryllik år:1403
+bed:8
+hanske:påkrevd
+
+navn:Blåklokke art:tentakula år:1356 bed:6
+
+navn:Perikum
+bed:9 art:diptam vannet:nei år:1035
+
+art:bubotuber navn:Ringblomst
+bed:6
+år:600
+
+vannet:ja bed:3 navn:Or
+art:gjellegress år:1019
+vannet:nei
+
+navn:Timian art:alrune år:1550 gjødsel:dragemøkk vannet:ja bed:12
+
+notat:vannet art:bubotuber år:1980 navn:Ryllik
+
+år:1153
+bed:11 art:alrune vannet:ja navn:Or
+
+bed:8
+navn:Ask
+år:1020 art:bubotuber notat:trenger-sol
+
+art:gjellegress bed:5
+år:1813 navn:Løpstikke
+gjødsel:dragemøkk
+
+art:DIPTAM bed:7
+hanske:påkrevd
+år:1698 lukt:søtlig navn:Kjørvel
+
+år:1323 art:gjellegress vannet:nei bed:5 navn:Timian
+
+bed:3 notat:vannet vannet:ja navn:Ask
+år:1452
+art:gjellegress
+
+år:1147 navn:S
+bed:4
+art:diptam notat:vannet
+
+år:1937 navn:Ek art:alrune bed:3
+
+skjøtter:Spire bed:8 år:1000 art:tentakula hanske:påkrevd navn:Mynte
+
+art:tentakula navn:Mynte bed:3 år:1080
+
+hanske:påkrevd
+bed:9 år:1652 navn:Perikum
+vannet:ja
+
+art:gjellegress notat:vannet år:1445 kommentar:biter bed:5 navn:Engkall
+
+år:tjuetjue art:gjellegress navn:Blåklokke notat:trenger-sol
+skjøtter:Spire
+bed:5
+
+bed:4
+navn:Timian år:1046
+
+vannet:nei hanske:påkrevd bed:-2
+navn:Or år:1427 art:bubotuber
+
+bed:10
+skjøtter:Spire navn:Bregne art:diptam år:1532
+
+år:1515 art:alrune navn:Ask kommentar:biter bed:3
+
+navn:Tyttebær bed:5 år:600 hanske:påkrevd art:alrune
+
+bed:3
+navn:S art:tentakula år:1384 vannet:ja
+
+gjødsel:dragemøkk kommentar:biter bed:1 navn:Ek art:alrune
+
+navn:Mose
+art:diptam bed:12 år:1206
+
+år:1801 navn:Isop notat:trenger-sol bed:11
+
+art:bubotuber bed:8 navn:Ringblomst år:1000
+
+bed:11
+år:1765 art:tentakula vannet:nei
+navn:Or
+
+år:1148 bed:9 art:diptam
+navn:Timian vannet:ja
+
+navn:Kamille
+år:1744
+bed:7 notat:trenger-sol
+
+bed:12 år:1623
+hanske:påkrevd
+navn:Rosmarin art:alrune
+
+notat:trenger-sol
+art:alrune bed:11 år:1580 navn:Mose
+
+navn:Ek
+art:tentakula bed:1
+år:1305
+
+notat:vannet navn:Siv bed:0
+år:1412
+art:gjellegress
+
+navn:Siv år:1616
+art:bubotuber bed:11
+
+bed:12 navn:Rug art:gjellegress år:2027
+
+navn:Ask
+bed:5 art:tentakula
+år:1519
+
+art:tentakel
+bed:11 navn:Malurt
+år:1702
+
+kommentar:biter år:1042
+bed:2 navn:Lavendel
+art:bubotuber
+
+år:1530 navn:Bregne bed:11
+art:kløver
+vannet:ja
+
+bed:8 år:1918
+navn:Siv art:gjellegress lukt:søtlig
+
+navn:Isop
+bed:6 art:kløver år:1410
+
+navn:Tyttebær år:1037 art:DIPTAM notat:vannet
+bed:9 notat:trenger-sol
+
+år:1962 navn:Or
+gjødsel:dragemøkk
+art:alrune bed:3
+
+art:diptam år:1131 navn:Bregne lukt:søtlig bed:12
+
+år:1345
+art:tentakula navn:Ek bed:3
+
+navn:Hyll art:bubotuber notat:vannet
+gjødsel:dragemøkk bed:1
+år:2026
+
+art:gjellegress notat:trenger-sol
+år:1325
+bed:7 navn:Bregne
+
+år:1025 navn:Or skjøtter:Spire bed:12 art:gjellegress
+
+navn:Ek bed:11
+skjøtter:Spire art:alrune år:1041
+
+år:1375 bed:3
+navn:Ask
+skjøtter:Spire art:diptam
+
+år:1535 notat:vannet navn:Ek bed:2
+
+år:1665 kommentar:biter navn:Hjertegras art:diptam
+
+hanske:påkrevd bed:7 art:diptam navn:Ryllik år:1968
+
+kommentar:biter hanske:påkrevd år:1016 art:tentakula navn:Isop bed:13
+
+bed:1 år:1144
+navn:Mynte kommentar:biter
+
+art:diptam navn:Hjertegras
+år:2026 bed:10
+
+bed:9 art:tentakula navn:Blåklokke
+år:1176
+
+år:1201 bed:0 art:alrune navn:Kamille
+
+navn:Lyng bed:10 art:alrune år:1311
+
+bed:12 art:diptam år:1164
+
+art:gjellegress navn:Engkall
+gjødsel:dragemøkk bed:1 år:1286
+notat:vannet
+
+bed:11
+navn:Tyttebær art:alrune
+notat:vannet
+
+navn:Dill
+bed:13
+år:1118 art:alrune
+
+bed:12
+navn:Ask art:bubotuber
+år:1958 notat:trenger-sol
+
+bed:2 navn:Timian år:1700 art:alrune
+
+år:2013 navn:Kattemynte bed:12 kommentar:biter vannet:nei
+
+år:1787 bed:20
+vannet:ja navn:Ek art:gjellegress
+
+år:1446 art:alrune
+bed:7 navn:Valeriana
+
+art:diptam år:1166
+bed:12
+navn:Or
+
+art:tentakula navn:Ringblomst bed:7 år:20x6
+
+navn:Ask
+art:diptam
+bed:10 år:1538
+
+år:1921 art:alrune navn:Valeriana kommentar:biter vannet:nei bed:20
+
+år:1396 art:tentakula bed:5 skjøtter:Spire navn:Ek
+
+navn:Lyng hanske:påkrevd bed:5 art:gjellegress år:20x6
+
+navn:Kjørvel bed:4
+år:1349 art:alrune
+
+vannet:ja år:1731 bed:3 navn:Timian art:bubotuber
+vannet:nei
+
+år:1000 bed:2 navn:Or
+art:gjellegress
+
+år:1733 lukt:søtlig bed:2 art:diptam
+navn:Timian
+
+art:diptam bed:6 navn:Ek
+notat:vannet
+år:1117
+
+år:1072 bed:6
+art:diptam
+navn:Hjertegras
+
+navn:Humle bed:4 art:gjellegress år:1896
+
+bed:7 år:1046 kommentar:biter navn:Lavendel art:bubotuber
+
+art:kløver
+bed:12 navn:Valeriana år:1866 skjøtter:Spire
+
+bed:8 navn:Lyng
+art:gjellegress
+år:1197
+
+art:Gjellegress navn:Isop bed:6 år:1778
+
+art:tentakula bed:6 år:1909 navn:Ek
+
+år:1190 art:diptam bed:4 navn:Ringblomst
+notat:trenger-sol skjøtter:Spire
+
+bed:8
+gjødsel:dragemøkk art:diptam navn:Ask år:1297
+
+navn:Kamille art:bubotuber notat:trenger-sol hanske:påkrevd år:tjuetjue bed:4
+
+art:diptam bed:1 år:1710
+lukt:søtlig
+hanske:påkrevd navn:Bregne
+
+bed:9 år:1046 art:tentakula navn:Mynte gjødsel:dragemøkk
+
+skjøtter:Spire navn:Engkall
+art:tentakula
+år:1776 bed:5
+
+navn:Ek art:alrune bed:3 år:tjuetjue
+
+vannet:ja art:tentakula år:1181
+navn:Kamille
+
+navn:Hyll art:tentakel bed:8 år:1448
+
+art:bubotuber navn:S bed:1 skjøtter:Spire år:1393 vannet:nei
+
+bed:12 kommentar:biter år:1751
+art:diptam
+
+art:tentakel bed:5 år:1455
+navn:Ryllik kommentar:biter
+
+art:tentakula
+navn:Mynte år:1356
+bed:4 skjøtter:Spire
+
+bed:4
+art:tentakula navn:Mynte vannet:ja år:2026
+
+art:alrune navn:Kattemynte
+bed:9
+år:1880
+
+år:1662
+art:bubotuber navn:Ringblomst bed:5
+
+navn:Ryllik art:bubotuber år:1742
+bed:11 vannet:ja
+
+gjødsel:dragemøkk art:diptam hanske:påkrevd år:1783 navn:Salvie bed:6
+
+år:1701 notat:trenger-sol navn:Isop
+bed:11 art:gjellegress
+
+år:2026
+bed:4 art:gjellegress hanske:påkrevd navn:Dill
+
+bed:7 notat:trenger-sol art:alrune
+år:1626 navn:S vannet:ja
+
+art:alrune hanske:påkrevd
+bed:4
+navn:T år:1397
+
+bed:11 navn:Siv
+år:1640 art:bubotuber
+
+art:diptam
+bed:8
+navn:Dill år:1989
+
+navn:Ask
+bed:5 art:gjellegress
+år:1680
+
+art:alrunee navn:Kamille
+år:1593
+bed:3
+
+hanske:påkrevd
+navn:Mynte art:alrune
+bed:1 år:1729 vannet:ja
+
+art:tentakula
+bed:3 kommentar:biter
+navn:Salvie år:3000
+
+navn:Ek år:1982 bed:5 skjøtter:Spire art:løvetann
+
+kommentar:biter bed:6 hanske:påkrevd år:1766 art:bubotuber
+navn:Løpstikke
+
+bed:4
+art:tentakula år:1000
+navn:Malurt
+
+art:gjellegress
+år:1007 bed:3 navn:Kjørvel
+
+notat:trenger-sol
+navn:Kjørvel art:tentakula år:1426
+
+år:1356 kommentar:biter bed:8 art:bubotuber
+navn:Valeriana
+
+år:1751
+art:gjellegress
+bed:4
+
+navn:Salvie art:tentakula bed:8
+år:1848
+
+art:gjellegress
+år:1500 bed:1
+navn:Mose
+
+bed:12 gjødsel:dragemøkk hanske:påkrevd art:bubotuber navn:Perikum år:1843
+
+art:diptam navn:Ask bed:2 vannet:nei
+
+kommentar:biter art:gjellegress bed:12 navn:Løpstikke år:1927
+
+art:alrune navn:Perikum
+bed:12 notat:vannet år:1904
+
+art:Gjellegress navn:Salvie lukt:søtlig år:1976 hanske:påkrevd bed:2
+
+år:1425 navn:Ringblomst lukt:søtlig hanske:påkrevd bed:3 art:diptam
+
+navn:Blåklokke
+år:1446
+bed:12 art:diptam
+
+bed:2 notat:vannet
+art:diptam
+navn:Ask år:1302
+
+bed:7
+år:1832 art:alrune navn:Timian vannet:ja
+
+navn:Kamille skjøtter:Spire
+art:bubotuber lukt:søtlig år:1003 bed:11
+
+vannet:ja kommentar:biter år:1294
+art:diptam navn:Humle
+
+navn:Ek
+bed:4 år:1560
+art:gjellegress
+
+art:tentakel navn:Løpstikke notat:trenger-sol år:1537 bed:12
+
+art:tentakula
+navn:Mose
+år:1635 bed:6
+
+art:diptam år:1280 navn:Or
+bed:11
+
+navn:Or
+bed:12 art:diptam år:1902 skjøtter:Spire notat:trenger-sol
+
+art:tentakula bed:3 navn:Mose hanske:påkrevd år:1185
+
+navn:Ringblomst art:gjellegress år:1802 lukt:søtlig
+bed:1
+
+navn:Or art:alrune
+gjødsel:dragemøkk bed:6 år:1701
+
+vannet:nei navn:Ek bed:6 år:1884 hanske:påkrevd
+
+art:tentakula navn:Perikum år:1678
+bed:3
+
+skjøtter:Spire
+navn:Mynte
+bed:-2 art:gjellegress år:1365
+
+år:1283 art:alrune
+navn:Løpstikke bed:6
+
+art:diptam navn:Dill vannet:nei år:1082
+bed:4
+
+art:bubotuber navn:Siv kommentar:biter bed:5
+lukt:søtlig år:3000
+
+år:1963
+bed:7
+navn:Å art:diptam
+
+navn:Ryllik bed:2 år:1000 lukt:søtlig art:bubotuber
+
+hanske:påkrevd år:1230 navn:Lavendel art:gjellegress bed:13
+
+år:1861 vannet:nei bed:20 vannet:ja
+art:alrune navn:Siv
+
+bed:7 art:bubotuber
+navn:Bregne
+år:1767
+
+art:bubotuber
+navn:Lavendel år:1061
+bed:1
+
+hanske:påkrevd navn:Dill notat:trenger-sol
+art:alrune
+bed:3 år:1572
+
+notat:vannet art:tentakula år:1857
+navn:Lyng
+bed:2 kommentar:biter
+
+bed:7
+art:gjellegress navn:Ek
+år:1887
+
+år:1175 lukt:søtlig vannet:nei
+navn:Mose
+bed:5
+
+år:1627
+bed:5
+art:gjellegress navn:Ringblomst
+
+navn:Hjertegras
+år:2010
+bed:20 art:diptam
+
+notat:vannet vannet:ja
+bed:6 navn:Lyng art:bubotuber år:1083
+
+art:alrune
+bed:6
+navn:T år:1966
+
+gjødsel:dragemøkk bed:1 vannet:nei navn:Or art:alrunee år:1238
+
+navn:Ringblomst art:gjellegress
+bed:4 år:1773
+
+bed:5 navn:Kattemynte art:bubotuber
+år:1433
+
+art:diptam bed:7
+navn:Lyng
+
+art:diptam navn:Humle bed:11
+
+art:alrune notat:vannet
+lukt:søtlig år:1631
+navn:Isop bed:12
+
+notat:trenger-sol
+art:gjellegress år:1650 vannet:nei navn:S
+bed:4
+
+navn:Lavendel år:2009 art:gjellegress
+bed:9
+
+art:alrune
+år:1611 lukt:søtlig gjødsel:dragemøkk
+bed:10
+
+navn:Bregne
+år:1111 art:tentakula bed:6
+
+notat:vannet art:gjellegress
+år:1479 bed:10 navn:Humle kommentar:biter
+
+navn:Valeriana bed:7
+år:1836 art:alrune
+
+år:1037
+navn:Valeriana art:alrune
+
+bed:9 lukt:søtlig art:Gjellegress notat:trenger-sol navn:Or år:1127
+
+art:tentakula bed:9
+navn:Blåklokke vannet:nei skjøtter:Spire
+
+skjøtter:Spire navn:Mynte
+kommentar:biter art:kløver
+bed:10 år:1328
+
+navn:Valeriana år:1315 notat:vannet bed:9 art:gjellegress
+
+år:1863 skjøtter:Spire notat:vannet
+art:bubotuber bed:1
+navn:Hyll
+
+kommentar:biter bed:4
+art:diptam navn:Løpstikke år:1847
+
+gjødsel:dragemøkk navn:Kjørvel
+vannet:nei bed:1 art:gjellegress år:1584
+
+år:1540
+navn:Lyng art:diptam bed:1 vannet:ja
+
+kommentar:biter art:alrune bed:5 navn:Lyng år:1000
+
+år:1347 navn:T
+lukt:søtlig
+notat:vannet art:gjellegress bed:5
+
+år:1874 art:diptam
+navn:S bed:2
+
+lukt:søtlig notat:vannet navn:Isop art:tentakula bed:4 år:1114
+
+notat:vannet art:Alrune navn:Kattemynte år:1783
+bed:12 vannet:nei
+
+art:diptam
+navn:Kjørvel vannet:nei år:1717 bed:7
+
+lukt:søtlig bed:12 navn:Løpstikke
+vannet:ja år:1095 art:gjellegress
+
+år:1990
+art:diptam
+bed:7 navn:Hjertegras
+
+notat:trenger-sol bed:8
+hanske:påkrevd navn:Perikum år:1625
+
+vannet:ja
+art:gjellegress lukt:søtlig navn:Siv år:1804
+bed:6
+
+år:1454 navn:Or bed:1
+
+navn:Ask bed:11 skjøtter:Spire
+art:bubotuber
+notat:trenger-sol år:1447
+
+år:1494 navn:Lavendel art:bubotuber
+
+år:1292
+navn:Ek art:alrune
+bed:5
+
+år:1896 art:diptam skjøtter:Spire navn:Ringblomst gjødsel:dragemøkk bed:3
+
+lukt:søtlig bed:1 kommentar:biter
+art:tentakula navn:Lyng år:2026
+
+navn:Hyll art:diptam
+bed:4
+år:2027
+
+notat:trenger-sol skjøtter:Spire art:alrune bed:12 navn:Kjørvel år:1507
+
+skjøtter:Spire hanske:påkrevd art:tentakula
+år:1907 navn:Ryllik
+
+art:tentakula notat:vannet navn:Hjertegras år:2027 bed:9
+
+navn:Løpstikke art:alrune notat:vannet
+hanske:påkrevd bed:0
+år:1872
+
+art:diptam bed:8 år:tjuetjue navn:Rug
+
+navn:Hyll
+bed:5
+vannet:nei år:1000 art:tentakula
+
+notat:trenger-sol bed:8 art:gjellegress år:1563 navn:
+
+år:1162
+art:alrune
+navn:Humle bed:11
+
+navn:Kattemynte bed:10 art:diptam år:1816
+
+gjødsel:dragemøkk navn:Dill bed:10 art:gjellegress
+lukt:søtlig år:1364
+
+art:tentakula
+navn:Blåklokke år:1541 bed:12
+
+vannet:ja
+hanske:påkrevd navn:Blåklokke bed:2 år:1916 art:tentakula
+
+art:alrune
+år:1350 bed:20
+vannet:nei navn:Dill
+
+navn:Isop år:1019 art:diptam
+bed:7
+
+navn:Kattemynte
+år:1689
+bed:2
+
+art:alrune år:1221
+navn:Kamille bed:0 hanske:påkrevd
+
+år:1636 art:bubotuber
+navn:
+bed:11
+
+bed:12 navn:Engkall notat:vannet art:tentakula år:1816
+vannet:ja
+
+art:bubotuber bed:2
+navn:Ek
+år:1956
+
+år:1151 navn: art:diptam gjødsel:dragemøkk bed:12 vannet:nei
+
+navn:Mose bed:8 art:tentakula år:1224
+
+år:1601
+navn:Bregne art:bubotuber
+bed:1
+
+bed:1 art:tentakula
+skjøtter:Spire gjødsel:dragemøkk år:2027 navn:Tyttebær
+
+notat:vannet art:diptam skjøtter:Spire navn:Blåklokke år:1821 bed:9
+
+gjødsel:dragemøkk art:gjellegress navn:T bed:5 notat:vannet år:1527
+
+år:1429 art:diptam navn:Ek bed:12
+
+bed:7 navn:Å
+år:1837 art:alrune gjødsel:dragemøkk
+
+navn:Siv bed:5
+år:1497 art:bubotuber
+
+art:diptam år:999 bed:6 vannet:ja navn:Bregne notat:trenger-sol
+
+navn:Kattemynte
+år:1240 art:gjellegress bed:20
+skjøtter:Spire
+
+bed:9 år:1042 art:diptam skjøtter:Spire navn:Isop
+
+bed:1 art:bubotuber navn:Kattemynte
+år:20x6
+
+navn:Lyng år:1526 bed:6
+art:gjellegress
+
+art:gjellegress
+navn:Kattemynte
+bed:11 år:1428
+
+år:1000
+gjødsel:dragemøkk navn:Blåklokke bed:3 art:diptam
+
+bed:12 år:1162 art:tentakula navn:Ringblomst
+
+art:alrune
+navn:Or år:1339 bed:9
+lukt:søtlig vannet:ja
+
+år:1565 art:tentakula
+navn:Perikum bed:2 gjødsel:dragemøkk
+
+navn:Kjørvel art:bubotuber bed:10
+år:1178
+
+navn:Tyttebær
+år:600 bed:3 lukt:søtlig art:gjellegress
+
+lukt:søtlig år:1154 bed:1 art:kløver navn:Tyttebær vannet:nei
+
+notat:vannet navn:Isop bed:1 år:1928 art:diptam
+
+notat:vannet navn:Dill hanske:påkrevd
+år:1854 art:gjellegress bed:5
+
+navn:Salvie
+bed:10 art:alrune
+år:1863
+
+bed:10 år:1455 navn:Ringblomst art:gjellegress skjøtter:Spire
+
+år:1688 art:diptam navn:Rug
+
+navn:Valeriana
+bed:13
+art:diptam år:1879
+
+år:1563 art:alrune bed:1 vannet:ja navn:Malurt
+
+bed:12 navn:Siv hanske:påkrevd
+art:bubotuber år:1720 lukt:søtlig
+
+bed:10 år:1995 lukt:søtlig art:tentakula skjøtter:Spire navn:Ringblomst
+
+bed:1 år:1861 art:gjellegress lukt:søtlig navn:Tyttebær
+
+notat:vannet år:2023 navn:T
+kommentar:biter
+bed:1 art:tentakula
+
+navn:Lavendel
+art:gjellegress år:1449 bed:8
+
+art:alrune
+bed:6
+år:1191 notat:vannet vannet:ja
+
+skjøtter:Spire
+år:1677
+navn:Ek art:tentakula bed:13
+
+lukt:søtlig vannet:ja
+navn:T bed:2 art:bubotuber år:1088
+
+vannet:nei navn:Ask år:1319 art:bubotuber notat:trenger-sol bed:8
+
+navn:Engkall bed:11 art:Alrune år:1486
+skjøtter:Spire
+
+art:diptam bed:1 navn:Ek
+år:1961
+
+år:1733 bed:2
+art:gjellegress
+navn:Siv
+
+art:alrune år:1954 gjødsel:dragemøkk
+bed:4 navn:Humle
+
+gjødsel:dragemøkk kommentar:biter bed:5 år:tjuetjue art:tentakula navn:Rosmarin
+
+bed:7
+art:diptam
+år:1447 navn:Hjertegras
+
+navn:Ringblomst bed:7
+art:kløver år:1305
+
+år:1275 navn:Mose art:bubotuber vannet:nei bed:3
+
+navn:Ask år:1705 skjøtter:Spire
+lukt:søtlig art:diptam bed:5
+
+år:1457 bed:11 vannet:nei art:tentakula lukt:søtlig navn:Kattemynte
+
+bed:2 art:diptam
+år:1816 navn:Salvie lukt:søtlig
+
+bed:2 vannet:ja art:alrune år:1201 navn:Hjertegras
+
+kommentar:biter
+navn:Blåklokke
+art:DIPTAM bed:12 år:1847 vannet:ja
+
+navn:Å år:1437 bed:7 notat:vannet
+kommentar:biter art:diptam
+
+år:1150
+notat:trenger-sol art:alrune bed:7 navn:Lyng
+
+år:1373 art:bubotuber notat:vannet
+bed:7
+vannet:ja
+
+art:DIPTAM år:1407 bed:4 navn:Perikum
+
+navn:Ryllik
+år:1550 bed:7 vannet:ja
+
+navn:Salvie
+år:1229
+bed:12
+
+notat:vannet art:gjellegress år:1731
+vannet:ja navn:S
+bed:2
+
+år:1258
+art:gjellegress
+gjødsel:dragemøkk navn:Ask
+
+bed:1 år:1324 vannet:nei art:alrune
+
+notat:vannet art:diptam navn:Perikum
+år:1474 bed:10
+
+bed:6 art:gjellegress år:1805 skjøtter:Spire notat:trenger-sol navn:Humle
+
+år:999 art:bubotuber navn:Tyttebær vannet:nei bed:10
+gjødsel:dragemøkk
+
+art:tentakula navn:Ask bed:9
+
+år:1866
+navn:Ask bed:8
+art:alrune
+
+bed:7
+art:bubotuber navn:Malurt
+år:2026
+
+art:diptam
+år:2027 bed:4
+navn:Tyttebær
+
+år:1144 art:Gjellegress navn:Blåklokke
+bed:10 kommentar:biter notat:vannet
+
+navn:Timian år:1419 bed:6 art:tentakula
+
+art:alrune bed:6
+kommentar:biter år:1884
+
+bed:10
+art:diptam
+år:1793 navn:Ek
+
+navn:Kattemynte år:1191
+art:diptam bed:5
+
+år:1245 navn:Ryllik bed:2
+
+vannet:nei navn:Valeriana år:1006 art:tentakula bed:9
+
+bed:9 år:1589
+hanske:påkrevd notat:vannet
+art:tentakel navn:Or
+
+år:1246
+navn:Engkall hanske:påkrevd
+art:diptam
+
+navn:Kamille art:gjellegress
+bed:10 år:tjuetjue
+hanske:påkrevd
+
+år:1394 art:diptam
+navn:Siv hanske:påkrevd bed:1 notat:trenger-sol
+
+vannet:nei art:gjellegress
+år:1666
+navn:S bed:3
+
+vannet:nei art:bubotuber
+navn:Hyll notat:trenger-sol år:1312
+
+år:1433 navn:Rosmarin art:gjellegress
+bed:14 hanske:påkrevd notat:trenger-sol
+
+art:gjellegress år:1560 vannet:nei bed:3 navn:Salvie
+
+art:bubotuber år:1355 hanske:påkrevd lukt:søtlig bed:11 navn:Ask
+
+art:diptam
+år:1676 vannet:nei navn:Kjørvel bed:9
+
+art:diptam
+skjøtter:Spire år:999 bed:5
+navn:Bregne
+
+art:alrune
+navn:Ek
+bed:-2 år:1805
+
+bed:1 art:tentakula
+navn:Lavendel
+år:1000
+
+år:1566 navn:Rosmarin art:tentakula
+kommentar:biter bed:1
+
+art:tentakula år:1356 bed:0
+navn:Bregne
+
+notat:trenger-sol år:1273 navn:Malurt bed:8 art:tentakula
+
+art:bubotuber bed:2 navn:Dill år:999
+
+bed:12 art:gjellegress
+hanske:påkrevd år:1723
+notat:trenger-sol navn:Valeriana
+
+navn:Timian
+art:løvetann bed:9 år:1163
+skjøtter:Spire gjødsel:dragemøkk
+
+lukt:søtlig bed:11 art:diptam år:2026
+navn:Tyttebær
+
+bed:1 vannet:ja
+art:gjellegress navn:Blåklokke år:1146 vannet:nei
+
+art:alrune
+bed:7 skjøtter:Spire lukt:søtlig
+år:1554
+
+art:tentakel år:1592
+bed:7 navn:Or
+
+bed:7
+art:gjellegress år:1949 navn:Dill
+
+navn:Hjertegras
+år:1932 bed:2
+art:DIPTAM
+
+navn:Lyng år:2027
+bed:7
+art:diptam
+
+bed:10 lukt:søtlig navn:T år:1376 art:gjellegress
+
+notat:trenger-sol år:tjuetjue navn:Ek bed:8
+art:diptam
+
+kommentar:biter bed:1
+art:bubotuber navn:Ek år:1704
+
+art:gjellegress navn:Lyng
+bed:1
+skjøtter:Spire år:1418
+
+vannet:nei navn:Perikum art:alrune
+år:1105
+kommentar:biter
+
+bed:12 år:1925 art:bubotuber navn:Ek
+
+navn:Bregne notat:trenger-sol art:alrune år:1319 bed:4
+
+navn:Kattemynte
+bed:6
+art:Alrune år:1687
+
+bed:9
+navn:Kjørvel år:1984
+gjødsel:dragemøkk
+
+vannet:ja art:bubotuber
+år:1480 bed:12 navn:Or
+
+navn:Ryllik art:løvetann
+bed:8 år:1124
+
+navn:Perikum lukt:søtlig bed:1 kommentar:biter år:1370
+art:alrune
+
+bed:-2 art:alrune navn:Ryllik notat:vannet år:1045
+
+bed:8 år:1556 art:DIPTAM navn:Salvie skjøtter:Spire
+
+art:gjellegress notat:vannet navn:Ek år:1069
+
+notat:trenger-sol skjøtter:Spire art:gjellegress navn:Hyll år:1407 bed:11
+
+vannet:ja år:1396 navn:Mynte art:gjellegress bed:12
+
+lukt:søtlig år:1102 bed:4b
+notat:trenger-sol
+art:gjellegress navn:Ek
+
+art:kløver år:1827 skjøtter:Spire navn:Blåklokke
+bed:11 hanske:påkrevd
+
+år:2026 art:bubotuber bed:12 skjøtter:Spire navn:Valeriana
+
+bed:12 navn:Lavendel
+år:1006
+art:diptam vannet:nei
+
+bed:8
+art:alrune hanske:påkrevd
+navn:Lyng år:1275
+
+år:1000
+navn:Isop art:tentakula
+bed:3
+
+navn:Lyng
+art:gjellegress vannet:ja år:1359 bed:2
+
+art:tentakula
+bed:11
+år:1511
+
+bed:4
+år:1814
+navn:Dill art:diptam gjødsel:dragemøkk
+
+år:1648 navn:Ek bed:1
+skjøtter:Spire art:tentakula vannet:nei
+
+navn:Ringblomst lukt:søtlig art:diptam
+bed:-2 år:1031 kommentar:biter
+
+år:1670 navn:Tyttebær art:tentakel hanske:påkrevd vannet:ja
+bed:8
+
+bed:13 navn:Ryllik år:1284 art:diptam
+
+lukt:søtlig år:1704 notat:trenger-sol
+bed:2
+art:alrunee navn:Timian
+
+bed:2 navn:
+år:1332 art:bubotuber
+
+art:alrune bed:8 navn:Humle år:1700
+
+art:alrunee år:1941
+navn:Rug kommentar:biter bed:3
+
+bed:11
+hanske:påkrevd
+art:diptam år:1419 navn:Hjertegras
+
+navn:Dill år:1637 hanske:påkrevd
+bed:12
+
+bed:11
+navn:Humle art:bubotuber år:1729
+
+navn:Kjørvel notat:trenger-sol år:1191 bed:9
+vannet:ja art:diptam
+
+bed:1 år:1945 lukt:søtlig navn:Ask
+
+bed:10 navn:Salvie art:tentakel år:1436 notat:trenger-sol
+
+navn:Malurt år:1220
+art:tentakula bed:12
+
+lukt:søtlig bed:3 navn:Engkall år:20x6 art:tentakula vannet:nei
+
+år:1277
+navn:Isop lukt:søtlig
+bed:3 gjødsel:dragemøkk art:tentakula
+
+hanske:påkrevd
+navn:Malurt
+bed:6 art:bubotuber lukt:søtlig
+
+navn:S
+hanske:påkrevd
+år:1203 kommentar:biter bed:3 art:bubotuber
+
+år:1779 art:alrunee navn:Lavendel bed:7
+
+navn:Kamille
+art:tentakula skjøtter:Spire
+år:1483 bed:9 vannet:nei
+
+art:kløver vannet:nei navn:Malurt
+år:1254 bed:4
+
+bed:12 år:1550 art:tentakula hanske:påkrevd navn:Mynte
+
+navn:Ringblomst
+art:diptam bed:14
+år:1077
+
+år:600 art:diptam bed:10 navn:Hjertegras notat:vannet
+
+navn:T bed:1 år:1494 art:diptam
+
+bed:11
+navn:Isop år:1230
+art:diptam vannet:ja notat:vannet
+
+bed:12 art:tentakula
+navn:Dill
+skjøtter:Spire
+
+bed:tre
+år:1412 navn:Tyttebær kommentar:biter art:gjellegress
+
+navn:Dill hanske:påkrevd
+art:alrune
+vannet:nei år:1107 bed:9
+
+gjødsel:dragemøkk navn:Salvie bed:10
+art:alrune år:1669
+
+år:1682 art:diptam navn:Kattemynte vannet:nei
+
+art:alrune år:1346 bed:5
+navn:Hjertegras
+
+bed:2 art:brennesle år:1074 lukt:søtlig navn:Ringblomst
+
+art:gjellegress år:1018
+bed:8
+hanske:påkrevd notat:vannet
+
+bed:10 art:diptam navn:Malurt gjødsel:dragemøkk notat:vannet år:2005
+
+år:1639 lukt:søtlig navn:Or bed:1 gjødsel:dragemøkk art:gjellegress
+
+vannet:nei navn:Engkall
+bed:7 lukt:søtlig år:1168 art:alrune
+
+bed:8
+art:diptam kommentar:biter år:1379 vannet:nei
+navn:Hyll
+
+bed:12 art:tentakula år:1896 navn:Kattemynte gjødsel:dragemøkk
+hanske:påkrevd
+
+navn:Rosmarin art:tentakula
+notat:trenger-sol
+bed:1 år:1571
+
+art:gjellegress år:1910 bed:7 navn:Ek
+
+år:1145 lukt:søtlig art:tentakula notat:vannet navn:Ek bed:5
+
+bed:tre navn:Rosmarin art:gjellegress år:1098
+
+art:bubotuber
+bed:10 år:1000 vannet:ja gjødsel:dragemøkk
+navn:Or
+
+art:bubotuber notat:trenger-sol bed:7
+kommentar:biter år:1876 navn:Salvie
+
+navn:Mynte
+år:1644 gjødsel:dragemøkk
+art:tentakula
+
+år:1917 bed:5 skjøtter:Spire lukt:søtlig art:bubotuber navn:Isop
+
+bed:3 art:gjellegress navn:Salvie
+vannet:nei år:2026
+
+år:tjuetjue art:diptam navn:Engkall
+bed:5
+
+år:1917 bed:9
+navn:S art:tentakula
+
+år:1584 navn:Or
+art:diptam
+bed:6
+
+bed:4 art:tentakula kommentar:biter skjøtter:Spire år:1500 navn:
+
+navn:Rug vannet:nei bed:3 art:diptam år:1092
+
+navn:Hyll art:alrune
+år:2019
+bed:1
+
+år:1369
+navn:Tyttebær art:alrune
+bed:1
+
+skjøtter:Spire bed:8 år:999 navn:Ek art:diptam
+
+navn:Or
+art:tentakula år:1182
+
+art:alrune
+kommentar:biter notat:vannet navn:Mose år:1951 bed:7
+
+bed:1
+navn:Malurt år:2026 art:diptam
+
+år:1896
+bed:8
+navn:Salvie art:tentakula vannet:ja
+
+år:2021 bed:9
+navn:Lavendel art:gjellegress
+
+bed:6 år:1348 notat:trenger-sol
+navn:Salvie hanske:påkrevd art:gjellegress
+
+år:1110 navn:Malurt
+bed:4
+art:bubotuber
+
+år:1832
+bed:9 art:gjellegress navn:Mose
+
+bed:8 år:1150 art:alrune hanske:påkrevd navn:Mose gjødsel:dragemøkk
+
+navn:Bregne år:1280 bed:4 art:alrune
+
+navn:Isop
+art:diptam bed:4b
+år:1246
+
+navn:Ask art:diptam
+år:1162
+
+bed:2 år:1484
+lukt:søtlig art:bubotuber navn:T notat:vannet
+
+bed:8 år:1622 art:tentakula kommentar:biter navn:Ek notat:trenger-sol
+
+år:1460 art:alrune bed:1 navn:Mose
+
+art:bubotuber bed:14 navn:Rug år:1355
+
+art:løvetann bed:5
+navn:Lyng år:1102 kommentar:biter
+
+vannet:nei
+navn:Blåklokke skjøtter:Spire art:gjellegress år:1563
+bed:1
+
+navn:Hyll
+art:diptam
+år:2026 bed:9
+
+bed:9 vannet:nei art:gjellegress år:1592 vannet:ja navn:Dill
+
+år:3000 art:gjellegress vannet:ja hanske:påkrevd bed:6 navn:Hjertegras
+
+art:alrune år:1742 navn:Rosmarin bed:6
+
+navn:Kattemynte bed:9 år:1271 art:alrunee
+
+art:tentakula
+gjødsel:dragemøkk navn:Hyll
+år:1445 bed:11
+
+navn:Ryllik
+bed:7
+vannet:nei år:1125 art:gjellegress
+
+art:alrune år:1718
+bed:tre vannet:ja lukt:søtlig navn:Ask
+
+år:1324
+navn:Ask notat:vannet art:bubotuber bed:5
+
+bed:7 art:tentakula navn:Kjørvel år:1795
+
+notat:trenger-sol
+år:1920 bed:7 navn:Mynte
+notat:vannet art:kløver
+
+art:diptam navn:Hjertegras
+bed:11
+år:1648
+
+art:diptam kommentar:biter navn:Timian bed:4
+lukt:søtlig
+
+navn:Mynte år:1500 bed:1
+art:Gjellegress
+
+år:1305 bed:4 art:diptam navn:Ask notat:trenger-sol gjødsel:dragemøkk
+
+bed:7 art:gjellegress
+vannet:ja navn:Blåklokke
+år:1592
+
+navn:Timian bed:12
+art:bubotuber år:2026
+notat:trenger-sol
+
+bed:3
+art:bubotuber navn:Ek hanske:påkrevd år:1058 vannet:ja
+
+navn:Mynte art:bubotuber bed:2
+år:1314
+
+vannet:nei navn:Perikum
+art:bubotuber bed:4
+
+notat:trenger-sol år:1541
+art:alrune navn:Blåklokke bed:10
+gjødsel:dragemøkk
+
+gjødsel:dragemøkk
+år:1151 art:alrune navn:Blåklokke notat:vannet bed:7
+
+art:bubotuber navn:Perikum
+bed:8
+
+art:bubotuber
+navn:Or år:1015 bed:7
+
+år:1472
+bed:12 art:bubotuber
+navn:Humle
+
+notat:vannet bed:11 art:tentakula
+vannet:ja år:1774 navn:Ask
+
+bed:10
+vannet:nei år:1186
+navn:Mynte art:alrunee
+
+art:bubotuber
+kommentar:biter
+vannet:nei år:1412 bed:6 navn:Ask
+
+art:alrune lukt:søtlig
+bed:6 år:2027 navn:Kattemynte
+
+lukt:søtlig kommentar:biter art:alrunee bed:5 navn:Perikum år:1878
+
+år:1000 bed:11 art:bubotuber hanske:påkrevd navn:Bregne
+
+bed:12 navn:Løpstikke
+art:tentakula
+lukt:søtlig år:1354
+
+navn:Isop vannet:ja bed:8 vannet:nei art:tentakula år:1812
+
+år:1571 art:alrune bed:1 notat:trenger-sol
+
+bed:10 art:alrune navn:Humle år:1306
+
+kommentar:biter
+år:1359 art:gjellegress bed:11 navn:Siv
+
+år:1271 bed:4b art:tentakula
+navn:Kjørvel
+
+kommentar:biter bed:4 navn:Mynte år:1388 art:gjellegress
+
+hanske:påkrevd år:1436 vannet:ja bed:2 navn:Ask art:gjellegress
+
+hanske:påkrevd bed:9 navn:Or år:2026 art:diptam gjødsel:dragemøkk
+
+kommentar:biter
+skjøtter:Spire navn:Humle
+bed:8 år:1750 art:alrune
+
+navn:Or
+art:diptam år:1176 bed:6
+
+navn:Valeriana
+bed:8
+hanske:påkrevd art:diptam
+
+bed:4b år:1353 navn:Tyttebær art:alrune
+
+art:tentakula navn:Kjørvel år:1638 bed:1
+
+notat:vannet
+år:1543
+navn:Rosmarin art:gjellegress
+
+år:1712 vannet:nei art:gjellegress
+bed:11 notat:vannet navn:Valeriana
+
+vannet:ja år:1396 art:alrune
+navn:Or bed:7
+
+år:2026
+bed:9 vannet:nei navn:Mynte lukt:søtlig art:gjellegress
+
+art:gjellegress
+år:1916 navn:Ek
+bed:3
+
+bed:4 navn:T
+år:1788 art:alrune
+
+kommentar:biter art:bubotuber
+navn:Mose år:1595 bed:12
+
+lukt:søtlig år:1086 art:diptam navn:Or bed:4
+
+bed:4 art:alrune navn:Dill
+
+år:600
+navn:Malurt
+bed:12 art:diptam
+
+navn:Or år:1000 art:tentakula notat:vannet
+bed:2
+
+bed:5 lukt:søtlig art:bubotuber navn: år:1434
+
+art:diptam bed:10 gjødsel:dragemøkk år:1347 navn:Å hanske:påkrevd
+
+navn:Engkall
+år:1367 art:diptam
+bed:4
+
+bed:2
+navn:Bregne art:alrune
+
+bed:6 år:2005
+navn:Ask
+
+skjøtter:Spire navn:Perikum art:alrune bed:2 kommentar:biter år:1306
+
+bed:4 gjødsel:dragemøkk
+år:1495 art:gjellegress
+navn:S vannet:nei
+
+navn:Ryllik notat:trenger-sol
+bed:12 lukt:søtlig art:bubotuber
+år:tjuetjue
+
+år:1191 art:gjellegress bed:2
+skjøtter:Spire
+
+år:1273
+art:diptam
+navn:Hjertegras bed:6
+
+art:diptam år:1248
+navn:Humle
+bed:12
+
+art:tentakula år:1111
+bed:6 navn:Siv
+
+år:20x6
+bed:11 art:alrune navn:Ask
+
+hanske:påkrevd år:1711 art:bubotuber bed:6 navn:
+
+bed:6 hanske:påkrevd år:1488 art:bubotuber vannet:ja navn:Ryllik
+
+art:alrune
+bed:1 år:1414 notat:vannet navn:
+
+art:diptam
+gjødsel:dragemøkk
+lukt:søtlig navn:S år:1527 bed:9
+
+kommentar:biter år:1622 lukt:søtlig bed:12
+art:bubotuber navn:Hyll
+
+navn:S art:bubotuber notat:vannet bed:11 lukt:søtlig
+år:1831
+
+notat:vannet art:diptam
+bed:8 notat:trenger-sol år:3000 navn:Lavendel
+
+art:alrune år:1788 bed:14 navn:Perikum
+
+bed:9 lukt:søtlig
+hanske:påkrevd år:2009 art:alrune navn:Ringblomst
+
+år:1573 art:bubotuber navn:Valeriana bed:12
+
+art:tentakula
+bed:8 navn:Ek
+år:1743
+
+lukt:søtlig bed:5 navn:Kjørvel art:diptam kommentar:biter år:1996
+
+bed:12 art:diptam skjøtter:Spire år:999
+navn:Løpstikke vannet:ja
+
+bed:8 lukt:søtlig år:1895 vannet:nei art:alrune
+navn:Kjørvel
+
+navn:Å art:bubotuber år:1250 bed:4
+
+bed:4 art:alrune navn:Hjertegras notat:vannet år:2027
+
+år:1163 bed:4 art:alrune navn:
+
+skjøtter:Spire art:bubotuber bed:9 navn:Hjertegras notat:trenger-sol år:1971
+
+navn:Mose år:1742 bed:2 art:alrune
+
+bed:12 notat:trenger-sol
+navn:Lavendel art:tentakula notat:vannet
+år:1345
+
+vannet:nei art:gjellegress år:1495 vannet:ja bed:-2 navn:Perikum
+
+vannet:nei navn:Perikum art:diptam
+år:1363
+
+navn:Hyll
+bed:1 år:1490 art:gjellegress
+lukt:søtlig
+
+art:alrune
+notat:vannet år:1877
+navn:Isop
+
+navn:Mose bed:12 art:tentakula år:1917
+
+år:1217
+navn:Kjørvel art:tentakula
+
+bed:5 hanske:påkrevd
+år:1230 art:gjellegress
+
+bed:1 gjødsel:dragemøkk
+navn:Mynte art:alrune
+år:1082
+
+art:gjellegress år:1351 navn:Timian bed:11
+
+art:diptam notat:trenger-sol hanske:påkrevd
+navn:Perikum år:1182
+
+art:alrunee bed:5 år:1729
+navn:Mynte
+
+art:alrune hanske:påkrevd år:3000 bed:4
+skjøtter:Spire navn:Løpstikke
+
+vannet:ja bed:1 navn:Kjørvel år:1942 art:diptam
+
+art:diptam hanske:påkrevd bed:12 navn:Ringblomst
+år:600
+
+art:alrune
+år:20x6 lukt:søtlig navn:Rosmarin
+bed:11
+
+vannet:nei bed:3 art:gjellegress år:1113 navn:Or skjøtter:Spire
+
+notat:trenger-sol art:alrune
+bed:11
+notat:vannet år:1431
+
+år:1049
+bed:1
+navn:Ask art:diptam
+
+notat:vannet år:1237
+bed:2 navn:Valeriana art:alrune skjøtter:Spire
+
+vannet:ja navn:Isop bed:12 art:bubotuber år:1170 lukt:søtlig
+
+bed:3 år:999 navn:Dill
+art:tentakula
+
+navn:Ask art:tentakula bed:3 år:1407
+
+notat:trenger-sol år:1679 bed:5 art:tentakula lukt:søtlig navn:Ask
+
+år:1142 art:bubotuber
+vannet:ja navn:Ringblomst
+bed:1
+
+bed:7 år:1223 vannet:nei
+art:DIPTAM
+lukt:søtlig navn:Løpstikke
+
+vannet:nei bed:11
+gjødsel:dragemøkk år:1247 navn:Kjørvel
+
+art:diptam bed:tre år:1147
+notat:trenger-sol navn:Ringblomst
+
+bed:13
+navn:Salvie art:bubotuber
+år:1262
+
+art:alrune bed:12 år:1657 navn:Siv
+
+bed:5 art:tentakula
+navn:Blåklokke
+år:1439
+
+kommentar:biter
+år:1957
+navn:Å bed:12 art:diptam
+
+bed:9
+navn:Å
+år:1083 vannet:ja art:gjellegress
+
+art:bubotuber navn:S
+bed:3 år:1925 gjødsel:dragemøkk
+
+art:løvetann år:1639 bed:6
+navn:Perikum
+
+bed:1 art:gjellegress navn:Valeriana
+hanske:påkrevd år:1863
+
+år:1729 bed:20 navn:Isop art:bubotuber
+
+år:1287 lukt:søtlig
+bed:12 navn:Ryllik
+vannet:ja
+
+art:gjellegress navn:Engkall
+bed:10
+år:1650
+
+bed:9
+år:1278
+navn:T art:alrune
+
+bed:14 art:bubotuber
+år:1614 navn:Siv hanske:påkrevd lukt:søtlig
+
+år:1266
+art:diptam bed:4 navn:
+
+år:1437 navn:Kamille
+art:gjellegress bed:14
+
+kommentar:biter bed:7 navn:Blåklokke art:kløver år:1273 hanske:påkrevd
+
+år:1638 navn:Ask art:tentakula bed:8
+
+art:tentakula notat:trenger-sol år:1045 navn:Hyll
+
+navn:Rosmarin vannet:nei art:bubotuber år:1258 bed:8
+
+navn:Å art:diptam
+år:1066 bed:2
+
+skjøtter:Spire bed:8 gjødsel:dragemøkk art:tentakula år:1894
+navn:Ask
+
+notat:trenger-sol
+bed:4
+navn:Rosmarin art:alrune år:1000
+
+bed:1
+art:bubotuber
+år:1578 navn:Timian
+
+art:diptam navn:Kamille år:1866 bed:6
+
+art:tentakula bed:6 vannet:ja år:1234
+navn:Ek
+
+art:bubotuber navn:Engkall år:999
+bed:7
+
+navn:Mose
+år:1055 skjøtter:Spire
+art:alrune
+
+navn: år:1747 hanske:påkrevd art:gjellegress bed:2
+
+år:1625 notat:trenger-sol bed:9 navn:Perikum
+art:tentakula
+
+art:gjellegress lukt:søtlig kommentar:biter navn:Lavendel
+år:2026 bed:10
+
+navn:Perikum
+år:1380
+bed:5 art:tentakula
+
+navn:Rosmarin art:alrune år:1431 bed:12
+
+år:1841
+gjødsel:dragemøkk art:brennesle bed:4
+navn:Timian
+
+bed:8 vannet:nei art:gjellegress
+navn:Ek
+år:1123
+
+navn:Ask skjøtter:Spire år:1604 bed:10
+art:tentakula
+
+navn:Perikum år:1075 art:alrune bed:1 skjøtter:Spire gjødsel:dragemøkk
+
+art:bubotuber navn:Dill
+år:1850
+bed:6
+
+år:1166 gjødsel:dragemøkk
+bed:8 navn:Rosmarin
+art:DIPTAM
+
+bed:1 art:alrune navn:Bregne år:2026
+
+gjødsel:dragemøkk
+navn:Bregne vannet:nei år:1164 art:alrune
+bed:10
+
+art:tentakula navn:Blåklokke bed:10
+år:20x6
+
+bed:7
+navn:Perikum år:1469
+
+navn:S art:bubotuber bed:9
+skjøtter:Spire
+hanske:påkrevd år:1349
+
+navn:Valeriana vannet:nei bed:8 kommentar:biter art:tentakula
+
+kommentar:biter art:tentakula bed:6 år:1843 navn:Ek
+
+bed:10 navn:Løpstikke år:2008 vannet:nei art:alrunee
+
+bed:4 år:1120 vannet:nei lukt:søtlig navn:Hjertegras
+
+art:tentakula år:1974 hanske:påkrevd
+bed:10 navn:Siv
+
+navn:Hjertegras
+art:alrune år:1700 bed:4 skjøtter:Spire
+
+år:1437 navn:Salvie bed:13 art:gjellegress notat:trenger-sol gjødsel:dragemøkk
+
+navn:Siv art:tentakula
+år:1854 bed:8 notat:trenger-sol
+
+art:tentakula år:1943 notat:trenger-sol notat:vannet navn:Isop
+
+år:3000 art:diptam kommentar:biter navn:Valeriana bed:9 lukt:søtlig
+
+art:gjellegress år:1080
+bed:8 navn:Rosmarin kommentar:biter
+
+hanske:påkrevd år:1682 bed:12 skjøtter:Spire art:alrune
+
+art:tentakula lukt:søtlig
+bed:5
+navn:Valeriana år:1568 vannet:ja
+
+notat:trenger-sol år:1104
+bed:3 navn:Ek art:diptam vannet:nei
+
+notat:trenger-sol art:alrune navn:Tyttebær
+år:1488 bed:6 kommentar:biter
+
+notat:vannet bed:11
+år:1211
+notat:trenger-sol navn:Ek art:alrunee
+
+bed:14 navn:Dill år:1122 art:bubotuber
+
+notat:trenger-sol navn:Perikum art:alrunee år:1598 lukt:søtlig bed:11
+
+art:diptam
+notat:vannet gjødsel:dragemøkk år:1371
+navn:Engkall bed:7
+
+bed:5
+art:tentakula år:1245 skjøtter:Spire navn:Blåklokke
+
+art:diptam bed:3 gjødsel:dragemøkk notat:vannet navn:Isop år:2026
+
+år:1829 bed:3 art:tentakula skjøtter:Spire navn:Dill kommentar:biter
+
+notat:vannet år:1839 notat:trenger-sol bed:8
+navn:Kamille

@@ -1,0 +1,33 @@
+To runer lyser nå i vesken din; sverdets og begerets. Og du trenger et rolig sted der du kan legge dem side om side og tenke. Du går frem og tilbake langs korridoren i sjuende etasje tre ganger og ønsker deg akkurat det, og Kom og gå-rommet åpner seg.
+
+Men rommet gir deg det du trenger, ikke nødvendigvis det som er enklest. Bak døren venter en labyrint av rom det har laget for tidligere besøkende. Kosteskap, speilsaler, glemte lagerrom, alle bundet sammen av ganger som er alt fra noen få skritt til endeløst lange. Innerst inne ligger STILLEROMMET, akkurat slik du ønsket deg det. Du får et kart over gangene, med lengden på hver av dem.
+Oppgaven
+
+Hver linje i kartet er en gang mellom to rom og lengden på gangen, skrevet ROM-ROM lengde. Alle gangene kan gås begge veier, og lengden er den samme i begge retninger. Lengden på en vei er summen av lengdene på gangene den går gjennom. Du starter ved DØREN og skal frem til STILLEROMMET.
+
+Rommet vil vite to ting:
+
+    Korteste vei: hva er den minste samlede lengden på en vei fra DØREN til STILLEROMMET?
+    Alle korteste veier: hvor mange forskjellige veier fra DØREN til STILLEROMMET har akkurat denne korteste lengden? To veier er forskjellige hvis de ikke går gjennom nøyaktig de samme rommene i samme rekkefølge.
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <korteste lengde> <antall korteste veier>.
+Eksempel
+
+DØREN-KOSTESKAPET 2
+DØREN-SPEILSALEN 1
+SPEILSALEN-KOSTESKAPET 1
+KOSTESKAPET-STILLEROMMET 3
+DØREN-STILLEROMMET 6
+SPEILSALEN-BOKTÅRNET 4
+BOKTÅRNET-STILLEROMMET 1
+
+Gangen rett fra DØREN til STILLEROMMET er den med færrest ganger, men den er 6 lang. Det finnes kortere veier:
+Vei 	Lengde
+DØREN → KOSTESKAPET → STILLEROMMET 	2 + 3 = 5
+DØREN → SPEILSALEN → KOSTESKAPET → STILLEROMMET 	1 + 1 + 3 = 5
+DØREN → STILLEROMMET 	6
+DØREN → SPEILSALEN → BOKTÅRNET → STILLEROMMET 	1 + 4 + 1 = 6
+
+Den korteste lengden er 5, og det finnes 2 veier med denne lengden. Svaret ville da blitt 5 2.
+
+Hva er svaret for labyrinten i Kom og gå-rommet?

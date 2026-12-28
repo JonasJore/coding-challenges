@@ -1,0 +1,39 @@
+Nøkkelordet var riktig. Låsen klikker, og medaljongen springer opp. Men den er tom og iskald, og hver gang du prøver å lukke den, glir lokket opp igjen. Inni ligger bare en sammenbrettet lapp i vaklende sølvblekk:
+
+    Var bare så nysgjerrig på hva som var inni. Ingenting! – G.
+
+En tynn stemme hvisker fra medaljongen: Bare den som kjenner ordet, kan lukke meg. På innsiden av lokket er det gravert et lite bilde: en slange som sover over en peis.
+
+Det bildet har du sett før. Over peisen i Smygards oppholdsrom henger et portrett av en sovende slange, og maleriet er ikke det det gir seg ut for å være. Salazar har vevd en melding inn i selve malingen; i den minst signifikante biten av hvert penselstrøk, usynlig for alle som ikke vet hva de skal se etter.
+Oppgaven
+
+Portrettet er et PNG-bilde. Hver piksel har tre fargeverdier (rød, grønn og blå) som hver er et tall fra 0 til 255. Meldingen er gjemt slik:
+
+    For hver piksel tar du den minst signifikante biten av rød, grønn og blå, i den rekkefølgen. Den minst signifikante biten er 0 hvis tallet er partall og 1 hvis det er oddetall.
+    Samle bitene i grupper på 8, med den mest signifikante biten først. Hver gruppe er én byte.
+    Vanlige bokstaver, sifre og tegn er én byte hver, mens Æ, Ø og Å (store og små) er to byte hver. ø er for eksempel de to bytene 195 184.
+    En nullbyte (åtte nuller) markerer slutten på meldingen.
+
+For å finne ordet må du vite to ting:
+
+    Det siste ordet: hva er det siste ordet i den skjulte meldingen, uten tegnsetting?
+    (S) Bytesummen: hva er summen av alle bytene i meldingen, mellomrom og tegnsetting medregnet, men ikke nullbyten? Legg merke til at det er bytene som summeres; en ø bidrar altså med 195 + 184.
+
+Svaret oppgis som ordet og summen separert med ett mellomrom: <ord> <sum>.
+Eksempel
+
+Et lite bilde med elleve piksler, lest rad for rad, har disse fargeverdiene:
+Piksel 	Rød 	Grønn 	Blå 	Biter
+1 	59 	121 	186 	1 1 0
+2 	32 	38 	230 	0 0 0
+3 	157 	45 	113 	1 1 1
+4 	168 	34 	149 	0 0 1
+5 	75 	28 	42 	1 0 0
+6 	130 	126 	37 	0 0 1
+7 	81 	42 	161 	1 0 1
+8 	129 	34 	164 	1 0 0
+9 	50 	76 	180 	0 0 0
+10 	180 	168 	34 	0 0 0
+11 	166 	168 	121 	0 0 1
+
+Bitene etter hverandre blir 11000011 10011000 01101100 00000000 1. Det gir bytene 195, 152 og 108, og så en nullbyte. 195 152 er bokstaven Ø, og 108 er l. Meldingen er Øl, det siste ordet er Øl, og bytesummen er 195 + 152 + 108 = 455. Svaret ville da blitt Øl 455.

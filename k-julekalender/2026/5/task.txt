@@ -1,0 +1,28 @@
+Sir Cadogan har endelig erklært deg modig nok, og portrettet svinger til side. Inne i Griffingtårnet er det ikke vanskelig å se hvor G har vært: på en enorm billedvev brodert med gylne løver sitter en fersk klatt vaklende sølvblekk i det ene hjørnet, og under den nederste kanten glimter det rødt av rubiner. Griffings sverd henger bak billedveven. Men billedveven slipper det ikke uten videre. Når du prøver å løfte den, strammer trådene seg, og en hvisken går gjennom stoffet:
+
+– Hvor mange løver bor i meg?
+Oppgaven
+
+Billedveven er et rutenett der L er en gyllen maske og . er tomt stoff. Løvene er brodert som klynger av L. To L-er hører til samme løve bare hvis de ligger kant i kant – rett over, under, til venstre eller til høyre for hverandre. Masker som bare møtes i et hjørne, hører ikke sammen.
+
+Billedveven vil ha to tall:
+
+    (G) Antall løver: hvor mange adskilte løver er det i billedveven?
+    Den største løven: hvor mange L-er består den største løven av?
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <antall løver> <største løve>.
+Eksempel
+
+L.L
+LL.
+..L
+
+Her er det tre løver:
+
+    De tre L-ene oppe til venstre henger sammen kant i kant og er én løve på 3 masker.
+    L-en oppe til høyre møter løven i midten bare i et hjørne, og er derfor en egen løve.
+    Det samme gjelder L-en nede til høyre.
+
+Det er 3 løver, og den største består av 3 masker. Svaret ville da blitt 3 3.
+
+Hvor mange løver bor i billedveven, og hvor stor er den største?

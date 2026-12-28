@@ -1,0 +1,40 @@
+Der sverdet skulle ligge er det ikke noe sverd, bare et sverdformet avtrykk i snøen og en krøllete lapp i vaklende sølvblekk:
+
+    Altfor kaldt her ute for et så fint sverd! Tar det med opp i tårnet. – G.
+
+Tårnet må være Griffingtårnet, og den raskeste veien dit går rett opp gjennom slottets rastløse trapper. Alle på Galtvort vet at trappene liker å flytte på seg. Noen trappeløp svinger inn mot en avsats bare en kort stund om gangen, og om du kan sette foten på dem, avhenger av hvilket minutt det er. Bommer du på timingen, må du vente. Treffer du den, kommer du videre.
+Oppgaven
+
+Slottet er et rutenett. Hvert minutt kan du enten flytte deg til en naborute rett opp, ned, til venstre eller til høyre, eller bli stående der du er. Å vente koster også ett minutt. Rutene betyr:
+
+S  der du starter
+E  sverdet
+.  gulv (alltid farbar)
+#  vegg (aldri farbar)
+/  trapp som svinger inn på PARTALLSMINUTTER (0, 2, 4, ...), og bare er farbar da
+\  trapp som svinger inn på ODDETALLSMINUTTER (1, 3, 5, ...), og bare er farbar da
+
+Klokken står på minutt 0 når du står på S, så ditt første trekk bringer deg til minutt 1. Du kan aldri stå på en rute som ikke er farbar i det minuttet du står der; heller ikke når du venter. S og E er alltid farbare, og du kan ikke gå utenfor rutenettet.
+
+Griffing trenger to tall:
+
+    (G) Raskeste vei. Hvor mange minutter tar det minst å komme fra S til E?
+    Med hopp. Etter litt øvelse har du lært å hoppe diagonalt også, altså i alle åtte retninger. Et diagonalt hopp tar ett minutt, og du kan hoppe diagonalt selv om rutene ved siden av er vegger. Hvor mange minutter tar det minst nå?
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <raskeste vei> <raskeste vei med hopp>.
+Eksempel
+
+Timingen betyr mye. I slottet S/E kan du ikke gå rett inn på trappen, for i minutt 1 er den ikke farbar. Du må vente ett minutt på S, gå inn på trappen i minutt 2 og nå E i minutt 3. I slottet S\E kan du gå rett over og være fremme i minutt 2.
+
+Et større slott:
+
+S..#..
+./.#./
+.#/..\
+.\.#..
+.#.//.
+....#E
+
+Her tar det minst 10 minutter å komme frem uten diagonale hopp, og 6 minutter med. Svaret ville da blitt 10 6.
+
+Hva er svaret for slottets trapper?

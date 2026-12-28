@@ -1,0 +1,53 @@
+Den siste godkjente oppføringen i urteboka viser til et bed helt innerst i drivhuset. Bak det, i et lite hulrom i drivhusveggen, står det endelig: Helga Håsblås' beger, i gull med en grevling gravert inn. Stukket inn bak det ligger en siste lapp i vaklende sølvblekk:
+
+    Perfekt temperatur! – G.
+
+Begeret er kaldt. Rundt hver av de to gullhankene har det alltid vært viklet et tynt, vevd gullbånd, og det er båndene som holder på begerets varme. Men båndet rundt den ene hanken har løst seg opp. Nå henger fire tynne gulltråder og dingler fra hanken, og langs hver av dem er det risset inn en lang rekke bitte små bokstaver. Båndet må veves sammen igjen, tråd for tråd. Et sted i det ferdige båndet skal Håsblås' valgspråk stå: TENACITAS.
+
+Hver trådende er viklet rundt en liten snelle med 13 hakk, og noen har allerede strammet dem:
+Tråd 	Spenning 	Merkelapp på snellen
+E 	29 	ovner i fullt arbeid (H)
+F 	43 	en sti under jorden (H)
+G 	46 	fjær i uorden (H)
+H 	55 	ærlige blekkstreker (H)
+
+Ser du hva referansene peker til? Begeret gjenkjenner også tidligere løste utfordringer - uten at det er nødvendig for å løse denne oppgaven.
+Oppgaven
+
+Trådene står på hver sin linje, skrevet tråd: bokstaver. Spenningen er hvor mange hakk snellen er dreid. Etter 13 hakk er snellen tilbake der den startet, så det er bare hakket den stopper på som teller: en tråd gir like mange masker som resten når spenningen deles på 13. En spenning på 29 gir altså 3 masker.
+
+Båndet veves ved å ta bokstaver fra trådene etter tur, fra starten av hver tråd:
+
+    Ta så mange bokstaver fra E som tråden gir masker, deretter fra F, så fra G og så fra H.
+    Gjenta, og fortsett der du slapp i hver tråd.
+    Har en tråd færre bokstaver igjen enn den skal gi, tar du det som er igjen. Er en tråd helt brukt opp, hopper du over den.
+    Båndet er ferdig når alle fire trådene er brukt opp.
+
+Bokstavene legges etter hverandre i den rekkefølgen de tas, og blir til én lang snor. Den første bokstaven i snoren har posisjon 1.
+
+Begeret trenger to ting:
+
+    Valgspråket: på hvilken posisjon i snoren begynner TENACITAS?
+    (H) Håsblås' rune: gjør hver bokstav i snoren om til sin plass i alfabetet (A = 1, B = 2, …, Z = 26), og gang tallet med bokstavens posisjon i snoren. Legg sammen alle produktene, og finn resten når summen deles på 7; Helga Håsblås' styrke. Dette sifferet er Håsblås' rune.
+
+Svaret oppgis som posisjonen og runen separert med ett mellomrom: <posisjon> <rune>.
+Eksempel
+
+Med spenningene E = 15, F = 1, G = 16 og H = 28, valgspråket MEL og trådene
+
+E: PALAO
+F: NCS
+G: ISMFL
+H: EL
+
+gir trådene 2, 1, 3 og 2 masker, og båndet veves slik:
+Omgang 	E 	F 	G 	H
+1 	PA 	N 	ISM 	EL
+2 	LA 	C 	FL 	-
+3 	O 	S 	- 	-
+
+I andre omgang har G bare to bokstaver igjen, så de to tas. H er brukt opp etter første omgang og hoppes over. Snoren blir PANISMELLACFLOS, og MEL begynner på posisjon 6.
+
+For runen ganges hver bokstav med posisjonen sin: P = 16 på posisjon 1 gir 16, A = 1 på posisjon 2 gir 2, N = 14 på posisjon 3 gir 42, og så videre. Summen for hele snoren er 1274, og resten når 1274 deles på 7 er 0. Svaret ville da blitt 6 0.
+
+Hva er svaret for båndet rundt begerets hank?

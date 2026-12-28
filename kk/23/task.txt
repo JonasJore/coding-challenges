@@ -1,0 +1,26 @@
+Slottet er varmt igjen. Taket i Storsalen har begynt å huske fargene sine, trappene nynner fornøyd, og alle fire husene har relikvien sin glødende igjen. Bare én av Galtvorts beboere ser nervøs ut; en viss poltergeist som har blitt sett suse skyldbetynget ut av syne hele uka. Festet til en rustning i fjerde etasje finner du et langt dikt skrevet med vaklende sølvblekk. Det samme blekket som på alle lappene du har funnet.
+Oppgaven
+
+Diktet består av strofer skilt med tomme linjer. Diktet nevner også relikviene her og der. Et ord teller som en relikvie bare hvis hele ordet er ett av disse, uansett store og små bokstaver: sverd, sverdet, beger, begeret, diadem, diademet, medaljong og medaljongen. Flertallsformer som sverdene eller begrene teller ikke.
+
+Du vil vite to ting:
+
+    Signaturen: hva er det siste ordet i tilståelsen?
+    Relikviene: hvor mange ganger nevner diktet en av relikviene?
+
+Svaret oppgis som signaturen og antallet separert med ett mellomrom: <signatur> <antall>.
+Eksempel
+
+Gladelig åpnet jeg medaljongen,
+Oppe i tårnet hengte jeg sverdet,
+Dypt nede pyntet jeg begrene med glitter!
+
+Julaften satte jeg et diadem på statuen,
+Uten lyd fløy jeg ut av vinduet,
+Lørdag var begeret borte!
+
+Den første strofen staver GOD, og den andre staver JUL. Tilståelsen er GOD JUL, og signaturen er JUL.
+
+Relikviene nevnes som hele ord fire ganger: medaljongen, sverdet, diadem og begeret. begrene er flertall og teller ikke. Svaret ville da blitt jul 4.
+
+Hvem står bak, og hvor mange ganger nevnes relikviene?

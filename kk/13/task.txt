@@ -1,0 +1,26 @@
+Begeret er vekket, og nå er det Ravnklos tur. Det finnes ikke noe passord inn til Ravnklotårnet; bare dørhammeren av bronse, formet som en ørn, som stiller en gåte og ikke åpner før du har svart godt. Sporet etter Rasla Ravnklos diadem begynner bak den døren, og i kveld er ørnen i tallhumør.
+
+– Et tall er harmonisk, sier den, – når det kan deles på summen av sine egne sifre. Fortell meg om de harmoniske tallene, og jeg skal slippe deg inn.
+Oppgaven
+
+Et tall er harmonisk hvis det går opp når det deles på tverrsummen sin, altså summen av sifrene. 12 er for eksempel harmonisk, fordi 1 + 2 = 3 og 12 / 3 = 4 uten rest.
+
+Ørnen har en lang rekke gåter. Hver linje er et tallområde, skrevet fra-til, der både fra og til er med. Ingen tall er med i mer enn ett område.
+
+Ørnen vil vite to ting:
+
+    (R) Harmoniske tall: hvor mange harmoniske tall finnes det i alle områdene til sammen?
+    Det største primtallet: hva er det største harmoniske tallet i noen av områdene som har en tverrsum som er et primtall? Husk at 1 ikke er et primtall.
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <antall> <største>.
+Eksempel
+
+10-30
+100-111
+
+    I området 10-30 er 10, 12, 18, 20, 21, 24, 27 og 30 harmoniske – 8 tall.
+    I området 100-111 er 100, 102, 108, 110 og 111 harmoniske – 5 tall.
+
+Til sammen er det 13 harmoniske tall. Tverrsummen til 111 er 3, som er et primtall, og ingen større harmoniske tall i områdene har en tverrsum som er et primtall. 100 har tverrsum 1, som ikke regnes. Svaret ville da blitt 13 111.
+
+Hva er svaret på ørnens gåter?

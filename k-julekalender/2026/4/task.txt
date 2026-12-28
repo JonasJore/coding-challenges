@@ -1,0 +1,42 @@
+Trappene slipper deg av foran inngangen til Griffingtårnet. Men portrettet av Den trinne damen er tomt. Hun er visst på juleselskap i et maleri en etasje lenger ned og i rammen hennes står i stedet Ridder Callagal, den lille ridderen som hopper fra maleri til maleri i sin altfor store rustning. Han har voktet tårnet før, og han har ikke glemt hvordan. Ingen slipper forbi ham uten å vise mot og sverdet til Godrik Griffing lar seg uansett bare vekke av noen som har vist mot.
+
+– Ha! roper han og trekker sverdet sitt. – Du vil inn? Da skal du duellere!
+
+Selv er han for opptatt med å falle av ponnien sin, så han har forhekset en treningsdukke til å ta seg av duelleringen. Dukken blir aldri trøtt. Hver runde kaster den neste trylleformel fra et fast repertoar, som gjentas om og om igjen, og hver formel endrer viljestyrken din etter sin egen regel.
+
+– Duellér i en trillion runder, sier Ridder Callagal, – og fortell meg hvor mye viljestyrke du har igjen!
+
+Å duellere seg gjennom alle rundene rekker du ikke før jul. Men dukken gjør alltid nøyaktig det samme, og da må den før eller siden begynne å gjenta seg.
+Oppgaven
+
+Duelloppsettet starter med tre innstillinger; modulus M, startverdien for viljestyrken og antall runder - etterfulgt av repertoaret: én trylleformel per linje, som to heltall a b. Formlene er nummerert fra 0 i den rekkefølgen de står.
+
+Viljestyrken er alltid et heltall mellom 0 og M - 1. Rundene er også nummerert fra 0. Med L formler i repertoaret bruker runde i formel nummer i mod L, og formelen (a, b) setter:
+
+viljestyrke = (viljestyrke * a + b) mod M
+
+Tilstanden før en runde er viljestyrken sammen med nummeret på formelen som skal kastes. Før eller siden dukker en tilstand opp for andre gang, og derfra gjentar duellen seg for alltid. Legg merke til at duellen ikke nødvendigvis gjentar seg helt fra starten av. Det kan komme noen runder før syklusen begynner.
+
+Ridder Callagal vil ha to tall:
+
+    (G) Viljestyrken din etter alle rundene.
+    Perioden: hvor mange runder er det i syklusen? Altså antall runder fra en tilstand dukker opp til den samme tilstanden dukker opp igjen.
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <viljestyrke> <periode>.
+Eksempel
+
+M = 10
+start = 1
+runder = 10
+
+1 1
+4 0
+
+Her er det to formler: formel 0 legger til 1, og formel 1 ganger med 4; begge modulo 10. Tilstandene før hver runde blir:
+Runde 	0 	1 	2 	3 	4 	5 	6 	7 	8 	9 	10
+Viljestyrke 	1 	2 	8 	9 	6 	7 	8 	9 	6 	7 	8
+Formel 	0 	1 	0 	1 	0 	1 	0 	1 	0 	1 	0
+
+Tilstanden (8, formel 0) dukker opp første gang før runde 2, og igjen før runde 6. Syklusen har altså en periode på 4, mens de to første rundene aldri kommer tilbake. Etter 10 runder er viljestyrken 8, og svaret ville blitt 8 4.
+
+Hva er svaret for duellen med Ridder Callagals treningsdukke?

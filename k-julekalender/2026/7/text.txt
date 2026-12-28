@@ -1,0 +1,29 @@
+Griffings sverd gløder igjen, og det er Håsblås' tur. Oppholdsrommet deres ligger lunt inntil kjøkkenene, og Helga Håsblås' beger har alltid stått på en hylle over de store ovnene og holdt ilden i gang. Men nå er hylla tom. Ilden holder på å slukne, og hundre husnisser er i stille panikk.
+
+Der begeret pleide å stå, ligger en krøllete lapp skrevet med vaklende sølvblekk:
+
+    Altfor hett her inne! Flytter det ned der det er kjølig. – G.
+
+Ingen av husnissene vil vedkjenne seg lappen. Men de vet at begeret alltid ble varmest når kjøkkenet hadde det travlest. For å forstå hvor hett det egentlig ble, studerer du dagens kjøkkenplan. Hver rett legger beslag på en ovn i et visst tidsrom.
+Oppgaven
+
+Hver linje i kjøkkenplanen er en rett og tidsrommet den står i ovnen, skrevet start-slutt. Tidene er oppgitt i minutter fra kjøkkenet åpnet. En rett står i ovnen fra og med start-minuttet og frem til, men ikke med, slutt-minuttet. En rett som slutter i minutt 5 og en som starter i minutt 5, overlapper altså ikke; husnissene tar den ene ut i samme øyeblikk som de setter den andre inn. Hver rett har sin egen ovn, og den samme retten kan stå på planen flere ganger.
+
+Husnissene trenger to tall:
+
+    (H) Travleste øyeblikk: hva er det høyeste antallet retter som står i ovnene samtidig?
+    Travle minutter: hvor mange minutter står det minst én rett i en ovn?
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <flest samtidig> <travle minutter>.
+Eksempel
+
+Sirupsterte 0-3
+Gresskarpai 2-5
+Pepperkaker 5-6
+
+    I minutt 2 står både sirupsterten og gresskarpaien i ovnen, så det travleste øyeblikket har 2 retter. Pepperkakene settes inn i minutt 5, akkurat idet gresskarpaien tas ut, så de to overlapper ikke.
+    Det står en rett i ovnen i hvert minutt fra og med minutt 0 til og med minutt 5, altså 6 travle minutter.
+
+Svaret ville da blitt 2 6.
+
+Hva er svaret for dagens kjøkkenplan?

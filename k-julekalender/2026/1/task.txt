@@ -1,0 +1,46 @@
+Det er første desember, og noe er galt på Galtvort. Elevene sildrer inn i en Storsal som har blitt kald og fargeløs: det fortryllede taket er flatt og skifergrått, og de svevende lysene blafrer som trøtte ildfluer. Professor McSnurp hever hånden for å få stillhet.
+
+– Én gang hvert hundreår må Julefortryllelsen fornyes, forklarer hun. Og i år er det tid. Men de fire grunnleggernes relikvier, som holder fortryllelsen på plass, har sovnet. Og ingen vet lenger hvor de er. Inntil de er funnet og vekket, vil Galtvort bare bli kaldere.
+
+Som om ikke det var nok, har husbøkene begynt å blekne. Der det før sto hvilket hus hver elev de siste hundre årene hørte til, er sidene nå blanke. Og et hus er ikke et hus uten elevene sine. Lysene over langbordene vil ikke tennes før husene er fulle igjen. Heldigvis har Sorteringshatten et godt minne, men den har blitt forkjølet i trekken og får ikke frem mer enn noen hese stikkord om hver elev den har sortert. Professor McSnurp har brukt hele natten på å notere alt den mumlet, men sorteringen må noen andre ta seg av.
+
+– Før vi gjør noe som helst annet, sier hun og rekker deg notatene sine, skal vi få lys i Storsalen.
+Husene
+
+Hver egenskap hatten mumler, hører til nøyaktig ett av de fire husene:
+Griffing 	Håsblås 	Ravnklo 	Smygard
+modig 	lojal 	klok 	ambisiøs
+dristig 	tålmodig 	vittig 	listig
+ridderlig 	rettferdig 	lærevillig 	stolt
+Slik sorterer hatten
+
+Hver linje i notatene er én elev: navnet, et kolon, og egenskapene hatten mumlet, separert med komma. Den samme egenskapen kan dukke opp flere ganger, og da teller den flere ganger. Noen elever har også hvisket et ønske til hatten, notert som (ønsker: <hus>) på slutten av linjen.
+
+    Eleven havner i huset med flest egenskaper.
+    Står flere hus likt på topp, lytter hatten til elevens ønske - men bare dersom det ønskede huset er ett av husene som står likt.
+    Står flere hus likt og eleven ikke har et ønske som kan brukes, blir det hattestopp: hatten klarer ikke å bestemme seg, og eleven blir stående igjen på krakken.
+
+Et ønske har ingen betydning når ett hus har flest egenskaper alene.
+
+Svaret er antall elever sortert inn i hvert hus, i rekkefølgen Griffing, Håsblås, Ravnklo, Smygard, etterfulgt av antall hattestopp - alle separert med ett mellomrom.
+Eksempel
+
+Cordelia Ugleberg: modig, klok, lojal, klok
+Cassius Sølvslange: listig, ambisiøs, modig (ønsker: Griffing)
+Isolde Blekkhorn: lojal, klok (ønsker: Ravnklo)
+Barnabas Kjeletopp: modig, listig
+Philomena Froskelund: tålmodig, rettferdig, vittig
+Octavius Tåkeslott: dristig, stolt, lærevillig (ønsker: Håsblås)
+Torvald Dragehjelm: ridderlig, dristig
+
+    Cordelia har to egenskaper fra Ravnklo og havner der.
+    Cassius har to fra Smygard og én fra Griffing. Smygard vinner alene, så ønsket om Griffing hjelper ikke.
+    Isolde står likt mellom Håsblås og Ravnklo, og ønsker seg Ravnklo. Det er et av husene som står likt, så hun havner i Ravnklo.
+    Barnabas står likt mellom Griffing og Smygard, og har ikke noe ønske: hattestopp.
+    Philomena havner i Håsblås.
+    Octavius står likt mellom Griffing, Ravnklo og Smygard, men ønsker seg Håsblås. Det er ikke ett av husene som står likt: hattestopp.
+    Torvald havner i Griffing.
+
+Griffing får 1 elev, Håsblås 1, Ravnklo 2 og Smygard 1, og det blir 2 hattestopp. Svaret ville da blitt 1 1 2 1 2.
+
+Hvordan fordeler de siste hundre årenes elever seg på husene?

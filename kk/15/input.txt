@@ -1,0 +1,984 @@
+Gåte 1
+Astronomistudenten sitter ved siden av ravneeieren.
+Paddeeieren sitter i bås 3.
+Alkymistudenten sitter ikke i samme bås som kaffedrikkeren.
+Katteeieren sitter rett til venstre for paddeeieren.
+Alkymistudenten sitter i bås 6.
+Tedrikkeren sitter et sted til venstre for runestudenten.
+Astronomistudenten sitter et sted til venstre for kakaodrikkeren.
+Rotteeieren sitter i samme bås som melkedrikkeren.
+Eliksirstudenten sitter rett til venstre for salamandereieren.
+Runestudenten sitter ikke i bås 4.
+Rotteeieren sitter ved siden av ravneeieren.
+Astronomistudenten sitter et sted til venstre for kaffedrikkeren.
+Formelstudenten sitter et sted til venstre for tedrikkeren.
+Smørøldrikkeren sitter ikke i samme bås som paddeeieren.
+
+Gåte 2
+Formelstudenten sitter ved siden av tedrikkeren.
+Astronomistudenten sitter et sted til venstre for salamandereieren.
+Salamandereieren sitter ikke i bås 3.
+Rotteeieren sitter i bås 6.
+Smørøldrikkeren sitter ikke i bås 2.
+Smørøldrikkeren sitter ved siden av melkedrikkeren.
+Katteeieren sitter i samme bås som eliksirstudenten.
+Smørøldrikkeren sitter et sted til venstre for formelstudenten.
+Paddeeieren sitter ved siden av kakaodrikkeren.
+Talmagistudenten sitter ved siden av salamandereieren.
+Salamandereieren sitter i samme bås som alkymistudenten.
+Talmagistudenten sitter ved siden av runestudenten.
+Kaffedrikkeren sitter rett til venstre for ugleeieren.
+Astronomistudenten sitter ved siden av alkymistudenten.
+
+Gåte 3
+Talmagistudenten sitter i samme bås som rotteeieren.
+Formelstudenten sitter rett til venstre for paddeeieren.
+Ravneeieren sitter ved siden av kaffedrikkeren.
+Formelstudenten sitter rett til venstre for gresskarsaftdrikkeren.
+Ugleeieren sitter ikke i samme bås som astronomistudenten.
+Tedrikkeren sitter i bås 3.
+Melkedrikkeren sitter et sted til venstre for talmagistudenten.
+Katteeieren sitter i samme bås som kaffedrikkeren.
+Formelstudenten sitter et sted til venstre for astronomistudenten.
+Melkedrikkeren sitter ikke i bås 5.
+Eliksirstudenten sitter i samme bås som paddeeieren.
+Kaffedrikkeren sitter et sted til venstre for runestudenten.
+Ugleeieren sitter ved siden av smørøldrikkeren.
+Alkymistudenten sitter et sted til venstre for salamandereieren.
+
+Gåte 4
+Salamandereieren sitter et sted til venstre for ravneeieren.
+Alkymistudenten sitter rett til venstre for runestudenten.
+Kakaodrikkeren sitter ikke i bås 1.
+Salamandereieren sitter i samme bås som eliksirstudenten.
+Smørøldrikkeren sitter ved siden av melkedrikkeren.
+Kaffedrikkeren sitter ved siden av talmagistudenten.
+Rotteeieren sitter i samme bås som melkedrikkeren.
+Smørøldrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Rotteeieren sitter i samme bås som alkymistudenten.
+Formelstudenten sitter ikke i samme bås som gresskarsaftdrikkeren.
+Kaffedrikkeren sitter ikke i samme bås som paddeeieren.
+Talmagistudenten sitter rett til venstre for katteeieren.
+Kakaodrikkeren sitter i samme bås som talmagistudenten.
+Eliksirstudenten sitter ved siden av katteeieren.
+
+Gåte 5
+Salamandereieren sitter ved siden av katteeieren.
+Gresskarsaftdrikkeren sitter ikke i samme bås som rotteeieren.
+Kaffedrikkeren sitter rett til venstre for ugleeieren.
+Melkedrikkeren sitter rett til venstre for ravneeieren.
+Runestudenten sitter rett til venstre for ravneeieren.
+Gresskarsaftdrikkeren sitter rett til venstre for eliksirstudenten.
+Rotteeieren sitter ikke i bås 5.
+Salamandereieren sitter ikke i samme bås som eliksirstudenten.
+Formelstudenten sitter ved siden av rotteeieren.
+Talmagistudenten sitter i samme bås som tedrikkeren.
+Formelstudenten sitter i samme bås som smørøldrikkeren.
+Katteeieren sitter ved siden av melkedrikkeren.
+Runestudenten sitter ikke i bås 3.
+Astronomistudenten sitter rett til venstre for tedrikkeren.
+
+Gåte 6
+Formelstudenten sitter et sted til venstre for talmagistudenten.
+Runestudenten sitter i samme bås som rotteeieren.
+Eliksirstudenten sitter ved siden av salamandereieren.
+Kakaodrikkeren sitter ved siden av melkedrikkeren.
+Ravneeieren sitter i samme bås som talmagistudenten.
+Smørøldrikkeren sitter i bås 1.
+Kaffedrikkeren sitter ikke i samme bås som katteeieren.
+Runestudenten sitter ved siden av formelstudenten.
+Runestudenten sitter i bås 3.
+Kakaodrikkeren sitter et sted til venstre for gresskarsaftdrikkeren.
+Ugleeieren sitter ved siden av formelstudenten.
+Kakaodrikkeren sitter i samme bås som salamandereieren.
+Eliksirstudenten sitter i bås 5.
+Alkymistudenten sitter ved siden av eliksirstudenten.
+Eliksirstudenten sitter et sted til venstre for tedrikkeren.
+
+Gåte 7
+Rotteeieren sitter et sted til venstre for katteeieren.
+Ugleeieren sitter i samme bås som astronomistudenten.
+Katteeieren sitter i samme bås som formelstudenten.
+Katteeieren sitter i samme bås som smørøldrikkeren.
+Eliksirstudenten sitter et sted til venstre for smørøldrikkeren.
+Eliksirstudenten sitter i samme bås som paddeeieren.
+Katteeieren sitter et sted til venstre for tedrikkeren.
+Talmagistudenten sitter ved siden av melkedrikkeren.
+Salamandereieren sitter ikke i samme bås som kaffedrikkeren.
+Salamandereieren sitter i bås 1.
+Kaffedrikkeren sitter ikke i samme bås som talmagistudenten.
+Kakaodrikkeren sitter i samme bås som astronomistudenten.
+Talmagistudenten sitter rett til venstre for ugleeieren.
+Salamandereieren sitter ikke i samme bås som alkymistudenten.
+
+Gåte 8
+Runestudenten sitter i samme bås som rotteeieren.
+Gresskarsaftdrikkeren sitter i bås 5.
+Katteeieren sitter ved siden av kakaodrikkeren.
+Katteeieren sitter et sted til venstre for kakaodrikkeren.
+Salamandereieren sitter ved siden av astronomistudenten.
+Paddeeieren sitter rett til venstre for rotteeieren.
+Kakaodrikkeren sitter i samme bås som ravneeieren.
+Melkedrikkeren sitter i samme bås som eliksirstudenten.
+Astronomistudenten sitter i samme bås som tedrikkeren.
+Formelstudenten sitter ikke i samme bås som gresskarsaftdrikkeren.
+Ravneeieren sitter ikke i samme bås som formelstudenten.
+Rotteeieren sitter i bås 3.
+Smørøldrikkeren sitter ved siden av talmagistudenten.
+
+Gåte 9
+Formelstudenten sitter i samme bås som smørøldrikkeren.
+Formelstudenten sitter ikke i samme bås som salamandereieren.
+Ugleeieren sitter i samme bås som talmagistudenten.
+Runestudenten sitter i samme bås som ravneeieren.
+Talmagistudenten sitter i samme bås som kakaodrikkeren.
+Tedrikkeren sitter i samme bås som eliksirstudenten.
+Gresskarsaftdrikkeren sitter et sted til venstre for katteeieren.
+Eliksirstudenten sitter rett til venstre for kakaodrikkeren.
+Rotteeieren sitter et sted til venstre for formelstudenten.
+Katteeieren sitter i bås 3.
+Ugleeieren sitter i bås 5.
+Rotteeieren sitter i samme bås som alkymistudenten.
+Kaffedrikkeren sitter rett til venstre for runestudenten.
+Paddeeieren sitter et sted til venstre for salamandereieren.
+
+Gåte 10
+Rotteeieren sitter i samme bås som astronomistudenten.
+Paddeeieren sitter rett til venstre for runestudenten.
+Smørøldrikkeren sitter i bås 4.
+Tedrikkeren sitter et sted til venstre for kaffedrikkeren.
+Kaffedrikkeren sitter et sted til venstre for melkedrikkeren.
+Salamandereieren sitter ved siden av paddeeieren.
+Kakaodrikkeren sitter i bås 3.
+Astronomistudenten sitter ved siden av ravneeieren.
+Alkymistudenten sitter et sted til venstre for smørøldrikkeren.
+Gresskarsaftdrikkeren sitter ved siden av katteeieren.
+Gresskarsaftdrikkeren sitter rett til venstre for alkymistudenten.
+Rotteeieren sitter rett til venstre for paddeeieren.
+Talmagistudenten sitter rett til venstre for formelstudenten.
+
+Gåte 11
+Rotteeieren sitter ved siden av formelstudenten.
+Ravneeieren sitter rett til venstre for tedrikkeren.
+Ugleeieren sitter ved siden av katteeieren.
+Melkedrikkeren sitter i samme bås som eliksirstudenten.
+Kakaodrikkeren sitter ikke i samme bås som salamandereieren.
+Melkedrikkeren sitter et sted til venstre for tedrikkeren.
+Talmagistudenten sitter ikke i samme bås som salamandereieren.
+Tedrikkeren sitter ikke i samme bås som formelstudenten.
+Runestudenten sitter i samme bås som kakaodrikkeren.
+Astronomistudenten sitter rett til venstre for melkedrikkeren.
+Gresskarsaftdrikkeren sitter i samme bås som alkymistudenten.
+Eliksirstudenten sitter ikke i bås 4.
+Smørøldrikkeren sitter rett til venstre for kaffedrikkeren.
+Katteeieren sitter i samme bås som kaffedrikkeren.
+
+Gåte 12
+Rotteeieren sitter rett til venstre for salamandereieren.
+Gresskarsaftdrikkeren sitter et sted til venstre for astronomistudenten.
+Kaffedrikkeren sitter et sted til venstre for paddeeieren.
+Rotteeieren sitter i samme bås som talmagistudenten.
+Paddeeieren sitter et sted til venstre for kakaodrikkeren.
+Salamandereieren sitter i samme bås som smørøldrikkeren.
+Kaffedrikkeren sitter rett til venstre for ravneeieren.
+Formelstudenten sitter i samme bås som paddeeieren.
+Melkedrikkeren sitter i samme bås som eliksirstudenten.
+Kakaodrikkeren sitter ikke i samme bås som katteeieren.
+Tedrikkeren sitter i bås 3.
+Gresskarsaftdrikkeren sitter ved siden av astronomistudenten.
+Tedrikkeren sitter ved siden av alkymistudenten.
+Paddeeieren sitter ikke i samme bås som gresskarsaftdrikkeren.
+
+Gåte 13
+Astronomistudenten sitter rett til venstre for talmagistudenten.
+Ugleeieren sitter i bås 5.
+Smørøldrikkeren sitter ved siden av rotteeieren.
+Katteeieren sitter i samme bås som melkedrikkeren.
+Smørøldrikkeren sitter ikke i samme bås som runestudenten.
+Ugleeieren sitter rett til venstre for salamandereieren.
+Paddeeieren sitter ikke i samme bås som astronomistudenten.
+Eliksirstudenten sitter i samme bås som salamandereieren.
+Talmagistudenten sitter ved siden av smørøldrikkeren.
+Ugleeieren sitter rett til venstre for tedrikkeren.
+Katteeieren sitter rett til venstre for gresskarsaftdrikkeren.
+Kakaodrikkeren sitter ikke i samme bås som ugleeieren.
+Runestudenten sitter ved siden av tedrikkeren.
+Astronomistudenten sitter ved siden av rotteeieren.
+Katteeieren sitter rett til venstre for ravneeieren.
+Formelstudenten sitter ikke i samme bås som melkedrikkeren.
+
+Gåte 14
+Katteeieren sitter i bås 4.
+Talmagistudenten sitter ved siden av smørøldrikkeren.
+Formelstudenten sitter ikke i samme bås som smørøldrikkeren.
+Gresskarsaftdrikkeren sitter et sted til venstre for ravneeieren.
+Kaffedrikkeren sitter i bås 6.
+Eliksirstudenten sitter rett til venstre for tedrikkeren.
+Paddeeieren sitter ved siden av tedrikkeren.
+Runestudenten sitter ved siden av ravneeieren.
+Astronomistudenten sitter i samme bås som paddeeieren.
+Melkedrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Ugleeieren sitter i samme bås som smørøldrikkeren.
+Runestudenten sitter ikke i samme bås som ugleeieren.
+Salamandereieren sitter et sted til venstre for melkedrikkeren.
+Eliksirstudenten sitter ved siden av rotteeieren.
+
+Gåte 15
+Kakaodrikkeren sitter ikke i samme bås som katteeieren.
+Ugleeieren sitter ved siden av rotteeieren.
+Smørøldrikkeren sitter ved siden av kakaodrikkeren.
+Runestudenten sitter i samme bås som melkedrikkeren.
+Alkymistudenten sitter ved siden av gresskarsaftdrikkeren.
+Ravneeieren sitter rett til venstre for kakaodrikkeren.
+Kaffedrikkeren sitter et sted til venstre for salamandereieren.
+Formelstudenten sitter et sted til venstre for talmagistudenten.
+Gresskarsaftdrikkeren sitter ikke i samme bås som rotteeieren.
+Eliksirstudenten sitter ved siden av katteeieren.
+Ugleeieren sitter i bås 4.
+Melkedrikkeren sitter et sted til venstre for kakaodrikkeren.
+Talmagistudenten sitter et sted til venstre for gresskarsaftdrikkeren.
+Kaffedrikkeren sitter ikke i samme bås som ravneeieren.
+Gresskarsaftdrikkeren sitter ved siden av salamandereieren.
+Paddeeieren sitter ved siden av kaffedrikkeren.
+
+Gåte 16
+Paddeeieren sitter i samme bås som kaffedrikkeren.
+Kaffedrikkeren sitter et sted til venstre for eliksirstudenten.
+Smørøldrikkeren sitter ikke i bås 1.
+Formelstudenten sitter i samme bås som melkedrikkeren.
+Kakaodrikkeren sitter et sted til venstre for katteeieren.
+Kaffedrikkeren sitter i bås 3.
+Alkymistudenten sitter ved siden av ugleeieren.
+Smørøldrikkeren sitter ved siden av tedrikkeren.
+Tedrikkeren sitter ved siden av talmagistudenten.
+Kakaodrikkeren sitter i samme bås som salamandereieren.
+Formelstudenten sitter i samme bås som katteeieren.
+Astronomistudenten sitter i samme bås som smørøldrikkeren.
+Salamandereieren sitter ikke i bås 1.
+Astronomistudenten sitter ikke i samme bås som ravneeieren.
+
+Gåte 17
+Gresskarsaftdrikkeren sitter et sted til venstre for eliksirstudenten.
+Smørøldrikkeren sitter i samme bås som alkymistudenten.
+Paddeeieren sitter ikke i samme bås som kakaodrikkeren.
+Kaffedrikkeren sitter et sted til venstre for ugleeieren.
+Melkedrikkeren sitter rett til venstre for formelstudenten.
+Astronomistudenten sitter i bås 4.
+Kaffedrikkeren sitter ikke i bås 2.
+Katteeieren sitter i samme bås som alkymistudenten.
+Salamandereieren sitter ved siden av runestudenten.
+Formelstudenten sitter ved siden av ravneeieren.
+Kakaodrikkeren sitter et sted til venstre for kaffedrikkeren.
+Melkedrikkeren sitter rett til venstre for gresskarsaftdrikkeren.
+Rotteeieren sitter i bås 6.
+
+Gåte 18
+Alkymistudenten sitter ved siden av astronomistudenten.
+Salamandereieren sitter ved siden av runestudenten.
+Paddeeieren sitter i bås 4.
+Eliksirstudenten sitter ved siden av talmagistudenten.
+Tedrikkeren sitter i samme bås som talmagistudenten.
+Smørøldrikkeren sitter i bås 5.
+Ugleeieren sitter ikke i bås 3.
+Ravneeieren sitter i samme bås som gresskarsaftdrikkeren.
+Melkedrikkeren sitter i samme bås som astronomistudenten.
+Paddeeieren sitter ved siden av talmagistudenten.
+Kaffedrikkeren sitter ved siden av rotteeieren.
+Kakaodrikkeren sitter i bås 2.
+Astronomistudenten sitter ved siden av smørøldrikkeren.
+Salamandereieren sitter ikke i bås 2.
+Astronomistudenten sitter et sted til venstre for smørøldrikkeren.
+
+Gåte 19
+Rotteeieren sitter i samme bås som kaffedrikkeren.
+Alkymistudenten sitter et sted til venstre for kaffedrikkeren.
+Smørøldrikkeren sitter ved siden av ugleeieren.
+Smørøldrikkeren sitter ikke i bås 3.
+Eliksirstudenten sitter i samme bås som ravneeieren.
+Talmagistudenten sitter ikke i samme bås som kaffedrikkeren.
+Katteeieren sitter ved siden av formelstudenten.
+Alkymistudenten sitter ved siden av kaffedrikkeren.
+Salamandereieren sitter i samme bås som melkedrikkeren.
+Ravneeieren sitter i bås 6.
+Melkedrikkeren sitter et sted til venstre for rotteeieren.
+Melkedrikkeren sitter i samme bås som runestudenten.
+Kakaodrikkeren sitter i bås 5.
+Formelstudenten sitter i samme bås som gresskarsaftdrikkeren.
+
+Gåte 20
+Melkedrikkeren sitter ikke i samme bås som talmagistudenten.
+Alkymistudenten sitter rett til venstre for melkedrikkeren.
+Melkedrikkeren sitter ved siden av salamandereieren.
+Kakaodrikkeren sitter et sted til venstre for smørøldrikkeren.
+Ugleeieren sitter rett til venstre for rotteeieren.
+Eliksirstudenten sitter ikke i samme bås som gresskarsaftdrikkeren.
+Astronomistudenten sitter et sted til venstre for rotteeieren.
+Paddeeieren sitter i samme bås som tedrikkeren.
+Eliksirstudenten sitter ved siden av rotteeieren.
+Katteeieren sitter i bås 5.
+Salamandereieren sitter ikke i samme bås som kakaodrikkeren.
+Talmagistudenten sitter et sted til venstre for kaffedrikkeren.
+Runestudenten sitter ved siden av salamandereieren.
+Talmagistudenten sitter rett til venstre for formelstudenten.
+
+Gåte 21
+Gresskarsaftdrikkeren sitter rett til venstre for kaffedrikkeren.
+Kakaodrikkeren sitter ikke i bås 1.
+Astronomistudenten sitter ikke i samme bås som katteeieren.
+Rotteeieren sitter ved siden av salamandereieren.
+Ugleeieren sitter et sted til venstre for gresskarsaftdrikkeren.
+Smørøldrikkeren sitter ved siden av kaffedrikkeren.
+Ravneeieren sitter i samme bås som gresskarsaftdrikkeren.
+Eliksirstudenten sitter i samme bås som rotteeieren.
+Ravneeieren sitter ikke i samme bås som astronomistudenten.
+Ugleeieren sitter i samme bås som formelstudenten.
+Kakaodrikkeren sitter et sted til venstre for runestudenten.
+Astronomistudenten sitter et sted til venstre for salamandereieren.
+Ugleeieren sitter ikke i samme bås som melkedrikkeren.
+Kaffedrikkeren sitter rett til venstre for paddeeieren.
+Astronomistudenten sitter ved siden av talmagistudenten.
+
+Gåte 22
+Eliksirstudenten sitter i samme bås som rotteeieren.
+Salamandereieren sitter rett til venstre for eliksirstudenten.
+Runestudenten sitter ved siden av gresskarsaftdrikkeren.
+Ravneeieren sitter i samme bås som tedrikkeren.
+Alkymistudenten sitter ikke i samme bås som paddeeieren.
+Alkymistudenten sitter i samme bås som smørøldrikkeren.
+Astronomistudenten sitter et sted til venstre for runestudenten.
+Katteeieren sitter rett til venstre for alkymistudenten.
+Tedrikkeren sitter ved siden av runestudenten.
+Kakaodrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Melkedrikkeren sitter rett til venstre for rotteeieren.
+Salamandereieren sitter ved siden av formelstudenten.
+Alkymistudenten sitter ikke i bås 6.
+
+Gåte 23
+Ugleeieren sitter rett til venstre for ravneeieren.
+Formelstudenten sitter et sted til venstre for gresskarsaftdrikkeren.
+Gresskarsaftdrikkeren sitter ikke i samme bås som eliksirstudenten.
+Kakaodrikkeren sitter i samme bås som astronomistudenten.
+Salamandereieren sitter et sted til venstre for kaffedrikkeren.
+Talmagistudenten sitter rett til venstre for alkymistudenten.
+Tedrikkeren sitter ved siden av rotteeieren.
+Melkedrikkeren sitter i samme bås som alkymistudenten.
+Astronomistudenten sitter ikke i samme bås som rotteeieren.
+Katteeieren sitter ved siden av alkymistudenten.
+Kakaodrikkeren sitter et sted til venstre for melkedrikkeren.
+Rotteeieren sitter ikke i samme bås som smørøldrikkeren.
+Smørøldrikkeren sitter ikke i samme bås som katteeieren.
+Salamandereieren sitter i bås 3.
+Katteeieren sitter ved siden av ugleeieren.
+
+Gåte 24
+Eliksirstudenten sitter i samme bås som ugleeieren.
+Smørøldrikkeren sitter i bås 1.
+Formelstudenten sitter et sted til venstre for rotteeieren.
+Kaffedrikkeren sitter rett til venstre for kakaodrikkeren.
+Eliksirstudenten sitter ved siden av smørøldrikkeren.
+Salamandereieren sitter rett til venstre for ravneeieren.
+Astronomistudenten sitter i samme bås som ravneeieren.
+Gresskarsaftdrikkeren sitter ved siden av talmagistudenten.
+Katteeieren sitter i samme bås som talmagistudenten.
+Tedrikkeren sitter i samme bås som alkymistudenten.
+Alkymistudenten sitter ved siden av katteeieren.
+Tedrikkeren sitter et sted til venstre for astronomistudenten.
+Salamandereieren sitter ikke i bås 4.
+
+Gåte 25
+Gresskarsaftdrikkeren sitter et sted til venstre for smørøldrikkeren.
+Astronomistudenten sitter et sted til venstre for ravneeieren.
+Paddeeieren sitter ved siden av alkymistudenten.
+Paddeeieren sitter et sted til venstre for katteeieren.
+Salamandereieren sitter ikke i bås 4.
+Ravneeieren sitter i samme bås som kakaodrikkeren.
+Kaffedrikkeren sitter ved siden av astronomistudenten.
+Ugleeieren sitter rett til venstre for smørøldrikkeren.
+Kakaodrikkeren sitter et sted til venstre for eliksirstudenten.
+Formelstudenten sitter ved siden av eliksirstudenten.
+Kaffedrikkeren sitter ikke i bås 3.
+Kaffedrikkeren sitter ved siden av katteeieren.
+Smørøldrikkeren sitter et sted til venstre for eliksirstudenten.
+Gresskarsaftdrikkeren sitter rett til venstre for runestudenten.
+Melkedrikkeren sitter i samme bås som astronomistudenten.
+
+Gåte 26
+Tedrikkeren sitter ved siden av talmagistudenten.
+Gresskarsaftdrikkeren sitter ikke i samme bås som ravneeieren.
+Talmagistudenten sitter i samme bås som kaffedrikkeren.
+Kaffedrikkeren sitter rett til venstre for paddeeieren.
+Kakaodrikkeren sitter rett til venstre for gresskarsaftdrikkeren.
+Alkymistudenten sitter ved siden av eliksirstudenten.
+Smørøldrikkeren sitter i samme bås som rotteeieren.
+Kakaodrikkeren sitter ved siden av eliksirstudenten.
+Salamandereieren sitter rett til venstre for astronomistudenten.
+Paddeeieren sitter et sted til venstre for ugleeieren.
+Paddeeieren sitter et sted til venstre for ravneeieren.
+Talmagistudenten sitter ved siden av formelstudenten.
+Smørøldrikkeren sitter i samme bås som astronomistudenten.
+Melkedrikkeren sitter i samme bås som alkymistudenten.
+
+Gåte 27
+Runestudenten sitter i samme bås som ugleeieren.
+Formelstudenten sitter i bås 3.
+Katteeieren sitter ved siden av talmagistudenten.
+Kakaodrikkeren sitter ved siden av alkymistudenten.
+Astronomistudenten sitter ikke i samme bås som katteeieren.
+Smørøldrikkeren sitter ikke i samme bås som astronomistudenten.
+Talmagistudenten sitter ikke i samme bås som rotteeieren.
+Kaffedrikkeren sitter i bås 4.
+Ugleeieren sitter ved siden av kaffedrikkeren.
+Alkymistudenten sitter ikke i samme bås som tedrikkeren.
+Alkymistudenten sitter ved siden av salamandereieren.
+Ugleeieren sitter et sted til venstre for smørøldrikkeren.
+Talmagistudenten sitter rett til venstre for gresskarsaftdrikkeren.
+Ravneeieren sitter rett til venstre for katteeieren.
+Salamandereieren sitter et sted til venstre for kakaodrikkeren.
+
+Gåte 28
+Rotteeieren sitter i samme bås som melkedrikkeren.
+Ugleeieren sitter i samme bås som kakaodrikkeren.
+Astronomistudenten sitter ved siden av paddeeieren.
+Gresskarsaftdrikkeren sitter rett til venstre for smørøldrikkeren.
+Paddeeieren sitter ved siden av salamandereieren.
+Eliksirstudenten sitter i samme bås som smørøldrikkeren.
+Ravneeieren sitter i bås 5.
+Alkymistudenten sitter ikke i samme bås som kaffedrikkeren.
+Talmagistudenten sitter rett til venstre for katteeieren.
+Alkymistudenten sitter rett til venstre for salamandereieren.
+Astronomistudenten sitter ved siden av formelstudenten.
+Smørøldrikkeren sitter ved siden av salamandereieren.
+Astronomistudenten sitter ved siden av ugleeieren.
+
+Gåte 29
+Paddeeieren sitter i samme bås som runestudenten.
+Kakaodrikkeren sitter i samme bås som runestudenten.
+Alkymistudenten sitter i samme bås som ravneeieren.
+Gresskarsaftdrikkeren sitter i bås 6.
+Rotteeieren sitter i bås 4.
+Formelstudenten sitter ved siden av alkymistudenten.
+Eliksirstudenten sitter ved siden av astronomistudenten.
+Smørøldrikkeren sitter ved siden av alkymistudenten.
+Runestudenten sitter rett til venstre for tedrikkeren.
+Melkedrikkeren sitter ikke i bås 1.
+Eliksirstudenten sitter i bås 6.
+Salamandereieren sitter ved siden av katteeieren.
+Eliksirstudenten sitter ved siden av katteeieren.
+Smørøldrikkeren sitter ved siden av runestudenten.
+
+Gåte 30
+Runestudenten sitter ved siden av paddeeieren.
+Ravneeieren sitter ikke i samme bås som talmagistudenten.
+Tedrikkeren sitter ved siden av runestudenten.
+Runestudenten sitter ikke i samme bås som kaffedrikkeren.
+Smørøldrikkeren sitter ved siden av rotteeieren.
+Astronomistudenten sitter i bås 3.
+Eliksirstudenten sitter ved siden av salamandereieren.
+Formelstudenten sitter et sted til venstre for ravneeieren.
+Ravneeieren sitter ikke i samme bås som melkedrikkeren.
+Kakaodrikkeren sitter rett til venstre for smørøldrikkeren.
+Alkymistudenten sitter rett til venstre for paddeeieren.
+Katteeieren sitter i bås 3.
+Rotteeieren sitter rett til venstre for talmagistudenten.
+Ugleeieren sitter ikke i samme bås som smørøldrikkeren.
+Gresskarsaftdrikkeren sitter et sted til venstre for kaffedrikkeren.
+
+Gåte 31
+Alkymistudenten sitter i samme bås som melkedrikkeren.
+Ugleeieren sitter ved siden av astronomistudenten.
+Paddeeieren sitter et sted til venstre for formelstudenten.
+Ravneeieren sitter et sted til venstre for ugleeieren.
+Gresskarsaftdrikkeren sitter i samme bås som katteeieren.
+Katteeieren sitter ved siden av salamandereieren.
+Kaffedrikkeren sitter ikke i samme bås som eliksirstudenten.
+Smørøldrikkeren sitter i bås 3.
+Astronomistudenten sitter i samme bås som smørøldrikkeren.
+Gresskarsaftdrikkeren sitter i bås 1.
+Gresskarsaftdrikkeren sitter et sted til venstre for eliksirstudenten.
+Salamandereieren sitter i samme bås som kaffedrikkeren.
+Kakaodrikkeren sitter i bås 4.
+Talmagistudenten sitter ikke i bås 2.
+
+Gåte 32
+Kaffedrikkeren sitter et sted til venstre for paddeeieren.
+Ravneeieren sitter ikke i samme bås som eliksirstudenten.
+Tedrikkeren sitter i samme bås som talmagistudenten.
+Kakaodrikkeren sitter ved siden av astronomistudenten.
+Ugleeieren sitter et sted til venstre for smørøldrikkeren.
+Salamandereieren sitter et sted til venstre for smørøldrikkeren.
+Smørøldrikkeren sitter ved siden av ugleeieren.
+Kaffedrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Salamandereieren sitter i samme bås som gresskarsaftdrikkeren.
+Runestudenten sitter i samme bås som rotteeieren.
+Astronomistudenten sitter ved siden av kaffedrikkeren.
+Melkedrikkeren sitter i samme bås som astronomistudenten.
+Kaffedrikkeren sitter ikke i bås 2.
+Formelstudenten sitter ved siden av runestudenten.
+Kakaodrikkeren sitter i samme bås som ravneeieren.
+
+Gåte 33
+Katteeieren sitter et sted til venstre for salamandereieren.
+Smørøldrikkeren sitter i samme bås som salamandereieren.
+Ravneeieren sitter i samme bås som talmagistudenten.
+Tedrikkeren sitter ikke i bås 1.
+Eliksirstudenten sitter ikke i bås 2.
+Kaffedrikkeren sitter i bås 2.
+Rotteeieren sitter ikke i samme bås som alkymistudenten.
+Ravneeieren sitter ikke i bås 2.
+Salamandereieren sitter ved siden av formelstudenten.
+Tedrikkeren sitter et sted til venstre for runestudenten.
+Katteeieren sitter rett til venstre for kakaodrikkeren.
+Paddeeieren sitter i samme bås som kakaodrikkeren.
+Katteeieren sitter i samme bås som gresskarsaftdrikkeren.
+Astronomistudenten sitter i bås 3.
+Astronomistudenten sitter rett til venstre for kakaodrikkeren.
+
+Gåte 34
+Talmagistudenten sitter et sted til venstre for ravneeieren.
+Smørøldrikkeren sitter ved siden av ugleeieren.
+Melkedrikkeren sitter ikke i bås 5.
+Rotteeieren sitter i samme bås som kakaodrikkeren.
+Talmagistudenten sitter i bås 3.
+Kaffedrikkeren sitter ved siden av eliksirstudenten.
+Eliksirstudenten sitter i samme bås som katteeieren.
+Alkymistudenten sitter i bås 4.
+Tedrikkeren sitter i bås 2.
+Tedrikkeren sitter rett til venstre for gresskarsaftdrikkeren.
+Astronomistudenten sitter i bås 1.
+Talmagistudenten sitter et sted til venstre for kakaodrikkeren.
+Paddeeieren sitter i samme bås som runestudenten.
+
+Gåte 35
+Smørøldrikkeren sitter i samme bås som rotteeieren.
+Runestudenten sitter i samme bås som kaffedrikkeren.
+Formelstudenten sitter ikke i bås 1.
+Alkymistudenten sitter i samme bås som tedrikkeren.
+Talmagistudenten sitter i bås 5.
+Smørøldrikkeren sitter et sted til venstre for ugleeieren.
+Melkedrikkeren sitter et sted til venstre for kaffedrikkeren.
+Smørøldrikkeren sitter rett til venstre for kakaodrikkeren.
+Paddeeieren sitter i samme bås som alkymistudenten.
+Melkedrikkeren sitter rett til venstre for rotteeieren.
+Melkedrikkeren sitter i samme bås som astronomistudenten.
+Salamandereieren sitter rett til venstre for tedrikkeren.
+Talmagistudenten sitter et sted til venstre for ravneeieren.
+Gresskarsaftdrikkeren sitter ikke i samme bås som ugleeieren.
+
+Gåte 36
+Alkymistudenten sitter i samme bås som ravneeieren.
+Rotteeieren sitter ved siden av melkedrikkeren.
+Tedrikkeren sitter i samme bås som salamandereieren.
+Tedrikkeren sitter et sted til venstre for smørøldrikkeren.
+Talmagistudenten sitter et sted til venstre for kaffedrikkeren.
+Paddeeieren sitter i samme bås som gresskarsaftdrikkeren.
+Paddeeieren sitter i bås 1.
+Kaffedrikkeren sitter ved siden av tedrikkeren.
+Alkymistudenten sitter ved siden av paddeeieren.
+Katteeieren sitter rett til venstre for astronomistudenten.
+Eliksirstudenten sitter i bås 1.
+Formelstudenten sitter ved siden av alkymistudenten.
+
+Gåte 37
+Salamandereieren sitter ikke i samme bås som runestudenten.
+Katteeieren sitter rett til venstre for formelstudenten.
+Kakaodrikkeren sitter rett til venstre for astronomistudenten.
+Kaffedrikkeren sitter ved siden av eliksirstudenten.
+Ugleeieren sitter i samme bås som melkedrikkeren.
+Formelstudenten sitter rett til venstre for gresskarsaftdrikkeren.
+Kaffedrikkeren sitter i samme bås som paddeeieren.
+Eliksirstudenten sitter ved siden av talmagistudenten.
+Rotteeieren sitter et sted til venstre for eliksirstudenten.
+Alkymistudenten sitter rett til venstre for talmagistudenten.
+Runestudenten sitter i bås 6.
+Ugleeieren sitter ved siden av tedrikkeren.
+
+Gåte 38
+Ravneeieren sitter ikke i bås 1.
+Formelstudenten sitter ikke i samme bås som ugleeieren.
+Ugleeieren sitter ved siden av paddeeieren.
+Melkedrikkeren sitter ikke i samme bås som astronomistudenten.
+Astronomistudenten sitter ikke i samme bås som gresskarsaftdrikkeren.
+Gresskarsaftdrikkeren sitter ikke i bås 3.
+Katteeieren sitter rett til venstre for eliksirstudenten.
+Alkymistudenten sitter i samme bås som smørøldrikkeren.
+Astronomistudenten sitter i samme bås som salamandereieren.
+Ugleeieren sitter ikke i bås 4.
+Formelstudenten sitter i samme bås som tedrikkeren.
+Paddeeieren sitter rett til venstre for tedrikkeren.
+Katteeieren sitter i samme bås som talmagistudenten.
+Kakaodrikkeren sitter ikke i samme bås som salamandereieren.
+Melkedrikkeren sitter rett til venstre for katteeieren.
+
+Gåte 39
+Tedrikkeren sitter rett til venstre for ravneeieren.
+Astronomistudenten sitter rett til venstre for eliksirstudenten.
+Smørøldrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Talmagistudenten sitter i samme bås som kaffedrikkeren.
+Salamandereieren sitter rett til venstre for kaffedrikkeren.
+Paddeeieren sitter ikke i samme bås som eliksirstudenten.
+Smørøldrikkeren sitter rett til venstre for kaffedrikkeren.
+Runestudenten sitter ved siden av talmagistudenten.
+Katteeieren sitter et sted til venstre for ravneeieren.
+Rotteeieren sitter i bås 1.
+Formelstudenten sitter ved siden av kakaodrikkeren.
+Ravneeieren sitter ikke i samme bås som eliksirstudenten.
+Paddeeieren sitter ved siden av astronomistudenten.
+
+Gåte 40
+Kakaodrikkeren sitter ikke i bås 4.
+Salamandereieren sitter ved siden av tedrikkeren.
+Alkymistudenten sitter ved siden av eliksirstudenten.
+Kaffedrikkeren sitter i samme bås som formelstudenten.
+Gresskarsaftdrikkeren sitter ikke i samme bås som runestudenten.
+Ravneeieren sitter i bås 1.
+Tedrikkeren sitter i samme bås som ugleeieren.
+Salamandereieren sitter rett til venstre for paddeeieren.
+Kakaodrikkeren sitter rett til venstre for runestudenten.
+Eliksirstudenten sitter ikke i bås 5.
+Tedrikkeren sitter i samme bås som alkymistudenten.
+Talmagistudenten sitter ved siden av runestudenten.
+Rotteeieren sitter ikke i samme bås som formelstudenten.
+Kaffedrikkeren sitter et sted til venstre for tedrikkeren.
+Melkedrikkeren sitter i samme bås som paddeeieren.
+Alkymistudenten sitter ved siden av smørøldrikkeren.
+Rotteeieren sitter ikke i bås 3.
+
+Gåte 41
+Salamandereieren sitter ved siden av ugleeieren.
+Katteeieren sitter i bås 1.
+Kaffedrikkeren sitter ikke i samme bås som katteeieren.
+Kaffedrikkeren sitter i samme bås som astronomistudenten.
+Salamandereieren sitter i samme bås som runestudenten.
+Tedrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Paddeeieren sitter ikke i samme bås som astronomistudenten.
+Runestudenten sitter i samme bås som gresskarsaftdrikkeren.
+Smørøldrikkeren sitter ved siden av ravneeieren.
+Melkedrikkeren sitter et sted til venstre for smørøldrikkeren.
+Formelstudenten sitter ved siden av melkedrikkeren.
+Ugleeieren sitter i samme bås som alkymistudenten.
+Formelstudenten sitter i samme bås som ravneeieren.
+Ugleeieren sitter ved siden av formelstudenten.
+Melkedrikkeren sitter et sted til venstre for gresskarsaftdrikkeren.
+Eliksirstudenten sitter ved siden av formelstudenten.
+
+Gåte 42
+Astronomistudenten sitter ved siden av smørøldrikkeren.
+Gresskarsaftdrikkeren sitter ikke i bås 2.
+Tedrikkeren sitter ved siden av ugleeieren.
+Formelstudenten sitter ved siden av runestudenten.
+Runestudenten sitter i samme bås som salamandereieren.
+Astronomistudenten sitter ikke i bås 3.
+Astronomistudenten sitter ved siden av runestudenten.
+Salamandereieren sitter ved siden av gresskarsaftdrikkeren.
+Paddeeieren sitter ikke i bås 4.
+Eliksirstudenten sitter ikke i samme bås som tedrikkeren.
+Katteeieren sitter ikke i samme bås som talmagistudenten.
+Smørøldrikkeren sitter ved siden av kaffedrikkeren.
+Katteeieren sitter ved siden av rotteeieren.
+Smørøldrikkeren sitter et sted til venstre for katteeieren.
+Astronomistudenten sitter rett til venstre for kakaodrikkeren.
+Astronomistudenten sitter ikke i samme bås som katteeieren.
+Eliksirstudenten sitter rett til venstre for katteeieren.
+
+Gåte 43
+Katteeieren sitter ikke i bås 6.
+Formelstudenten sitter ved siden av ugleeieren.
+Gresskarsaftdrikkeren sitter et sted til venstre for runestudenten.
+Ugleeieren sitter i bås 2.
+Ravneeieren sitter rett til venstre for kakaodrikkeren.
+Paddeeieren sitter rett til venstre for kaffedrikkeren.
+Talmagistudenten sitter ved siden av formelstudenten.
+Tedrikkeren sitter ved siden av astronomistudenten.
+Kakaodrikkeren sitter i samme bås som astronomistudenten.
+Rotteeieren sitter ikke i bås 1.
+Katteeieren sitter ved siden av eliksirstudenten.
+Smørøldrikkeren sitter i samme bås som talmagistudenten.
+Alkymistudenten sitter rett til venstre for paddeeieren.
+
+Gåte 44
+Alkymistudenten sitter i samme bås som rotteeieren.
+Tedrikkeren sitter rett til venstre for alkymistudenten.
+Paddeeieren sitter rett til venstre for eliksirstudenten.
+Tedrikkeren sitter et sted til venstre for ugleeieren.
+Runestudenten sitter et sted til venstre for melkedrikkeren.
+Salamandereieren sitter i samme bås som tedrikkeren.
+Kakaodrikkeren sitter rett til venstre for tedrikkeren.
+Runestudenten sitter i samme bås som smørøldrikkeren.
+Gresskarsaftdrikkeren sitter et sted til venstre for astronomistudenten.
+Formelstudenten sitter ved siden av ugleeieren.
+Astronomistudenten sitter ikke i bås 6.
+Runestudenten sitter ved siden av katteeieren.
+Kaffedrikkeren sitter rett til venstre for melkedrikkeren.
+
+Gåte 45
+Runestudenten sitter i bås 2.
+Kaffedrikkeren sitter et sted til venstre for rotteeieren.
+Katteeieren sitter ved siden av smørøldrikkeren.
+Eliksirstudenten sitter i samme bås som rotteeieren.
+Runestudenten sitter et sted til venstre for astronomistudenten.
+Tedrikkeren sitter et sted til venstre for rotteeieren.
+Tedrikkeren sitter i samme bås som ugleeieren.
+Runestudenten sitter ved siden av ravneeieren.
+Katteeieren sitter i samme bås som gresskarsaftdrikkeren.
+Astronomistudenten sitter ikke i samme bås som gresskarsaftdrikkeren.
+Talmagistudenten sitter i bås 5.
+Rotteeieren sitter et sted til venstre for alkymistudenten.
+Smørøldrikkeren sitter et sted til venstre for melkedrikkeren.
+Melkedrikkeren sitter et sted til venstre for salamandereieren.
+
+Gåte 46
+Astronomistudenten sitter ved siden av ugleeieren.
+Formelstudenten sitter i samme bås som kaffedrikkeren.
+Kaffedrikkeren sitter ved siden av talmagistudenten.
+Gresskarsaftdrikkeren sitter i bås 6.
+Katteeieren sitter i bås 5.
+Astronomistudenten sitter et sted til venstre for rotteeieren.
+Astronomistudenten sitter i bås 2.
+Tedrikkeren sitter ikke i samme bås som ugleeieren.
+Gresskarsaftdrikkeren sitter ikke i samme bås som alkymistudenten.
+Rotteeieren sitter rett til venstre for melkedrikkeren.
+Eliksirstudenten sitter i bås 5.
+Salamandereieren sitter et sted til venstre for smørøldrikkeren.
+Paddeeieren sitter i samme bås som formelstudenten.
+
+Gåte 47
+Salamandereieren sitter ikke i samme bås som formelstudenten.
+Tedrikkeren sitter rett til venstre for alkymistudenten.
+Eliksirstudenten sitter et sted til venstre for astronomistudenten.
+Ugleeieren sitter ved siden av melkedrikkeren.
+Paddeeieren sitter ved siden av kakaodrikkeren.
+Salamandereieren sitter ikke i samme bås som gresskarsaftdrikkeren.
+Alkymistudenten sitter rett til venstre for ravneeieren.
+Eliksirstudenten sitter rett til venstre for alkymistudenten.
+Runestudenten sitter ikke i samme bås som kaffedrikkeren.
+Paddeeieren sitter ved siden av ugleeieren.
+Rotteeieren sitter i samme bås som melkedrikkeren.
+Astronomistudenten sitter et sted til venstre for kaffedrikkeren.
+Paddeeieren sitter et sted til venstre for katteeieren.
+Formelstudenten sitter rett til venstre for runestudenten.
+Paddeeieren sitter ved siden av ravneeieren.
+
+Gåte 48
+Tedrikkeren sitter ikke i bås 6.
+Rotteeieren sitter rett til venstre for salamandereieren.
+Salamandereieren sitter rett til venstre for katteeieren.
+Talmagistudenten sitter et sted til venstre for paddeeieren.
+Talmagistudenten sitter rett til venstre for melkedrikkeren.
+Ravneeieren sitter i samme bås som kaffedrikkeren.
+Paddeeieren sitter ikke i bås 5.
+Astronomistudenten sitter ikke i samme bås som salamandereieren.
+Formelstudenten sitter ikke i bås 2.
+Paddeeieren sitter i samme bås som tedrikkeren.
+Gresskarsaftdrikkeren sitter rett til venstre for paddeeieren.
+Kakaodrikkeren sitter i bås 1.
+Alkymistudenten sitter ved siden av katteeieren.
+Paddeeieren sitter ved siden av eliksirstudenten.
+Alkymistudenten sitter ikke i bås 2.
+Astronomistudenten sitter et sted til venstre for eliksirstudenten.
+Ravneeieren sitter ikke i samme bås som formelstudenten.
+
+Gåte 49
+Salamandereieren sitter ved siden av alkymistudenten.
+Kakaodrikkeren sitter ikke i samme bås som runestudenten.
+Talmagistudenten sitter ved siden av astronomistudenten.
+Eliksirstudenten sitter ikke i bås 6.
+Kakaodrikkeren sitter et sted til venstre for eliksirstudenten.
+Rotteeieren sitter et sted til venstre for paddeeieren.
+Astronomistudenten sitter i samme bås som gresskarsaftdrikkeren.
+Salamandereieren sitter i samme bås som melkedrikkeren.
+Katteeieren sitter rett til venstre for tedrikkeren.
+Talmagistudenten sitter et sted til venstre for ugleeieren.
+Formelstudenten sitter ikke i samme bås som melkedrikkeren.
+Ravneeieren sitter rett til venstre for runestudenten.
+Talmagistudenten sitter i samme bås som kaffedrikkeren.
+Ravneeieren sitter i samme bås som talmagistudenten.
+Ugleeieren sitter ved siden av ravneeieren.
+
+Gåte 50
+Paddeeieren sitter rett til venstre for rotteeieren.
+Salamandereieren sitter i samme bås som tedrikkeren.
+Runestudenten sitter et sted til venstre for melkedrikkeren.
+Astronomistudenten sitter ved siden av ugleeieren.
+Runestudenten sitter i samme bås som rotteeieren.
+Kaffedrikkeren sitter ved siden av paddeeieren.
+Alkymistudenten sitter rett til venstre for astronomistudenten.
+Eliksirstudenten sitter rett til venstre for smørøldrikkeren.
+Paddeeieren sitter i samme bås som talmagistudenten.
+Ravneeieren sitter i bås 6.
+Kakaodrikkeren sitter et sted til venstre for alkymistudenten.
+Rotteeieren sitter i bås 5.
+
+Gåte 51
+Smørøldrikkeren sitter ved siden av alkymistudenten.
+Gresskarsaftdrikkeren sitter ved siden av salamandereieren.
+Kakaodrikkeren sitter i samme bås som rotteeieren.
+Eliksirstudenten sitter ikke i bås 6.
+Melkedrikkeren sitter i samme bås som paddeeieren.
+Gresskarsaftdrikkeren sitter rett til venstre for talmagistudenten.
+Katteeieren sitter ikke i samme bås som runestudenten.
+Ravneeieren sitter rett til venstre for tedrikkeren.
+Formelstudenten sitter rett til venstre for katteeieren.
+Salamandereieren sitter rett til venstre for runestudenten.
+Smørøldrikkeren sitter rett til venstre for eliksirstudenten.
+Kaffedrikkeren sitter et sted til venstre for tedrikkeren.
+Melkedrikkeren sitter et sted til venstre for katteeieren.
+Formelstudenten sitter ikke i samme bås som paddeeieren.
+
+Gåte 52
+Katteeieren sitter et sted til venstre for kaffedrikkeren.
+Ugleeieren sitter rett til venstre for ravneeieren.
+Astronomistudenten sitter i bås 5.
+Smørøldrikkeren sitter rett til venstre for kakaodrikkeren.
+Runestudenten sitter i samme bås som tedrikkeren.
+Gresskarsaftdrikkeren sitter ved siden av salamandereieren.
+Paddeeieren sitter i samme bås som formelstudenten.
+Smørøldrikkeren sitter ved siden av eliksirstudenten.
+Salamandereieren sitter i samme bås som astronomistudenten.
+Alkymistudenten sitter ikke i bås 2.
+Salamandereieren sitter ved siden av eliksirstudenten.
+Eliksirstudenten sitter ikke i samme bås som katteeieren.
+Ravneeieren sitter i samme bås som smørøldrikkeren.
+Alkymistudenten sitter ikke i samme bås som ravneeieren.
+
+Gåte 53
+Talmagistudenten sitter ved siden av kakaodrikkeren.
+Gresskarsaftdrikkeren sitter ved siden av paddeeieren.
+Melkedrikkeren sitter rett til venstre for kaffedrikkeren.
+Runestudenten sitter et sted til venstre for gresskarsaftdrikkeren.
+Salamandereieren sitter rett til venstre for ravneeieren.
+Talmagistudenten sitter ikke i samme bås som smørøldrikkeren.
+Melkedrikkeren sitter ved siden av formelstudenten.
+Ravneeieren sitter ikke i samme bås som formelstudenten.
+Paddeeieren sitter ikke i samme bås som alkymistudenten.
+Runestudenten sitter ikke i bås 4.
+Runestudenten sitter i samme bås som melkedrikkeren.
+Ugleeieren sitter ikke i samme bås som melkedrikkeren.
+Gresskarsaftdrikkeren sitter ikke i samme bås som talmagistudenten.
+Gresskarsaftdrikkeren sitter i samme bås som rotteeieren.
+Katteeieren sitter i samme bås som astronomistudenten.
+Salamandereieren sitter ikke i samme bås som kakaodrikkeren.
+Kakaodrikkeren sitter i samme bås som alkymistudenten.
+Smørøldrikkeren sitter ikke i samme bås som formelstudenten.
+
+Gåte 54
+Gresskarsaftdrikkeren sitter i samme bås som ugleeieren.
+Alkymistudenten sitter ikke i bås 2.
+Astronomistudenten sitter ved siden av formelstudenten.
+Runestudenten sitter rett til venstre for paddeeieren.
+Ravneeieren sitter i samme bås som kakaodrikkeren.
+Astronomistudenten sitter et sted til venstre for rotteeieren.
+Tedrikkeren sitter rett til venstre for eliksirstudenten.
+Astronomistudenten sitter i bås 5.
+Tedrikkeren sitter rett til venstre for kaffedrikkeren.
+Runestudenten sitter ikke i samme bås som ugleeieren.
+Talmagistudenten sitter ikke i samme bås som ugleeieren.
+Salamandereieren sitter i samme bås som kaffedrikkeren.
+Melkedrikkeren sitter ikke i samme bås som formelstudenten.
+Gresskarsaftdrikkeren sitter ikke i samme bås som alkymistudenten.
+Kaffedrikkeren sitter ved siden av melkedrikkeren.
+
+Gåte 55
+Salamandereieren sitter i samme bås som eliksirstudenten.
+Smørøldrikkeren sitter ikke i samme bås som rotteeieren.
+Formelstudenten sitter ikke i bås 6.
+Paddeeieren sitter ikke i bås 6.
+Smørøldrikkeren sitter ikke i samme bås som ravneeieren.
+Tedrikkeren sitter ved siden av talmagistudenten.
+Kakaodrikkeren sitter i samme bås som paddeeieren.
+Melkedrikkeren sitter rett til venstre for kakaodrikkeren.
+Kaffedrikkeren sitter rett til venstre for astronomistudenten.
+Eliksirstudenten sitter et sted til venstre for runestudenten.
+Rotteeieren sitter ved siden av alkymistudenten.
+Ugleeieren sitter et sted til venstre for formelstudenten.
+Gresskarsaftdrikkeren sitter ved siden av runestudenten.
+Tedrikkeren sitter ikke i samme bås som astronomistudenten.
+Rotteeieren sitter i samme bås som astronomistudenten.
+Ugleeieren sitter ikke i bås 2.
+Salamandereieren sitter ikke i bås 4.
+
+Gåte 56
+Melkedrikkeren sitter et sted til venstre for gresskarsaftdrikkeren.
+Melkedrikkeren sitter et sted til venstre for astronomistudenten.
+Smørøldrikkeren sitter ved siden av tedrikkeren.
+Runestudenten sitter ved siden av kaffedrikkeren.
+Ugleeieren sitter rett til venstre for smørøldrikkeren.
+Katteeieren sitter rett til venstre for melkedrikkeren.
+Paddeeieren sitter ved siden av formelstudenten.
+Kakaodrikkeren sitter rett til venstre for rotteeieren.
+Katteeieren sitter i bås 3.
+Salamandereieren sitter i samme bås som kakaodrikkeren.
+Tedrikkeren sitter rett til venstre for talmagistudenten.
+Katteeieren sitter ved siden av eliksirstudenten.
+
+Gåte 57
+Smørøldrikkeren sitter et sted til venstre for kaffedrikkeren.
+Rotteeieren sitter ikke i bås 5.
+Kaffedrikkeren sitter ved siden av katteeieren.
+Kaffedrikkeren sitter ikke i bås 6.
+Paddeeieren sitter ved siden av formelstudenten.
+Smørøldrikkeren sitter et sted til venstre for formelstudenten.
+Paddeeieren sitter ikke i samme bås som smørøldrikkeren.
+Tedrikkeren sitter ikke i bås 4.
+Kaffedrikkeren sitter ikke i bås 4.
+Melkedrikkeren sitter ved siden av tedrikkeren.
+Runestudenten sitter et sted til venstre for rotteeieren.
+Kakaodrikkeren sitter ikke i samme bås som talmagistudenten.
+Rotteeieren sitter et sted til venstre for ugleeieren.
+Eliksirstudenten sitter et sted til venstre for talmagistudenten.
+Talmagistudenten sitter ved siden av alkymistudenten.
+Runestudenten sitter rett til venstre for melkedrikkeren.
+Salamandereieren sitter et sted til venstre for gresskarsaftdrikkeren.
+Kakaodrikkeren sitter ved siden av gresskarsaftdrikkeren.
+Salamandereieren sitter ikke i samme bås som kaffedrikkeren.
+Rotteeieren sitter et sted til venstre for astronomistudenten.
+
+Gåte 58
+Salamandereieren sitter et sted til venstre for rotteeieren.
+Kakaodrikkeren sitter rett til venstre for eliksirstudenten.
+Paddeeieren sitter i bås 3.
+Kaffedrikkeren sitter ikke i samme bås som talmagistudenten.
+Rotteeieren sitter i samme bås som gresskarsaftdrikkeren.
+Runestudenten sitter ikke i samme bås som kaffedrikkeren.
+Runestudenten sitter et sted til venstre for talmagistudenten.
+Paddeeieren sitter i samme bås som alkymistudenten.
+Formelstudenten sitter ved siden av kakaodrikkeren.
+Katteeieren sitter ved siden av tedrikkeren.
+Tedrikkeren sitter ikke i samme bås som alkymistudenten.
+Ravneeieren sitter i samme bås som kaffedrikkeren.
+Ugleeieren sitter i samme bås som astronomistudenten.
+Smørøldrikkeren sitter i samme bås som salamandereieren.
+Formelstudenten sitter ved siden av ugleeieren.
+
+Gåte 59
+Paddeeieren sitter i bås 1.
+Gresskarsaftdrikkeren sitter ved siden av salamandereieren.
+Astronomistudenten sitter et sted til venstre for gresskarsaftdrikkeren.
+Tedrikkeren sitter i samme bås som runestudenten.
+Salamandereieren sitter i samme bås som smørøldrikkeren.
+Talmagistudenten sitter ikke i samme bås som rotteeieren.
+Ravneeieren sitter ikke i bås 5.
+Tedrikkeren sitter et sted til venstre for melkedrikkeren.
+Rotteeieren sitter ved siden av formelstudenten.
+Kakaodrikkeren sitter i samme bås som ravneeieren.
+Smørøldrikkeren sitter et sted til venstre for tedrikkeren.
+Talmagistudenten sitter ved siden av katteeieren.
+Talmagistudenten sitter i samme bås som gresskarsaftdrikkeren.
+Eliksirstudenten sitter rett til venstre for smørøldrikkeren.
+
+Gåte 60
+Tedrikkeren sitter ved siden av eliksirstudenten.
+Katteeieren sitter ikke i samme bås som formelstudenten.
+Salamandereieren sitter i samme bås som astronomistudenten.
+Katteeieren sitter ved siden av kaffedrikkeren.
+Kaffedrikkeren sitter ikke i samme bås som salamandereieren.
+Formelstudenten sitter i samme bås som tedrikkeren.
+Katteeieren sitter ikke i samme bås som talmagistudenten.
+Runestudenten sitter rett til venstre for smørøldrikkeren.
+Gresskarsaftdrikkeren sitter i samme bås som ugleeieren.
+Eliksirstudenten sitter i samme bås som gresskarsaftdrikkeren.
+Kaffedrikkeren sitter ved siden av smørøldrikkeren.
+Gresskarsaftdrikkeren sitter ved siden av alkymistudenten.
+Kakaodrikkeren sitter ikke i samme bås som alkymistudenten.
+Paddeeieren sitter rett til venstre for smørøldrikkeren.
+Rotteeieren sitter ikke i bås 6.
+Smørøldrikkeren sitter et sted til venstre for alkymistudenten.

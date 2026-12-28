@@ -1,0 +1,42 @@
+Det er julaften. Sverdet, begeret, diademet og medaljongen ligger side om side på gulvet midt i Storsalen, og hver av dem summer av runen huset deres vekket. Rundt dem svever lysene som har blafret så trøtt hele desember, og over dem er taket fortsatt blekt, som om det bare husker fargene halvveis.
+
+Professor McSnurp forklarer at Julefortryllelsen fornyes i ett eneste, helt bestemt øyeblikk: når alle fire relikviene og alle lysene i salen gløder samtidig. Hver grunnlegger har sin egen styrke, og hver relikvie gløder i sin egen takt:
+Relikvie 	Styrke 	Verdi 	Det den husker
+Sverdet 	5 	23 	et navn under rubiner (G)
+Begeret 	7 	30 	en hank vevd på ny (H)
+Diademet 	9 	42 	safirer i rett tallsystem (R)
+Medaljongen 	11 	37 	en lenke i sikksakk (S)
+
+Ser du hva referansene peker til? Relikviene gjenkjenner også tidligere løste utfordringer - uten at det er nødvendig for å løse denne oppgaven.
+Oppgaven
+
+Tiden måles i hele øyeblikk t = 0, 1, 2, ….
+
+    En relikvie gløder i alle øyeblikk t der t − verdi er delelig med styrken. Sverdet gløder altså når t − 23 er delelig med 5; i øyeblikk 3, 8, 13, 18, og så videre.
+    Lysene i Storsalen står ett per linje, skrevet periode fase. Et lys gløder i alle øyeblikk t der t − fase er delelig med perioden. Mange av lysene har perioder med felles faktorer.
+
+Storsalen vil vite to ting:
+
+    Fornyelsen: hva er det første øyeblikket t ≥ 0 der alle fire relikviene og alle lysene gløder samtidig?
+    Neste gang: hva er det neste øyeblikket etter dette der alle gløder samtidig igjen?
+
+Svaret oppgis som de to tallene separert med ett mellomrom: <første> <neste>.
+Eksempel
+
+Med bare to relikvier (én med styrke 3 og verdi 8, og én med styrke 5 og verdi 13) og lysene
+
+4 3
+6 5
+
+gløder de i disse øyeblikkene:
+Gløder 	Øyeblikk
+Relikvie med styrke 3, verdi 8 	2, 5, 8, 11, 14, 17, 20, 23, 26, …
+Relikvie med styrke 5, verdi 13 	3, 8, 13, 18, 23, 28, …
+Lys 4 3 	3, 7, 11, 15, 19, 23, 27, …
+Lys 6 5 	5, 11, 17, 23, 29, …
+
+Det første øyeblikket der alle gløder, er 23. Etter det skjer det igjen hvert 60. øyeblikk, siden 60 er det minste tallet som er delelig med alle periodene 3, 5, 4 og 6. Neste gang er derfor 83. Svaret ville da blitt 23 83.
+
+Si øyeblikket høyt, og taket i Storsalen rødmer tilbake til midnattsblått. Hvert eneste lys blusser opp i gull, og (den gode sorten) snøen begynner å falle inne i salen.
+
+Når blir Julefortryllelsen fornyet, og når skjer det neste gang?
